@@ -1,0 +1,42 @@
+{
+  "target_id": "510201815097658368",
+  "label": "asassn_star_cone",
+  "retrieved_utc": "2026-12-02T12:09:04.262490+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/cone?ra=21.521683152150&dec=60.201991116723&r=30.0&limit=100&format=json",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/cone",
+  "params": [
+    [
+      "ra",
+      "21.521683152150"
+    ],
+    [
+      "dec",
+      "60.201991116723"
+    ],
+    [
+      "r",
+      "30.0"
+    ],
+    [
+      "limit",
+      "100"
+    ],
+    [
+      "format",
+      "json"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 341,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "341",
+    "Etag": "W/\"4d41e5339b1bf3f1-7a5a131af486e8db\"",
+    "X-Sp3-Serve-Id": "4d41e5339b1bf3f1",
+    "X-Sp3-Rows": "1"
+  },
+  "response_sha256": "5b4806b0fcc938143880a2a087624c760acd48dd14f79b5cd15fe092a1533c08",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120904262448Z_asassn_star_cone.raw"
+}
