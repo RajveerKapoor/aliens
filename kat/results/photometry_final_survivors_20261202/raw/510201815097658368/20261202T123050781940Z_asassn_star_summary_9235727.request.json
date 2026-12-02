@@ -1,0 +1,108 @@
+{
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727",
+  "method": "GET",
+  "http_status": 200,
+  "retrieved_utc": "2026-12-02T12:30:50.782353+00:00",
+  "bytes": 1249,
+  "sha256": "1c471d6ecf5289245f27d11bdee0b44164c64765dcfec561f100c285ecc38d9b",
+  "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123050781940Z_asassn_star_summary_9235727.raw",
+  "json": {
+    "star_id": 9235727,
+    "name": "AV3_012605.20+601207.2",
+    "ra": 21.5216824,
+    "dec": 60.2019915,
+    "pmra": 1.06,
+    "pmdec": -0.69,
+    "pm_missing": false,
+    "reference_epoch": 2015.5,
+    "mag": 14.791296875,
+    "mag_err": 0.0245667167246,
+    "n_fields": 4,
+    "default_aperture": 1.5,
+    "apertures": [
+      1.5
+    ],
+    "n_epochs_g": 8060,
+    "n_epochs_V": 1044,
+    "curves": [
+      {
+        "field": "F0110+62_1134",
+        "band": "g",
+        "aperture": 1.5,
+        "n_rows": 3611,
+        "n_blocks": 4
+      },
+      {
+        "field": "F0110+62_1134",
+        "band": "V",
+        "aperture": 1.5,
+        "n_rows": 630,
+        "n_blocks": 1
+      },
+      {
+        "field": "F0126+58_1133",
+        "band": "g",
+        "aperture": 1.5,
+        "n_rows": 1101,
+        "n_blocks": 2
+      },
+      {
+        "field": "F0126+58_1133",
+        "band": "V",
+        "aperture": 1.5,
+        "n_rows": 209,
+        "n_blocks": 1
+      },
+      {
+        "field": "F0136+62_6161",
+        "band": "V",
+        "aperture": 1.5,
+        "n_rows": 10,
+        "n_blocks": 1
+      },
+      {
+        "field": "F0144+62_1135",
+        "band": "g",
+        "aperture": 1.5,
+        "n_rows": 3348,
+        "n_blocks": 2
+      },
+      {
+        "field": "F0144+62_1135",
+        "band": "V",
+        "aperture": 1.5,
+        "n_rows": 195,
+        "n_blocks": 1
+      }
+    ],
+    "gaia": {
+      "dr3": {
+        "source_id": "510201815097658368",
+        "sep_mas": 0.2656,
+        "quality": "unique",
+        "flags": 1
+      },
+      "dr2": {
+        "source_id": "510201815097658368",
+        "sep_mas": 0.0741,
+        "quality": "unique",
+        "flags": 1
+      },
+      "g": 12.898
+    },
+    "aliases": [
+      {
+        "catalog": "tic",
+        "name": "TIC 54995647",
+        "shared": false
+      },
+      {
+        "catalog": "tmass",
+        "name": "2MASS J01260520+6012071",
+        "shared": false
+      }
+    ],
+    "vsx_name": "ASASSN-V J012605.20+601207.2",
+    "serve_id": "4d41e5339b1bf3f1"
+  }
+}
