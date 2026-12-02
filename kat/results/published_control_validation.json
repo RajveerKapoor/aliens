@@ -1,0 +1,37 @@
+{
+  "published_controls": 126,
+  "published_BH123_arithmetic_pass": true,
+  "control_sources_with_cached_native_rows": 126,
+  "pipeline_selection_recovery_demonstrated": false,
+  "arithmetic_tolerances": "BH123 deprojected RV f within 0.1 percent; dark astrometric F within 3 percent; dark M2 within 15 percent of published nonlinear/light-aware summaries. Tolerances are regression checks, not statistical significance.",
+  "explanation": "Special published solutions may differ from main/supp native fits. Published-primary arithmetic controls do not validate source-quality/mass/novelty selection or full search sensitivity.",
+  "BH123": [
+    {
+      "source_id": "4318465066420528000",
+      "gaia_black_hole_name": "Gaia-BH3",
+      "m1": 0.8072391152381897,
+      "m2": 31.107149124145508,
+      "reproduced_M2_ast_dark_given_published_M1": 32.06354437989589,
+      "reproduced_M2_RV_min_given_published_M1": 25.910736911726453,
+      "cached_native_row_count": 1
+    },
+    {
+      "source_id": "4373465352415301632",
+      "gaia_black_hole_name": "Gaia-BH1",
+      "m1": 0.9305935502052307,
+      "m2": 8.68715763092041,
+      "reproduced_M2_ast_dark_given_published_M1": 9.271022017280124,
+      "reproduced_M2_RV_min_given_published_M1": 5.415596510311557,
+      "cached_native_row_count": 1
+    },
+    {
+      "source_id": "5870569352746779008",
+      "gaia_black_hole_name": "Gaia-BH2",
+      "m1": 0.9651046395301819,
+      "m2": 8.894640922546387,
+      "reproduced_M2_ast_dark_given_published_M1": 8.3446516561675,
+      "reproduced_M2_RV_min_given_published_M1": 2.5338583429341703,
+      "cached_native_row_count": 2
+    }
+  ]
+}
