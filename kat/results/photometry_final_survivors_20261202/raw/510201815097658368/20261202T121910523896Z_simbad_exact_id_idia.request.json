@@ -1,0 +1,18 @@
+{
+  "target_id": "510201815097658368",
+  "label": "simbad_exact_id_idia",
+  "retrieved_utc": "2026-12-02T12:19:10.524213+00:00",
+  "method": "POST",
+  "requested_url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+  "form_data": {
+    "request": "doQuery",
+    "lang": "adql",
+    "format": "text",
+    "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 510201815097658368'"
+  },
+  "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+  "http_status": 200,
+  "response_bytes": 309,
+  "response_sha256": "60ba9fc75bbb8355db1c497223003a0121ea608d8136e1a817da1571926b6b42",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121910523896Z_simbad_exact_id_idia.raw"
+}
