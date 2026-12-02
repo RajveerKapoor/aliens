@@ -1,0 +1,49 @@
+{
+  "main_rows": 5901111,
+  "expected": 5901111,
+  "count_matches": true,
+  "partitions": [
+    591133,
+    619724,
+    760949,
+    485919,
+    1097217,
+    1661314,
+    684855
+  ],
+  "solution_types": {
+    "Orbital": 3411353,
+    "EclipsingBinary": 1182252,
+    "OrbitalPoorlyConstrained": 540552,
+    "SB1": 356545,
+    "OrbitalAlternative": 132616,
+    "AstroSpectroSB1": 253233,
+    "SB2": 6699,
+    "EclipsingSpectroSB1": 5749,
+    "SB1ScanAngleK1": 5541,
+    "Pulsation": 4355,
+    "AstroSpectroSB2": 1156,
+    "EclipsingSpectroSB2": 429,
+    "SB2ScanAngleK1": 98,
+    "VIMO": 200,
+    "SB1ScanAngleK12": 255,
+    "PulsationScanAngleK1": 69,
+    "PulsationScanAngleK12": 4,
+    "SB2ScanAngleK12": 5
+  },
+  "overlapping_nominal_function_counts_not_candidate_counts": {
+    "0.001": 4520787,
+    "0.01": 3789681,
+    "0.05": 2002859,
+    "0.1": 793115,
+    "0.2": 235545,
+    "0.5": 29563,
+    "1": 5393,
+    "2": 1178,
+    "3": 604,
+    "10": 146
+  },
+  "bias_correction_applied": false,
+  "primary_masses_assumed": false,
+  "supplementary_covered": false
+}
