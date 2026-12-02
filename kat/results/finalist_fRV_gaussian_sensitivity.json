@@ -1,0 +1,153 @@
+{
+  "targeted_sources": [
+    "2020131304964980992",
+    "2006266020976147840"
+  ],
+  "completed_sources": [
+    "2020131304964980992",
+    "2006266020976147840"
+  ],
+  "missing_sources": [],
+  "records": [
+    {
+      "source_id": "2020131304964980992",
+      "native_cache": "raw/orbit_followup_main_000.csv",
+      "period": 2212.587611454266,
+      "seed_replicates": [
+        {
+          "draws": 200000,
+          "covariance_parameters": [
+            "period",
+            "eccentricity",
+            "semi_amplitude_primary"
+          ],
+          "quantile_levels": [
+            0.00135,
+            0.16,
+            0.5,
+            0.84,
+            0.99865
+          ],
+          "interpretation": "conditional Gaussian propagation on accepted draws, not posterior probabilities",
+          "f_rv_accepted_draws": 200000,
+          "f_rv_rejected_draws": 0,
+          "f_rv_rejected_fraction": 0.0,
+          "f_rv_valid_draws": 200000,
+          "f_rv_retained_fraction": 1.0,
+          "f_rv_quantiles": [
+            3.785411718901593,
+            3.93387084901145,
+            4.0083152714311705,
+            4.083232788804524,
+            4.237100215368781
+          ],
+          "f_rv_conditional_fraction_gt3": 1.0,
+          "f_rv_conditional_fraction_gt2p5": 1.0
+        },
+        {
+          "draws": 200000,
+          "covariance_parameters": [
+            "period",
+            "eccentricity",
+            "semi_amplitude_primary"
+          ],
+          "quantile_levels": [
+            0.00135,
+            0.16,
+            0.5,
+            0.84,
+            0.99865
+          ],
+          "interpretation": "conditional Gaussian propagation on accepted draws, not posterior probabilities",
+          "f_rv_accepted_draws": 200000,
+          "f_rv_rejected_draws": 0,
+          "f_rv_rejected_fraction": 0.0,
+          "f_rv_valid_draws": 200000,
+          "f_rv_retained_fraction": 1.0,
+          "f_rv_quantiles": [
+            3.7850521151521286,
+            3.933720809205111,
+            4.008063398698916,
+            4.08336968180096,
+            4.236976432926765
+          ],
+          "f_rv_conditional_fraction_gt3": 1.0,
+          "f_rv_conditional_fraction_gt2p5": 1.0
+        }
+      ],
+      "primary_model_used": false,
+      "orbital_validation_complete": false,
+      "interpretation": "Conditional catalogue-Gaussian mass function, not a posterior, orbit validation, calibrated detection probability, or BH claim. Invalid physical orbit draws reported, never clipped."
+    },
+    {
+      "source_id": "2006266020976147840",
+      "native_cache": "raw/orbit_followup_main_000.csv",
+      "period": 12.2567796196244,
+      "seed_replicates": [
+        {
+          "draws": 200000,
+          "covariance_parameters": [
+            "period",
+            "eccentricity",
+            "semi_amplitude_primary"
+          ],
+          "quantile_levels": [
+            0.00135,
+            0.16,
+            0.5,
+            0.84,
+            0.99865
+          ],
+          "interpretation": "conditional Gaussian propagation on accepted draws, not posterior probabilities",
+          "f_rv_accepted_draws": 198146,
+          "f_rv_rejected_draws": 1854,
+          "f_rv_rejected_fraction": 0.00927,
+          "f_rv_valid_draws": 198146,
+          "f_rv_retained_fraction": 0.99073,
+          "f_rv_quantiles": [
+            4.114845006265532,
+            4.745663743665755,
+            5.081226170661633,
+            5.42988516244538,
+            6.165335335833326
+          ],
+          "f_rv_conditional_fraction_gt3": 1.0,
+          "f_rv_conditional_fraction_gt2p5": 1.0
+        },
+        {
+          "draws": 200000,
+          "covariance_parameters": [
+            "period",
+            "eccentricity",
+            "semi_amplitude_primary"
+          ],
+          "quantile_levels": [
+            0.00135,
+            0.16,
+            0.5,
+            0.84,
+            0.99865
+          ],
+          "interpretation": "conditional Gaussian propagation on accepted draws, not posterior probabilities",
+          "f_rv_accepted_draws": 198142,
+          "f_rv_rejected_draws": 1858,
+          "f_rv_rejected_fraction": 0.00929000000000002,
+          "f_rv_valid_draws": 198142,
+          "f_rv_retained_fraction": 0.99071,
+          "f_rv_quantiles": [
+            4.118485423566861,
+            4.744590736290783,
+            5.079164728052393,
+            5.429124992167415,
+            6.1892015126274265
+          ],
+          "f_rv_conditional_fraction_gt3": 1.0,
+          "f_rv_conditional_fraction_gt2p5": 1.0
+        }
+      ],
+      "primary_model_used": false,
+      "orbital_validation_complete": false,
+      "interpretation": "Conditional catalogue-Gaussian mass function, not a posterior, orbit validation, calibrated detection probability, or BH claim. Invalid physical orbit draws reported, never clipped."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "paper": "https://arxiv.org/html/2608.06453v2",
+  "entire_html_read": true,
+  "astrometric_table_B_rows": 76,
+  "SB1_table_C_rows": 151,
+  "unique_total": 227,
+  "already_in_existing_prior_mapping_ledger": 227,
+  "unmapped_new_DR3_IDs": [],
+  "interpretation": "All 227 published initial candidates already covered by prior DR3 mapping ledger; includes false positives and is not a list of confirmed compact objects. No extra TAP query required."
+}

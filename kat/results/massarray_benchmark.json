@@ -1,0 +1,8 @@
+{
+  "seed": 20261202,
+  "draws": 3000,
+  "scalar_seconds": 0.03518291795626283,
+  "elementwise_seconds": 0.006386900320649147,
+  "maximum_relative_difference": 1.0481673364366442e-13,
+  "scope": "Measured synthetic root inversion only, no whole-pipeline runtime estimate"
+}
