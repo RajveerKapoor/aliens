@@ -1,0 +1,9 @@
+{
+  "vendor_commit": "ab787f24c23fb58b967324da62dc5039614b98e0",
+  "solution": "A48_CY31",
+  "test_rows": 65749,
+  "max_abs_Z_error_mas": 2.875430142941504e-06,
+  "max_abs_formal_eZ_error_mas": 1.0803536138609404e-09,
+  "tolerance_mas": 1e-05,
+  "passed": true
+}
