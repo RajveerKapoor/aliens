@@ -1,0 +1,28 @@
+{
+  "2931899058859494144": {
+    "task": "e7db7527",
+    "report": "independent_2931899058859494144/report.md;results/fstar_flux_units_erratum.md",
+    "disposition": "HOLD, RV-only lead, not validated BH",
+    "holds": [
+      "independent_primary_model_review",
+      "independent_luminous_secondary_unresolved",
+      "independent_novelty_unresolved",
+      "independent_RV_orbit_unvalidated"
+    ],
+    "evidence": "P=10.7033003d, fRV=4.87469 solar masses. CORRECTION: ordinary-MS companion G flux / total observed flux is72.89841457, dimensionless, NOT72.9percent. Model companion MG=-1.710686 versus intrinsic totalMG=2.946109. This nominal equal-extinction same-distance dwarf model exceeds total light; not yet robust to orbital, extinction, distance or composite-model systematics. ASASg inconsistent; ZTF signal confined first37.9d; photometric nonconfirmation is not an orbit veto.",
+    "coverage": "Narrow exact-ID literature and DR3 neighbourhood checks only, not exhaustive novelty; no RV epochs; no ASAS V retrieval."
+  },
+  "2020131304964980992": {
+    "task": "74307c75,2b333aa3",
+    "report": "independent_202013_identity_light/report.md;independent_202013_photometry/report.md",
+    "disposition": "HOLD, RV-only lead, not validated BH",
+    "holds": [
+      "independent_primary_model_review",
+      "independent_luminous_secondary_unresolved",
+      "independent_novelty_unresolved",
+      "independent_RV_orbit_unvalidated"
+    ],
+    "evidence": "Same-number DR3 match0.42496958 arcsec; neighbouring2MASS object3.6575arcsec distinct. ASAS g 5919epochs spanning3133.8d supports no robust orbital counterpart. M1 and luminous/triple alternatives unresolved. f(M) tail is not M2 tail or calibrated probability.",
+    "coverage": "Exact-ID literature non-hit not proof of novelty. No independent binary SED, second-line completeness or RV epochs; V HTTP500, ZTF timed out."
+  }
+}

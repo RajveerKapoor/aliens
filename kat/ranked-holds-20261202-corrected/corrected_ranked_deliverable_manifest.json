@@ -1,0 +1,42 @@
+{
+  "code_commit": "92b108b445b7d879b1a61703113a71ee51a033fd",
+  "scientific_status": "Provisional ranked HOLD deliverable; native covariance partial after502, safe continuation active; no clean BH or catalogue-wide null",
+  "ranked_native_rows": 107281,
+  "ranked_sources": 106445,
+  "missing_or_failed_MC_native_rows": 106601,
+  "all_explicit_holds_nonempty": true,
+  "files": {
+    "results/scientific_ranked_holds.csv": {
+      "bytes": 349661932,
+      "sha256": "ba8fabe5e94bf939cdba8dd1166e655d96bf4311a64bd187a69513cf4954a9bd"
+    },
+    "results/scientific_ranked_compact.csv": {
+      "bytes": 51107822,
+      "sha256": "87d43c5a2b18a3c7e1f3d3a895626a544d6c913a7acc1c5fcc6502a263e53ee5"
+    },
+    "results/scientific_ranked_report.md": {
+      "bytes": 13224,
+      "sha256": "25f02043de628e8dc5811e78f92c0c105ec9432d8ace45cbc36106adb3e9c7b7"
+    },
+    "results/scientific_cutflow.json": {
+      "bytes": 3348,
+      "sha256": "40122cdbc181db09af3f86a10d519e84238f55846accbc366c69b1ede337a1d7"
+    },
+    "results/table_units_audit.json": {
+      "bytes": 872,
+      "sha256": "845e6599a93d1de018371106332d6c5736e107e3a69b80af67edaa9ee1336224"
+    },
+    "results/top_RV_diagnostic_priority_holds.csv": {
+      "bytes": 3606,
+      "sha256": "a6ece79df22820a1f6d1447f9b4dd959288f9603883ac9f840070796637a41f2"
+    },
+    "results/independent_finalist_audits.json": {
+      "bytes": 1901,
+      "sha256": "93b1f6752cbb5ff73a063ffbccea349940b24d1ef9e833521faf39bd4a1d0bc6"
+    },
+    "results/fstar_flux_units_erratum.md": {
+      "bytes": 1174,
+      "sha256": "6cae24278d72cccfecc1b0bfd7c237a6876cd6e589736d74d27d66ff547f8653"
+    }
+  }
+}
