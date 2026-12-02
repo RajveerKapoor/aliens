@@ -5,11 +5,6 @@
   "novelty_complete": false,
   "light_curve_review_complete": false,
   "clean_null_claim": false,
-  "failures": [
-    {
-      "stage": "full native covariance",
-      "error": "CalledProcessError(1, ['/home/kit/gaia-bh/.venv/bin/python', 'fetch_corrected_covariance.py'])"
-    }
-  ],
+  "failures": [],
   "next_required": "Review ranked provisional survivors, primary-mass model systematics, unresolved novelty and archival photometry before any BH or null verdict."
 }

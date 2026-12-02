@@ -70,10 +70,15 @@
   "ranked_native_rows": 107281,
   "ranked_sources": 106445,
   "ranked_explicit_holds_missing": 0,
-  "ranked_MC_assessment_missing_or_failed": 106601,
-  "ranked_MC_native_key_ambiguous": 131,
+  "ranked_MC_assessment_missing_or_failed": 97777,
+  "ranked_MC_native_key_ambiguous": 303,
   "covariance_fetch_status": {
-    "status": "Not fully retrieved; previous driver recorded HTTP502. Check raw response metadata and final_catalogue_status.json."
+    "request_priority_native_rows": 9301,
+    "newly_retrieved_native_responses": 104,
+    "preexisting_cache_reused": true,
+    "unresolved_blocks": [],
+    "worklist_complete": true,
+    "scientific_validation_complete": false
   },
   "scientific_disposition": "No validated BH claim and no catalogue-wide clean null. Scheduling thresholds and diagnostic warnings are not astrophysical exclusion cuts.",
   "luminous_companion_interpretation": "Correction: F-star nominal ordinary-companion G flux is72.898 times observed total, NOT72.9percent. This equal-extinction same-distance dwarf model exceeds total observed light, but robust exclusion across RV, extinction, distance and composite-model systematics remains outstanding. No robust spectral/SED companion exclusion exists for either audited finalist.",
