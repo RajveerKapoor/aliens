@@ -1,27 +1,12 @@
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<style type="text/css">
-body { background-color: white; color: black; }
-h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
-ul, ol { margin-left: 2em; margin-top: 0.2em; text-align: justify; }
-li { margin-bottom: 0.2em; margin-top: 0; }
-p, p.listheader { text-align: justify; text-indent: 2%; margin-top: 0; }
-table { border-collapse: collapse; }
-table, th, td { border: 1px solid #909090; }
-th { background-color: #909090; color: white; font-size: 1.1em; padding: 3px 5px 3px 5px; }
-tr.alt1 { background-color: white; }
-tr.alt2 { background-color: #F0F0F0; }
-td { padding: 2px 5px 2px 5px; }
-</style>
-<title>SERVICE ERROR</title>
-</head>
-<body>
-<h1 style="text-align: center; background-color:red; color: white; font-weight: bold;">SERVICE ERROR - 429</h1>
-<h2>Description</h2>
-<ul>
-<li><b>Action: </b>Handling request</li>
-<li><b>Message: </b>User (anonymous) has reached the maximum number of jobs allowed per user in the queue (50). Please wait until this queue gets released.</li>
-</ul>
-</body>
-</html>
+source_id,combination_method,m1,m2,m2_lower,m2_upper,fluxratio
+4068987763522601344,ORBITAL_LIA_M1,2.1922338,6.2058806,4.7198896,8.468009,1.036319
+3040853583061949056,ORBITAL_LIA_M1,1.7276456,7.6265535,5.191502,11.359862,1.2702168
+4165773996847169920,ASTROSPECTROSB1_M1,1.0483412,3.848543,3.5890262,4.3225484,0.27886662
+5482419311171495808,ORBITAL_M1,1.1834832,4.415326,3.9606197,4.918319,
+1971552308580001792,ORBITAL_LIA_M1,1.6902816,5.037436,3.5885677,7.252151,0.87571955
+3026648717467471872,ORBITAL_M1,0.9838826,,3.0683436,13.3115835,
+5495274698044307584,ORBITAL_M1,1.1305854,,4.0020957,15.041965,
+6709711438692368896,ORBITAL_SB1_M1,1.0591462,4.490831,3.266148,6.1698937,0.7046126
+1107730481491145216,ORBITAL_M1,1.1079296,14.461645,12.978926,16.318924,
+4096141685013622656,ASTROSPECTROSB1_M1,1.4827721,3.8392172,3.4546635,4.1964912,0.70330507
+2027101594525526656,ASTROSPECTROSB1_M1,1.6164696,5.7700014,5.3680797,6.160968,0.36318168
