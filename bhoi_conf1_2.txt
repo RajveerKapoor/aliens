@@ -1,0 +1,55 @@
+Gaia-BHOI-025 Gaia-BH25 conf1 5842914917272391424 P=1396.83 plx=0.63 e=0.32 MFa=5.83 m1=0.92 m2=7.37(6.77-8.04) fluxr= G=15.57 bprp=1.18 sig=90.53 notes=
+Gaia-BHOI-017 Gaia-BH17 conf1 4306674419080509312 P=21.65 plx=1.23 e=0.00 MFa=6.07 m1=2.18 m2=7.82(6.52-9.29) fluxr= G=12.57 bprp=0.94 sig=29.71 notes=
+Gaia-BHOI-012 Gaia-BH12 conf1 2898663433685425024 P=1790.25 plx=1.76 e=0.43 MFa=8.15 m1=1.15 m2=9.40(8.98-9.82) fluxr=-0.03 G=12.12 bprp=0.67 sig=986.23 notes=
+Gaia-BHOI-005 Gaia-BH5 conf1 269409795101728128 P=1174.46 plx=0.65 e=0.79 MFa=11.53 m1=0.71 m2=12.84(8.04-20.42) fluxr= G=17.08 bprp=1.66 sig=7.17 notes=
+Gaia-BHOI-023 Gaia-BH23 conf1 5370984769776187008 P=2143.75 plx=0.67 e=0.85 MFa=6.07 m1=0.83 m2=7.49(5.95-9.59) fluxr= G=16.74 bprp=1.14 sig=16.42 notes=
+Gaia-BHOI-003 Gaia-BH3 conf1 4318465066420528000 P=4399.63 plx=1.67 e=0.74 MFa=30.04 m1=0.81 m2=31.11(30.50-31.73) fluxr=0.01 G=11.25 bprp=1.22 sig=177.14 notes=Published in Gaia Collaboration et al. 2023 A&A, 686, L2.
+Gaia-BHOI-002 Gaia-BH2 conf1 5870569352746779008 P=1276.85 plx=0.79 e=0.52 MFa=6.65 m1=0.97 m2=8.89(8.74-9.05) fluxr=0.02 G=12.30 bprp=1.50 sig=510.24 notes=Published in El-Badry et al. 2023 MNRAS 521, 4323, and Tanikawa et al. 2023 ApJ 946, 79.
+Gaia-BHOI-018 Gaia-BH18 conf1 4631221011454900864 P=1901.82 plx=0.84 e=0.06 MFa=15.37 m1=1.01 m2=17.23(16.55-17.94) fluxr=-0.08 G=14.55 bprp=0.88 sig=105.21 notes=
+Gaia-BHOI-016 Gaia-BH16 conf1 4235627310590648832 P=925.48 plx=1.18 e=0.90 MFa=6.05 m1=0.91 m2=7.59(6.71-8.57) fluxr=-0.04 G=14.34 bprp=1.12 sig=21.56 notes=
+Gaia-BHOI-022 Gaia-BH22 conf1 5318768172295153664 P=104.20 plx=0.98 e=0.71 MFa=10.47 m1=0.93 m2=12.14(10.36-14.14) fluxr= G=14.67 bprp=1.01 sig=16.56 notes=
+Gaia-BHOI-021 Gaia-BH21 conf1 4967649197068254080 P=172.78 plx=4.96 e=0.03 MFa=9.54 m1=0.37 m2=10.24(9.51-11.03) fluxr= G=18.30 bprp=0.32 sig=70.04 notes=Visible star is a White Dwarf.
+Gaia-BHOI-004 Gaia-BH4 conf1 6081751760764752640 P=1.88 plx=1.26 e=0.03 MFa=5.75 m1=1.12 m2=8.29(8.01-9.00) fluxr= G=13.43 bprp=0.78 sig=7.57 notes=
+Gaia-BHOI-026 Gaia-BH26 conf1 6905816175086865792 P=1984.44 plx=3.33 e=0.34 MFa=7.17 m1=0.83 m2=8.13(7.34-9.00) fluxr=-0.02 G=13.36 bprp=1.16 sig=626.28 notes=
+Gaia-BHOI-010 Gaia-BH10 conf1 2047645660063606144 P=1820.08 plx=0.38 e=0.15 MFa=8.04 m1=0.45 m2=8.88(7.38-10.84) fluxr= G=16.44 bprp=0.17 sig=35.55 notes=Visible star is a sdB.
+Gaia-BHOI-024 Gaia-BH24 conf1 5599968713481553664 P=2116.83 plx=0.60 e=0.76 MFa=7.65 m1=0.86 m2=9.16(8.03-10.51) fluxr= G=16.01 bprp=0.90 sig=44.83 notes=
+Gaia-BHOI-013 Gaia-BH13 conf1 3454703849879783936 P=1147.35 plx=0.40 e=0.19 MFa=3.95 m1=1.42 m2=6.03(4.93-7.57) fluxr= G=16.32 bprp=1.36 sig=32.22 notes=
+Gaia-BHOI-015 Gaia-BH15 conf1 4144158418573343744 P=2620.75 plx=0.32 e=0.49 MFa=36.48 m1=0.80 m2=37.40(35.68-39.14) fluxr=0.06 G=12.87 bprp=2.86 sig=36.88 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-020 Gaia-BH20 conf1 4794771545020267136 P=585.95 plx=0.77 e=0.43 MFa=6.56 m1=0.71 m2=7.82(7.10-8.63) fluxr= G=16.37 bprp=0.96 sig=48.99 notes=
+Gaia-BHOI-009 Gaia-BH9 conf1 1967933059893033472 P=1333.26 plx=0.33 e=0.64 MFa=8.62 m1=0.92 m2=10.23(7.91-13.62) fluxr= G=16.76 bprp=1.31 sig=30.31 notes=
+Gaia-BHOI-011 Gaia-BH11 conf1 2078568806098099840 P=164.13 plx=0.82 e=0.66 MFa=6.28 m1=0.94 m2=7.87(6.95-8.92) fluxr= G=15.71 bprp=1.06 sig=22.15 notes=
+Gaia-BHOI-008 Gaia-BH8 conf1 1857856724589659776 P=1828.48 plx=0.60 e=0.48 MFa=8.79 m1=1.31 m2=11.01(10.40-11.65) fluxr=0.23 G=14.25 bprp=0.70 sig=67.63 notes=
+Gaia-BHOI-019 Gaia-BH19 conf1 4649839827835173120 P=621.99 plx=0.76 e=0.04 MFa=5.60 m1=0.86 m2=7.05(6.38-7.81) fluxr= G=16.19 bprp=1.16 sig=58.11 notes=
+Gaia-BHOI-006 Gaia-BH6 conf1 482419939396318208 P=2950.68 plx=1.19 e=0.49 MFa=8.96 m1=0.45 m2=9.80(8.23-11.47) fluxr= G=14.81 bprp=-0.08 sig=8.68 notes=Visible star is a sdB.
+Gaia-BHOI-001 Gaia-BH1 conf1 4373465352415301632 P=185.42 plx=2.06 e=0.43 MFa=7.66 m1=0.93 m2=8.69(8.49-8.89) fluxr=-0.10 G=13.79 bprp=1.18 sig=112.01 notes=Published in El-Badry et al. 2023 MNRAS 518, 1057, and Chakrabarti et al. 2023 AJ 166, 6.
+Gaia-BHOI-014 Gaia-BH14 conf1 4103755493819511168 P=1236.98 plx=0.50 e=0.21 MFa=6.67 m1=2.03 m2=9.74(9.02-10.58) fluxr= G=14.29 bprp=0.92 sig=100.73 notes=
+Gaia-BHOI-007 Gaia-BH7 conf1 1107730481491145216 P=1821.13 plx=0.41 e=0.19 MFa=12.32 m1=1.11 m2=14.30(12.73-16.22) fluxr= G=15.36 bprp=0.84 sig=111.90 notes=
+Gaia-BHOI-098  conf2 5350445548988371456 P=221.94 plx=0.22 e=0.61 MFa=2.93 m1= m2=(-) fluxr= G=10.14 bprp=1.25 sig=6.63 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-123  conf2 6907829587034411520 P=125.11 plx=1.92 e=0.71 MFa=2.56 m1=1.45 m2=4.46(3.85-5.14) fluxr= G=11.06 bprp=0.71 sig=15.75 notes=
+Gaia-BHOI-104  conf2 5523827331394385536 P=1888.57 plx=0.37 e=0.75 MFa=4.10 m1= m2=(-) fluxr= G=7.35 bprp=1.14 sig=57.45 notes=
+Gaia-BHOI-111  conf2 5876932703214903296 P=1044.05 plx=0.31 e=0.81 MFa=2.01 m1=12.27 m2=(8.89-26.41) fluxr= G=11.78 bprp=3.01 sig=20.12 notes=
+Gaia-BHOI-094  conf2 5308892530675338752 P=186.23 plx=0.20 e=0.00 MFa=3.05 m1=5.59 m2=9.84(9.23-10.60) fluxr=0.06 G=11.72 bprp=1.24 sig=25.32 notes=
+Gaia-BHOI-107  conf2 5858879379518839168 P=243.04 plx=0.19 e=0.40 MFa=2.55 m1=10.94 m2=(9.68-21.48) fluxr= G=10.40 bprp=1.50 sig=19.94 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-065  conf2 2922533968571295488 P=42.53 plx=0.60 e=0.01 MFa= m1=2.42 m2=(5.40-) fluxr= G=10.77 bprp=0.45 sig=184.39 notes=
+Gaia-BHOI-109  conf2 5865791558052015872 P=1695.20 plx=0.32 e=0.02 MFa=3.31 m1=13.09 m2=(12.55-20.55) fluxr= G=8.39 bprp=1.45 sig=39.41 notes=
+Gaia-BHOI-085  conf2 5241913370370766848 P=1031.03 plx=0.12 e=0.33 MFa=3.47 m1=4.44 m2=8.32(7.02-9.95) fluxr= G=11.71 bprp=1.57 sig=17.28 notes=
+Gaia-BHOI-072  conf2 4060423843624457728 P=1466.40 plx=0.20 e=0.11 MFa=2.12 m1=5.77 m2=(5.86-18.01) fluxr= G=13.31 bprp=3.46 sig=22.01 notes=
+Gaia-BHOI-027  conf2 1375023957225438976 P=417.67 plx=0.86 e=0.99 MFa=6.02 m1=0.95 m2=3.65(1.78-6.93) fluxr=-0.23 G=14.22 bprp=0.75 sig=5.35 notes=
+Gaia-BHOI-037  conf2 1825519537883374080 P=2546.57 plx=0.18 e=0.29 MFa=2.46 m1=12.47 m2=12.57(9.56-16.42) fluxr=0.06 G=11.20 bprp=3.50 sig=16.67 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-108  conf2 5864966688135985920 P=27.03 plx=0.46 e=0.08 MFa= m1=2.91 m2=(6.10-) fluxr= G=10.05 bprp=0.77 sig=52.34 notes=
+Gaia-BHOI-097  conf2 5336782399021286784 P=69.97 plx=0.63 e=0.22 MFa=2.15 m1=4.13 m2=6.06(5.53-6.68) fluxr= G=8.79 bprp=0.38 sig=17.21 notes=
+Gaia-BHOI-075  conf2 4156798541685865984 P=873.53 plx=0.33 e=0.01 MFa=2.07 m1=9.86 m2=18.21(15.98-20.34) fluxr=0.31 G=13.53 bprp=3.77 sig=32.69 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-110  conf2 5865969992511202048 P=517.63 plx=0.19 e=0.31 MFa=2.20 m1=8.75 m2=(8.08-16.18) fluxr= G=11.70 bprp=2.87 sig=31.65 notes=
+Gaia-BHOI-045  conf2 2068093312135791744 P=232.05 plx=0.43 e=0.17 MFa=2.16 m1=6.45 m2=7.41(6.99-7.86) fluxr= G=12.47 bprp=3.14 sig=30.41 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-043  conf2 2018257256114218752 P=1149.64 plx=0.19 e=0.32 MFa=2.02 m1=6.44 m2=(6.27-12.46) fluxr= G=12.73 bprp=3.18 sig=34.31 notes=
+Gaia-BHOI-126  conf2 4050270953275933440 P=183.71 plx=0.34 e=0.39 MFa=2.50 m1=3.07 m2=6.64(4.82-8.78) fluxr=0.05 G=12.63 bprp=1.80 sig=5.73 notes=
+Gaia-BHOI-059  conf2 2232326539342829056 P=141.57 plx=0.49 e=0.36 MFa=3.62 m1=3.92 m2=8.09(7.60-8.57) fluxr= G=11.57 bprp=0.29 sig=43.89 notes=
+Gaia-BHOI-099  conf2 5476577876477650944 P=101.18 plx=4.70 e=0.28 MFa=2.36 m1=0.17 m2=2.67(1.97-3.57) fluxr= G=19.08 bprp=3.47 sig=9.57 notes=
+Gaia-BHOI-042  conf2 2013448099637948672 P=2092.96 plx=0.26 e=0.05 MFa=3.50 m1= m2=(-) fluxr= G=8.01 bprp=1.31 sig=5.13 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-057  conf2 2164495910384216064 P=1352.67 plx=0.12 e=0.42 MFa=3.34 m1=7.56 m2=12.00(10.57-13.60) fluxr=0.07 G=12.65 bprp=2.47 sig=57.30 notes=Classified as long period variable by the Gaia variability pipeline.
+Gaia-BHOI-096  conf2 5334418414698679936 P=1186.28 plx=0.27 e=0.01 MFa=7.10 m1=33.03 m2=(28.91-58.28) fluxr= G=6.16 bprp=0.83 sig=111.82 notes=
+Gaia-BHOI-074  conf2 4104288482014341760 P=546.63 plx=0.45 e=0.44 MFa=2.41 m1= m2=(-) fluxr= G=9.53 bprp=1.65 sig=55.39 notes=
+Gaia-BHOI-041  conf2 2008602689332951808 P=745.09 plx=0.26 e=0.09 MFa=2.10 m1=7.68 m2=10.10(9.28-10.96) fluxr=0.08 G=11.60 bprp=3.04 sig=67.68 notes=
+Gaia-BHOI-046  conf2 2069473267946643200 P=2400.39 plx=0.37 e=0.14 MFa=2.28 m1= m2=(-) fluxr= G=14.78 bprp=5.08 sig=8.82 notes=
+Gaia-BHOI-039  conf2 2008025716301531392 P=2324.44 plx=0.33 e=0.47 MFa=2.42 m1=6.04 m2=7.69(7.37-8.01) fluxr= G=12.32 bprp=0.61 sig=17.72 notes=
+Gaia-BHOI-044  conf2 2027584142692981504 P=550.04 plx=0.24 e=0.04 MFa=2.75 m1=7.90 m2=11.41(9.56-13.59) fluxr=0.09 G=13.36 bprp=3.77 sig=48.98 notes=
