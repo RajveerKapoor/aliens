@@ -1,0 +1,74 @@
+{
+  "target_id": "514726752123834240",
+  "label": "asassn_star_lc_9396391",
+  "retrieved_utc": "2026-12-02T12:08:43.956240+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9396391/lc?band=all&aperture=default&fields=all&cols=lean&rows=all&exclude_quality=0&format=csv",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9396391/lc",
+  "params": [
+    [
+      "band",
+      "all"
+    ],
+    [
+      "aperture",
+      "default"
+    ],
+    [
+      "fields",
+      "all"
+    ],
+    [
+      "cols",
+      "lean"
+    ],
+    [
+      "rows",
+      "all"
+    ],
+    [
+      "exclude_quality",
+      "0"
+    ],
+    [
+      "format",
+      "csv"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 404906,
+  "response_headers": {
+    "Content-Type": "text/csv; charset=utf-8",
+    "Content-Length": "404906",
+    "Etag": "W/\"4d41e5339b1bf3f1-6dda0177c02a46fc\"",
+    "X-Sp3-Serve-Id": "4d41e5339b1bf3f1",
+    "X-Sp3-Rows": "3766"
+  },
+  "response_sha256": "78ebb35c5814aac01f84645bd336aa43069d5babfa88aca3c0051ed655966e2c",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120843956195Z_asassn_star_lc_9396391.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120843956195Z_asassn_star_lc_9396391.request.json",
+  "status": "curve_retrieved",
+  "source_id": "9396391",
+  "row_count": 3766,
+  "columns": [
+    "bjd",
+    "mag",
+    "mag_err",
+    "limit",
+    "flux",
+    "flux_err",
+    "quality",
+    "detected",
+    "camera",
+    "image_num",
+    "curve",
+    "field",
+    "band",
+    "aperture"
+  ],
+  "quality_preserved": true,
+  "all_bands": true,
+  "aperture": "default",
+  "release_pinned": true
+}

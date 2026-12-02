@@ -1,0 +1,592 @@
+{
+  "retrieved_utc": "2026-12-02T12:12:43.264623+00:00",
+  "tess_release": {
+    "meta": {
+      "target_id": "both",
+      "label": "tess_release_retry",
+      "retrieved_utc": "2026-12-02T12:12:43.697499+00:00",
+      "method": "GET",
+      "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/release",
+      "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/release",
+      "params": null,
+      "form_data": null,
+      "note": null,
+      "http_status": 200,
+      "response_bytes": 6270,
+      "response_sha256": "7b534f8c47c6db771fa664fcc1f9ddfad9014df349829d9df4f4d0b4ab15d314",
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "6270",
+        "X-Sp3-Serve-Id": "b2da8620026d232a",
+        "Etag": "\"6e4a6b8d459c1b680ed143b680785ba706fbccd0\""
+      },
+      "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/both/20261202T121243697406Z_tess_release_retry.raw",
+      "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/both/20261202T121243697406Z_tess_release_retry.request.json"
+    },
+    "response": {
+      "release_id": "tess-t18-a67c532631a0",
+      "serve_id": "b2da8620026d232a",
+      "created_utc": "2026-11-29T00:24:36.167527+00:00",
+      "label": "TESS Sky Patrol",
+      "policy": "p3_t1_interior_2d",
+      "provisional": false,
+      "n_fields_released": 1305,
+      "n_fields_inventory": 1776,
+      "sectors_released": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "time_system": "BJD_TDB",
+      "time_note": "Source-specific BJD_TDB computed from the TESS spacecraft position at the FFI mid-time; sample-verified to a few ms",
+      "mag_system": "TESS Vega (T)",
+      "flux_unit": "mJy",
+      "flux_zero_point_jy": 2631.8836657594,
+      "quality_namespace": "TESS-Q2",
+      "quality_bits": [
+        {
+          "value": 1,
+          "name": "BAD_PIXEL_APERTURE",
+          "description": "A non-finite, non-positive-error or invalid-flat pixel overlaps the aperture",
+          "default_exclude": true
+        },
+        {
+          "value": 2,
+          "name": "SATURATED_APERTURE",
+          "description": "An aperture pixel reaches 90% of the estimated full well",
+          "default_exclude": true
+        },
+        {
+          "value": 4,
+          "name": "NEGATIVE_PIXEL",
+          "description": "An aperture pixel lies more than 5 sigma below the local sky",
+          "default_exclude": true
+        },
+        {
+          "value": 8,
+          "name": "SKY_FALLBACK",
+          "description": "Patch-sky fallback or empty background estimate",
+          "default_exclude": false
+        },
+        {
+          "value": 16,
+          "name": "STRAY_LIGHT",
+          "description": "Predicted Earth/Moon stray light or measured excess background",
+          "default_exclude": true
+        },
+        {
+          "value": 32,
+          "name": "STRAP_APERTURE_UNCORRECTED",
+          "description": "Unsupported strap correction intersects the aperture",
+          "default_exclude": true
+        },
+        {
+          "value": 64,
+          "name": "STRAP_SKY_UNCORRECTED",
+          "description": "Unsupported strap region intersects the 4-14 px sky annulus",
+          "default_exclude": false
+        },
+        {
+          "value": 128,
+          "name": "CALIBRATION_FAILED",
+          "description": "Image zero-point calibration failed; no calibrated flux (row not valid)",
+          "default_exclude": true
+        },
+        {
+          "value": 256,
+          "name": "NEAR_CHIP_EDGE",
+          "description": "Within 25 px of the CCD edge",
+          "default_exclude": false
+        },
+        {
+          "value": 512,
+          "name": "NEAR_CHIP_CORNER",
+          "description": "Within 50 px of a CCD corner",
+          "default_exclude": false
+        },
+        {
+          "value": 1024,
+          "name": "POOR_FWHM",
+          "description": "Image FWHM above this source/footprint's 90th percentile, or FWHM fit failed",
+          "default_exclude": false
+        },
+        {
+          "value": 2048,
+          "name": "POOR_WCS",
+          "description": "Centroid RMS above this source/footprint's 90th percentile, or measurement failed",
+          "default_exclude": false
+        },
+        {
+          "value": 4096,
+          "name": "POOR_ZP_FIT",
+          "description": "Zero-point fit scatter above this source/footprint's 90th percentile, or calibration failed",
+          "default_exclude": false
+        },
+        {
+          "value": 8192,
+          "name": "NEAR_DOWNLINK",
+          "description": "Inside a validated post-downlink window (only where a window has been evaluated)",
+          "default_exclude": false
+        },
+        {
+          "value": 16384,
+          "name": "APERTURE_OUTSIDE",
+          "description": "Aperture could not be measured inside the accepted image region (row not valid)",
+          "default_exclude": true
+        },
+        {
+          "value": 32768,
+          "name": "INVALID_MEASUREMENT",
+          "description": "Raw flux or uncertainty non-finite or uncertainty not positive (row not valid)",
+          "default_exclude": true
+        }
+      ],
+      "default_quality_mask": 49335,
+      "default_quality_mask_note": "Light curves default to rows with (quality & default_quality_mask) == 0. Request quality=all for every measured row and its original flags.",
+      "quality_evaluated_note": "A quality bit is meaningful only where the same bit is set in quality_evaluated.",
+      "catalog": {
+        "version": "master_v1",
+        "selection": "Refcat G<16 (G/i/r/g fallback) + V3 WD union + REGALADE i<16",
+        "epoch": 2015.5
+      },
+      "changelog": [
+        {
+          "date": "2026-11-18",
+          "notes": "First preliminary TESS Sky Patrol release: every campaign field released and verified at build time.",
+          "release_id": "tess-t1-5edd7f419359"
+        },
+        {
+          "date": "2026-11-25",
+          "notes": "Verified campaign field snapshot for the November 24 Sky Patrol refresh.",
+          "release_id": "tess-t2-f466307c0cff"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "0 newly indexed CCD fields and 1 independently verified source ranges.",
+          "release_id": "tess-t3-6e2784031252"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "5 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t4-9b407a123c32"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "15 newly indexed CCD fields and 1 independently verified source ranges.",
+          "release_id": "tess-t5-a33716357bd8"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "4 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t6-b5ff111fee46"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "2 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t7-8976b179dfc3"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "2 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t8-285265347d07"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "2 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t9-e455afb1ed84"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "2 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t10-fa08e2e38378"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "3 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t11-ec37ee26c9c4"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "1 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t12-c89b264dd5c6"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "5 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t13-772ec37684eb"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "7 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t14-004957f9d123"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "4 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t15-8be0c1ebc373"
+        },
+        {
+          "date": "2026-11-28",
+          "notes": "3 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t16-74b9c33a84d1"
+        },
+        {
+          "date": "2026-11-29",
+          "notes": "2 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t17-9ed24031ff36"
+        },
+        {
+          "date": "2026-11-29",
+          "notes": "1 newly indexed CCD fields and 0 independently verified source ranges.",
+          "release_id": "tess-t18-a67c532631a0"
+        }
+      ],
+      "code": {
+        "implementation_sha256": "a3a99fe646e8454fb64d316e93c9455f61968b1867c2698e4067d62d8c45da9c",
+        "store": "sp3web.tess 1.0.0",
+        "reader_identity": "8891f48f44c878da"
+      }
+    }
+  },
+  "targets": {
+    "514726752123834240": {
+      "tess_source": {
+        "meta": {
+          "target_id": "514726752123834240",
+          "label": "tess_source_release_pinned_retry",
+          "retrieved_utc": "2026-12-02T12:13:14.235376+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270?release=tess-t18-a67c532631a0",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270",
+          "params": [
+            [
+              "release",
+              "tess-t18-a67c532631a0"
+            ]
+          ],
+          "form_data": null,
+          "note": null,
+          "http_status": 503,
+          "response_bytes": 158,
+          "response_sha256": "1b13228e8b819ab1d9f52f6b8a5f9512d5c037b5cc326e84b938458d8735dce3",
+          "response_headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Content-Length": "158",
+            "Retry-After": "30"
+          },
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121314235324Z_tess_source_release_pinned_retry.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121314235324Z_tess_source_release_pinned_retry.request.json"
+        },
+        "response": {
+          "error": "dataset_unavailable",
+          "message": "Part of the TESS catalogue is temporarily unreadable; retry later.",
+          "request_id": "728eaaf1b30dc434b399d0a4cdbedc49"
+        }
+      },
+      "tess_sector_basis": "fallback from saved cone indexed_sectors for this exact source; no FFI download",
+      "tess_sectors_requested": [
+        18,
+        58,
+        86
+      ],
+      "tess_lc_meta": {
+        "target_id": "514726752123834240",
+        "label": "tess_lc_explicit_indexed_sectors",
+        "retrieved_utc": "2026-12-02T12:13:14.359992+00:00",
+        "method": "GET",
+        "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270/lc?sectors=18%2C58%2C86&quality=default&format=csv&diagnostics=1&release=tess-t18-a67c532631a0",
+        "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270/lc",
+        "params": [
+          [
+            "sectors",
+            "18,58,86"
+          ],
+          [
+            "quality",
+            "default"
+          ],
+          [
+            "format",
+            "csv"
+          ],
+          [
+            "diagnostics",
+            "1"
+          ],
+          [
+            "release",
+            "tess-t18-a67c532631a0"
+          ]
+        ],
+        "form_data": null,
+        "note": null,
+        "http_status": 404,
+        "response_bytes": 198,
+        "response_sha256": "6b2e745f68a0e9bdd0f89d531c2a08be886526e42881f550b66c8c6ddd8b9a5d",
+        "response_headers": {
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "198"
+        },
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121314359957Z_tess_lc_explicit_indexed_sectors.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121314359957Z_tess_lc_explicit_indexed_sectors.request.json"
+      }
+    },
+    "510201815097658368": {
+      "tess_source": {
+        "meta": {
+          "target_id": "510201815097658368",
+          "label": "tess_source_release_pinned",
+          "retrieved_utc": "2026-12-02T12:13:16.434408+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867?release=tess-t18-a67c532631a0",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867",
+          "params": [
+            [
+              "release",
+              "tess-t18-a67c532631a0"
+            ]
+          ],
+          "form_data": null,
+          "note": null,
+          "http_status": 200,
+          "response_bytes": 1502,
+          "response_sha256": "be10fcde0f312375c7f46e776538fd4fef5e636fc41bd7b84ed07395a467da29",
+          "response_headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Content-Length": "1502",
+            "X-Sp3-Serve-Id": "b2da8620026d232a",
+            "X-Sp3-Rows": "1",
+            "Etag": "\"5ad41d84dbbcf0666de6c5e7f70b4c198434257a\""
+          },
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121316434370Z_tess_source_release_pinned.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121316434370Z_tess_source_release_pinned.request.json"
+        },
+        "response": {
+          "release_id": "tess-t18-a67c532631a0",
+          "source": {
+            "source_id": "462174611816513867",
+            "ra": 21.52168236,
+            "dec": 60.20199151,
+            "epoch": 2015.5,
+            "pmra": 1.059999942779541,
+            "pmdec": -0.6899999976158142,
+            "groups": [
+              "star"
+            ],
+            "catalog_ids": {
+              "refcat": "462174611816513867"
+            },
+            "mags": {
+              "G": 12.918000221252441,
+              "g": 14.543000221252441,
+              "r": 13.168000221252441,
+              "i": 12.333999633789062,
+              "T_est": 11.920845985412598,
+              "T_est_method": "G_BP_RP_colour"
+            },
+            "aperture_radius_pix": 1.5,
+            "crowding": {
+              "kind": "representative",
+              "contam_ratio": 3.773810386657715,
+              "contam_fraction": 0.7905237078666687,
+              "note": "representative PRF/aperture model; per-footprint values in footprints[]"
+            },
+            "footprints": [
+              {
+                "key": "s0018-c2-d2",
+                "sector": 18,
+                "camera": 2,
+                "ccd": 2,
+                "state": "released",
+                "crowding": {
+                  "kind": "footprint",
+                  "contam_ratio": 0.9901171922683716,
+                  "contam_fraction": 0.49751704931259155,
+                  "note": null
+                }
+              },
+              {
+                "key": "s0058-c2-d2",
+                "sector": 58,
+                "camera": 2,
+                "ccd": 2,
+                "state": "released",
+                "crowding": {
+                  "kind": "footprint",
+                  "contam_ratio": 1.5202659368515015,
+                  "contam_fraction": 0.6032164692878723,
+                  "note": null
+                }
+              },
+              {
+                "key": "s0085-c2-d1",
+                "sector": 85,
+                "camera": 2,
+                "ccd": 1,
+                "state": "not_released",
+                "crowding": {
+                  "kind": "footprint",
+                  "contam_ratio": 1.2214081287384033,
+                  "contam_fraction": 0.5498350858688354,
+                  "note": null
+                }
+              }
+            ],
+            "footprints_note": "master_v1 footprint membership (reverse_parts) + released field lookups; released = a released contribution exists in this release",
+            "availability": "released",
+            "sector_load_hints": {
+              "18": {
+                "indexed": true,
+                "images": 1103
+              },
+              "58": {
+                "indexed": true,
+                "images": 11692
+              }
+            },
+            "indexed_sectors": [
+              18,
+              58
+            ]
+          }
+        }
+      },
+      "tess_sectors_requested": [
+        18,
+        58
+      ],
+      "tess_lc_meta": {
+        "target_id": "510201815097658368",
+        "label": "tess_lc_explicit_indexed_sectors",
+        "retrieved_utc": "2026-12-02T12:13:16.510336+00:00",
+        "method": "GET",
+        "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=18%2C58&quality=default&format=csv&diagnostics=1&release=tess-t18-a67c532631a0",
+        "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+        "params": [
+          [
+            "sectors",
+            "18,58"
+          ],
+          [
+            "quality",
+            "default"
+          ],
+          [
+            "format",
+            "csv"
+          ],
+          [
+            "diagnostics",
+            "1"
+          ],
+          [
+            "release",
+            "tess-t18-a67c532631a0"
+          ]
+        ],
+        "form_data": null,
+        "note": null,
+        "http_status": 404,
+        "response_bytes": 195,
+        "response_sha256": "f600221bcc8c4c0d25c2c8fc2d7382a2af7ef482cabaadae43a71faa081d9c08",
+        "response_headers": {
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "195"
+        },
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121316510298Z_tess_lc_explicit_indexed_sectors.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121316510298Z_tess_lc_explicit_indexed_sectors.request.json"
+      }
+    }
+  },
+  "tess_release_id": "tess-t18-a67c532631a0"
+}

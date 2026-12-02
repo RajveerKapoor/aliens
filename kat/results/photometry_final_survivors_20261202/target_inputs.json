@@ -1,0 +1,38 @@
+{
+  "input_csv": "/home/kit/gaia-bh/results/followup_current_nominal_assessment.csv",
+  "targets": {
+    "514726752123834240": {
+      "source_id": "514726752123834240",
+      "ra_deg": 34.420579560063615,
+      "dec_deg": 63.43106796505823,
+      "P_orb_days": 1540.602907041917,
+      "e": 0.4776877443006412,
+      "K_kms": 21.56570711492992,
+      "Teff_K": 4516.347,
+      "logg": 1.8939,
+      "Gmag": 13.407271,
+      "M1_median": 2.9211712,
+      "M1_lo": 2.6671484,
+      "M1_hi": 3.176574,
+      "coordinates_source": "results/followup_current_nominal_assessment.csv",
+      "coordinate_epoch": "not applied; input assessment row only"
+    },
+    "510201815097658368": {
+      "source_id": "510201815097658368",
+      "ra_deg": 21.52168315215007,
+      "dec_deg": 60.20199111672333,
+      "P_orb_days": 656.2373693057591,
+      "e": 0.0065748263382745,
+      "K_kms": 19.479337509870167,
+      "Teff_K": 4120.6772,
+      "logg": 1.2303216,
+      "Gmag": 12.925537,
+      "M1_median": 2.6403074,
+      "M1_lo": 2.4972396,
+      "M1_hi": 2.7810142,
+      "coordinates_source": "results/followup_current_nominal_assessment.csv",
+      "coordinate_epoch": "not applied; input assessment row only"
+    }
+  },
+  "policy": "No Gaia TAP or ARI queries; no contacts; no FFI cube downloads. Coordinate epoch not propagated."
+}

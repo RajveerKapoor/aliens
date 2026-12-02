@@ -1,0 +1,128 @@
+{
+  "target_id": "514726752123834240",
+  "label": "asassn_star_cone",
+  "retrieved_utc": "2026-12-02T12:08:42.318243+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/cone?ra=34.420579560064&dec=63.431067965058&r=30.0&limit=100&format=json",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/cone",
+  "params": [
+    [
+      "ra",
+      "34.420579560064"
+    ],
+    [
+      "dec",
+      "63.431067965058"
+    ],
+    [
+      "r",
+      "30.0"
+    ],
+    [
+      "limit",
+      "100"
+    ],
+    [
+      "format",
+      "json"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 1283,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1283",
+    "Etag": "W/\"4d41e5339b1bf3f1-dd3f9d368ca4ce30\"",
+    "X-Sp3-Serve-Id": "4d41e5339b1bf3f1",
+    "X-Sp3-Rows": "5"
+  },
+  "response_sha256": "59ac23fe7b2309a673650428070275a7cb6c9b87258f4c984a385c9adef3b38c",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120842318201Z_asassn_star_cone.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120842318201Z_asassn_star_cone.request.json",
+  "status": "records_found",
+  "match_count": 5,
+  "matches": [
+    {
+      "star_id": "9396391",
+      "name": "AV3_021740.94+632551.8",
+      "ra": 34.4205808,
+      "dec": 63.4310686,
+      "pmra": -1.24,
+      "pmdec": -1.07,
+      "mag": 15.461767516,
+      "mag_err": 0.015014821531,
+      "n_fields": 1,
+      "sep_arcsec": 0.003021649067698775,
+      "n_epochs_g": 3174,
+      "n_epochs_V": 592,
+      "input_position_sep_arcsec_recomputed": 0.0030349576092868996,
+      "separation_arcsec_reported": 0.003021649067698775
+    },
+    {
+      "star_id": "9396116",
+      "name": "AV3_021738.86+632539.5",
+      "ra": 34.4119041,
+      "dec": 63.427649,
+      "pmra": -1.71,
+      "pmdec": -1.68,
+      "mag": 17.824743104,
+      "mag_err": 0.0164859885072,
+      "n_fields": 1,
+      "sep_arcsec": 18.618632085132475,
+      "n_epochs_g": 3174,
+      "n_epochs_V": 592,
+      "input_position_sep_arcsec_recomputed": 18.618620402156825,
+      "separation_arcsec_reported": 18.618632085132475
+    },
+    {
+      "star_id": "9396392",
+      "name": "AV3_021740.10+632611.3",
+      "ra": 34.4170861,
+      "dec": 63.4364687,
+      "pmra": -3.14,
+      "pmdec": -0.95,
+      "mag": 17.638556875,
+      "mag_err": 0.0153596230573,
+      "n_fields": 1,
+      "sep_arcsec": 20.23985769230536,
+      "n_epochs_g": 3174,
+      "n_epochs_V": 592,
+      "input_position_sep_arcsec_recomputed": 20.239874810518437,
+      "separation_arcsec_reported": 20.23985769230536
+    },
+    {
+      "star_id": "9396380",
+      "name": "AV3_021743.17+632532.6",
+      "ra": 34.4298837,
+      "dec": 63.4257217,
+      "pmra": -0.59,
+      "pmdec": -0.19,
+      "mag": 16.200863164,
+      "mag_err": 0.0185727510172,
+      "n_fields": 1,
+      "sep_arcsec": 24.390877920763412,
+      "n_epochs_g": 3174,
+      "n_epochs_V": 592,
+      "input_position_sep_arcsec_recomputed": 24.39086382045658,
+      "separation_arcsec_reported": 24.390877920763412
+    },
+    {
+      "star_id": "9396117",
+      "name": "AV3_021739.46+632525.4",
+      "ra": 34.4144268,
+      "dec": 63.4237295,
+      "pmra": -1.0,
+      "pmdec": 0.46,
+      "mag": 16.543421179,
+      "mag_err": 0.0154329637828,
+      "n_fields": 1,
+      "sep_arcsec": 28.21546342871329,
+      "n_epochs_g": 3174,
+      "n_epochs_V": 592,
+      "input_position_sep_arcsec_recomputed": 28.215446807654246,
+      "separation_arcsec_reported": 28.21546342871329
+    }
+  ],
+  "epoch_note": "ASAS-SN V3 stellar cone coordinates are Gaia-tied at epoch 2015.5; no PM propagation applied."
+}

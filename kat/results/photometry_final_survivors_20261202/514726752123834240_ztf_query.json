@@ -1,0 +1,53 @@
+{
+  "target_id": "514726752123834240",
+  "label": "ztf_irsa_lightcurves",
+  "retrieved_utc": "2026-12-02T12:08:53.241531+00:00",
+  "method": "GET",
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+34.420579560064+63.431067965058+0.001388888889&BANDNAME=g&BANDNAME=r&BANDNAME=i&BAD_CATFLAGS_MASK=32768&FORMAT=ipac_table",
+  "requested_url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves",
+  "params": [
+    [
+      "POS",
+      "CIRCLE 34.420579560064 63.431067965058 0.001388888889"
+    ],
+    [
+      "BANDNAME",
+      "g"
+    ],
+    [
+      "BANDNAME",
+      "r"
+    ],
+    [
+      "BANDNAME",
+      "i"
+    ],
+    [
+      "BAD_CATFLAGS_MASK",
+      "32768"
+    ],
+    [
+      "FORMAT",
+      "ipac_table"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 423156,
+  "response_headers": {
+    "Content-Type": "text/html"
+  },
+  "response_sha256": "90f4e790f216a2f4417a86abfc93efaee0282d89e9d8998159a073829cbd7922",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120853241487Z_ztf_irsa_lightcurves.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120853241487Z_ztf_irsa_lightcurves.request.json",
+  "status": "records_found",
+  "row_count": 1397,
+  "bands_requested": [
+    "g",
+    "r",
+    "i"
+  ],
+  "bad_catflags_mask": 32768,
+  "cone_radius_arcsec": 5.0,
+  "interpretation": "Position cone can contain neighboring ZTF object IDs; inspect coordinates and fit each ID separately."
+}

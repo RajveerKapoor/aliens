@@ -1,0 +1,78 @@
+{
+  "request": {
+    "target_id": "both",
+    "label": "asassn_release",
+    "retrieved_utc": "2026-12-02T12:08:41.189402+00:00",
+    "method": "GET",
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/release",
+    "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/release",
+    "params": null,
+    "note": null,
+    "http_status": 200,
+    "response_bytes": 922,
+    "response_headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "922",
+      "Etag": "\"afe9108f89db52f9fa58116012ac2cd78c001553\""
+    },
+    "response_sha256": "0bbe3b0c4e224a730dfbb052cbe42cf214d3df234504931fbbdf619e44f7fd80",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/both/20261202T120841189281Z_asassn_release.raw",
+    "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/both/20261202T120841189281Z_asassn_release.request.json"
+  },
+  "response": {
+    "api_version": "3.1",
+    "release_id": "235572278394d67da9f8474dc1c8707717b6296a11eae72f1794ffd744d17419",
+    "error_models": [
+      "legacy"
+    ],
+    "datasets": {
+      "stars": {
+        "release_id": "235572278394d67da9f8474dc1c8707717b6296a11eae72f1794ffd744d17419",
+        "serve_id": "4d41e5339b1bf3f1",
+        "format": "ASASSN-packed-serving-1",
+        "n_stars": 164180266,
+        "n_rows": 1220080808518,
+        "n_images": 15344873,
+        "reference_epoch": 2015.5,
+        "state": "ready",
+        "scope": "full release",
+        "source_release_id": null,
+        "native_dictionary_count": 11483,
+        "bulk_formats": [
+          "sp3f",
+          "native-v1"
+        ]
+      },
+      "ss": {
+        "release_id": "b980bb261b9d7d1d49702ca601238ecedfb0c9acc87e7cf1566a09a8521a6c04",
+        "serve_id": "28305b2588ce0c8f",
+        "format": "ASASSN-ss-release-1",
+        "n_objects": 196860,
+        "n_observations": 2104432260,
+        "n_measurements": 12614685209,
+        "apertures": [
+          0.75,
+          1.0,
+          1.25,
+          1.5,
+          2.0,
+          3.0
+        ],
+        "bands": [
+          "g",
+          "V"
+        ],
+        "products": [
+          "red",
+          "sub"
+        ],
+        "state": "ready",
+        "scope": "full release"
+      }
+    },
+    "server": {
+      "version": "1.0.0",
+      "instance": "UH V3 full release"
+    }
+  }
+}
