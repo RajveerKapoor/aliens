@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS n FROM gaiadr4.nss_two_body_orbit

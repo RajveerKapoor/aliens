@@ -1,0 +1,1 @@
+SELECT solution_type, COUNT(*) AS n FROM gaiadr4.nss_two_body_orbit_supp GROUP BY solution_type
