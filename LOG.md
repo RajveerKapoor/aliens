@@ -31,3 +31,15 @@ Times IST, 2 Dec 2026.
 STATUS: No genuinely new (unpublished, non-Gaia-listed) BH candidate found yet. Strongest items are in Gaia's own public table.
 - 17:28 User (via main): "Keep hunting", continue outside Gaia's list.
 - 17:30-17:35 Long-retry background job (cloud browser lease L-bi76kzxyy4ps5rbwwgj3zzplclgwsslh, tab 1, window.__r3) running: SB1 high-mass-function list, relaxed astrometric mass function (plx S/N>5), nss_masses. Still 429 throughout. Wake set for ~17:40 to collect, vet against BHOI table, and report only a real result or blocker.
+- 17:55 Long-retry job returned nothing in 25 min: ESA anonymous TAP queue still 429 for every query (SB1 high mass function, relaxed astrometric f, nss_masses). Lease released. Outside-the-table search not completed. Data in hand: full BHOI table (126 rows), 43-row astrometric-f list, 5 vetted outside-table sources (red giants, not claimable), vari_compact_companion (100 rows).
+- Next steps when the queue clears (or with an ESA archive login): (1) SB1 spectroscopic orbits with mass_function>3 not in BHOI; (2) nss_masses; (3) nss_acceleration_astro for long-period dark companions; (4) cross-match with known X-ray/NS lists.
+- 18:06-18:14 Wake attempt. 20 TAP tries: sb1 query 429 x~17 plus a few HTTP 500 (server error, may be query-specific); relaxed astrometric query (Orbital, plx S/N>5, a0 S/N>5, P 20-3000 d, f>4) got through: 72 rows, 9 not in BHOI table. Two already vetted (red giants). Seven new, vetted with gaia_source:
+  5340530629846883456 G12.65 BP-RP1.27 plx0.135 (S/N 15) RV -6.3
+  1859270249868701056 G13.70 BP-RP2.33 plx0.100 (S/N 9) RV -70.7
+  4150088638876901888 G12.68 BP-RP2.48 plx0.129 (S/N 12) RV 8.4
+  5256805503783961472 G14.96 BP-RP2.61 plx0.157 (S/N 11) RV -26.5
+  2174950822855561984 G12.43 BP-RP1.41 plx0.109 (S/N 14) no RV
+  5605647725392590464 G12.73 BP-RP1.74 plx0.089 (S/N 15) RV 86.3
+  4117287385183501696 G12.72 BP-RP1.55 plx0.100 (S/N 9) RV 18.3
+  All at 7-11 kpc: absolute G about -2 to -3, luminous red giants. Photocentre mass function is not trustworthy there (luminous, variable). Not claimable. Dead ends.
+- Pending: SB1 spectroscopic mass-function query still blocked (429/500), nss_masses, nss_acceleration_astro. Lease released. Next wake in 30 min.
