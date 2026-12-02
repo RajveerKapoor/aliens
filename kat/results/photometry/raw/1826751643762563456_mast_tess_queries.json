@@ -1,0 +1,30 @@
+{
+  "query_criteria": {
+    "ra_deg": 298.24696617734537,
+    "dec_deg": 21.72366643914536,
+    "radius_arcsec": 5.0,
+    "obs_collection": "TESS",
+    "dataproduct_type": "timeseries"
+  },
+  "timeseries_observations": [],
+  "tesscut_sectors": [
+    {
+      "sectorName": "tess-s0014-1-3",
+      "sector": "14",
+      "camera": "1",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0041-1-3",
+      "sector": "41",
+      "camera": "1",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0081-2-4",
+      "sector": "81",
+      "camera": "2",
+      "ccd": "4"
+    }
+  ]
+}

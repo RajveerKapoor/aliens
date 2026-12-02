@@ -1,0 +1,46 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-02T11:58:56 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-02T11:58:56	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable3&-c=298.2469661773+21.7236664391&-c.rs=5.0000&-out.max=100&-out.form=TSV&-out.add=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.246966+21.723666,rs=5.	
+#Constraint -out.add=_r
+
+#RESOURCE=yCat_22490018
+#Name: J/ApJS/249/18
+#Title: The ZTF catalog of periodic variable stars (Chen+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	creator=Chen X.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249...18C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/18	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22490018	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_249_18_table3:
+#Name: J/ApJS/249/18/table3
+#Title: ZTF suspected variables catalog
+#Column	_r	(F4.2)	Distance from center (298.24697+21.72367)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	gmag	(F6.3)	[11.1/22.1]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.6]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Per-g	(F11.7)	[0.02/969]? Period determined in g band	[ucd=time.period]
+#Column	Per-r	(F11.7)	[0.02/956]? Period determined in r band	[ucd=time.period]
+#Column	gAmp	(F6.3)	[0.01/6]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.008/5.7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	Ng	(I4)	[0/1220] Number of detections in g band	[ucd=meta.number]
+#Column	Nr	(I4)	[0/1668] Number of detections in r band	[ucd=meta.number]
+#Column	log(FAP-g)	(F8.3)	[-124.4/0] False alarm probability in g band	[ucd=stat.fit.goodness]
+#Column	log(FAP-r)	(F8.3)	[-115.5/0] False alarm probability in r band	[ucd=stat.fit.goodness]
