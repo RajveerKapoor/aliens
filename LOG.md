@@ -43,3 +43,4 @@ STATUS: No genuinely new (unpublished, non-Gaia-listed) BH candidate found yet. 
   4117287385183501696 G12.72 BP-RP1.55 plx0.100 (S/N 9) RV 18.3
   All at 7-11 kpc: absolute G about -2 to -3, luminous red giants. Photocentre mass function is not trustworthy there (luminous, variable). Not claimable. Dead ends.
 - Pending: SB1 spectroscopic mass-function query still blocked (429/500), nss_masses, nss_acceleration_astro. Lease released. Next wake in 30 min.
+- 18:36-18:45 Wake attempt: ~50 TAP tries (solution-type count, SB1 mass_function>3 list): all 429, occasional HTTP 500. Nothing returned. Lease released. Backed wake interval off to 60 min. Pending: SB1 list, nss_masses, nss_acceleration_astro.
