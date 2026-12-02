@@ -1,0 +1,1 @@
+{"error":"not_indexed","message":"The requested TESS light curve is awaiting indexing.","request_id":"2972bc437090e55b9951c55d75ea7da5","details":{"unindexed_sectors":[18,58,86],"diagnostics":true}}

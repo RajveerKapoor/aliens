@@ -1,0 +1,42 @@
+{
+  "target_id": "514726752123834240",
+  "label": "mast_tess_timeseries_observations",
+  "retrieved_utc": "2026-12-02T12:09:03.297584+00:00",
+  "method": "POST",
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "requested_url": "https://mast.stsci.edu/api/v0/invoke",
+  "params": null,
+  "note": null,
+  "form_data": {
+    "request": "{\"service\":\"Mast.Caom.Filtered.Position\",\"format\":\"json\",\"params\":{\"columns\":\"*\",\"filters\":[{\"paramName\":\"obs_collection\",\"values\":[\"TESS\"]},{\"paramName\":\"dataproduct_type\",\"values\":[\"timeseries\"]}],\"position\":\"34.420579560064,63.431067965058,0.001388888889\"}}"
+  },
+  "request_json": {
+    "service": "Mast.Caom.Filtered.Position",
+    "format": "json",
+    "params": {
+      "columns": "*",
+      "filters": [
+        {
+          "paramName": "obs_collection",
+          "values": [
+            "TESS"
+          ]
+        },
+        {
+          "paramName": "dataproduct_type",
+          "values": [
+            "timeseries"
+          ]
+        }
+      ],
+      "position": "34.420579560064,63.431067965058,0.001388888889"
+    }
+  },
+  "http_status": 200,
+  "response_bytes": 1550,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "response_sha256": "58d869fb83c91b9b038e9210e65bff799770c6e0c4fee4fea7e766df098bf8ca",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120903297338Z_mast_tess_timeseries_observations.raw"
+}

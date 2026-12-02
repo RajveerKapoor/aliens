@@ -1,0 +1,25 @@
+{
+  "target_id": "514726752123834240",
+  "label": "tess_source_release_pinned_retry",
+  "retrieved_utc": "2026-12-02T12:13:14.235376+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270?release=tess-t18-a67c532631a0",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270",
+  "params": [
+    [
+      "release",
+      "tess-t18-a67c532631a0"
+    ]
+  ],
+  "form_data": null,
+  "note": null,
+  "http_status": 503,
+  "response_bytes": 158,
+  "response_sha256": "1b13228e8b819ab1d9f52f6b8a5f9512d5c037b5cc326e84b938458d8735dce3",
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "158",
+    "Retry-After": "30"
+  },
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121314235324Z_tess_source_release_pinned_retry.raw"
+}
