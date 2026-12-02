@@ -46,3 +46,4 @@ STATUS: No genuinely new (unpublished, non-Gaia-listed) BH candidate found yet. 
 - 18:36-18:45 Wake attempt: ~50 TAP tries (solution-type count, SB1 mass_function>3 list): all 429, occasional HTTP 500. Nothing returned. Lease released. Backed wake interval off to 60 min. Pending: SB1 list, nss_masses, nss_acceleration_astro.
 - 19:34-19:40 Wake attempt: 30 tries of the SB1 mass_function>3 query, all 429. Lease released. Wake interval backed off to 120 min. Pending: SB1 list, nss_masses, nss_acceleration_astro.
 - 20:17-20:22 Wake attempt: SB1 query 12 tries, nss_masses 9+ tries, all 429. Lease released. Next wake in ~2 h (interval 120 min, max back-off).
+- 22:18-22:22 Wake attempt: SB1 mass_function>3 query, 20 tries, all 429. Lease released. Next wake ~00:20 IST.
