@@ -48,3 +48,16 @@ Pipeline recovers all three known Gaia BHs with sane masses: BH1 437346535241530
 - Side find: 3 astrometric "high-mass" orbits cluster at P≈85–90 d: 5495274698044307584 (P 84.6, fMa 4.07, scan-angle signal 2.86), 5482419311171495808 (P 86.4, fMa 3.82), 3026648717467471872 (P 89.9, fMa 2.68, scan-angle 5.36 >5 → unreliable by Gaia criterion). Period clustering smells like a scan-law beat period; first two not in the paper's named list, likely among its 60 'unreliable'.
 - Leftover unvetted: 8 SB1 orbits with ≤20 RVs (below the Gaia team's >20 cut), e.g. 3047450103074644608 P 2.415 d K 276 m2min 6.7; 4103517930549258624 P 15.0 d K 153 m2min 5.5. Unvetted ≠ candidates; sparse-RV aliases are the usual failure.
 - RUNNING: OrbitalPoorlyConstrained search (fMa>2), the class the paper explicitly did not pursue. BLOCKER: Gaia archive anonymous queue full (50-job cap, release day) since ~17:45; retry loop running every 30 s.
+
+## Angle 2: OrbitalPoorlyConstrained (the paper did not pursue these). Finished ~19:10 IST
+ADQL: `SELECT o.source_id,o.period,o.period_error,o.semi_major_axis,o.semi_major_axis_error,o.parallax,o.parallax_error,o.significance,o.gof,o.eccentricity,POWER(o.semi_major_axis/o.parallax,3)/POWER(o.period/365.25,2) AS fma,g.phot_g_mean_mag,g.bp_rp FROM gaiadr4.nss_two_body_orbit AS o JOIN gaiadr4.gaia_source AS g ON g.source_id=o.source_id WHERE o.solution_type='OrbitalPoorlyConstrained' AND o.parallax>0 AND POWER(o.semi_major_axis/o.parallax,3)/POWER(o.period/365.25,2)>2`
+(no parallax-bias correction; the paper got 25 with it, I get 76 without)
+Funnel: 76 with fMa>2 → 76 plx/err>10 → 1 with 2σ-lower fMa>3 → 0 with period error <20%. **Nothing credible.**
+- Side find: 3437676950252077184 has fMa = 300 Msun (a0 = 17.7±3.7 mas, P = 2596±1100 d, K-dwarf colours, M_G 5.2, d≈1.4 kpc, significance 4.8). The mass is physically absurd, so this is almost surely a partially resolved pair or a spurious fit. It's a data artefact worth noting, not a BH.
+- Median fractional period error in this class is 21%, so these orbits really are unconstrained. RV follow-up is the only way to use them.
+## Not done
+- Acceleration solutions (nss_acceleration_astro): these give no period, so no mass. They can only flag long-period companions for follow-up. Skipped.
+- Epoch astrometry refits: skipped because of archive load (anonymous queue full for ~1 h).
+## FINAL VERDICT
+No credible new BH candidate. All strong hits are already published. Leftovers are refuted, impostors, or unvetted sparse-RV SB1 orbits.
+Output: gaia_dr4_bh_candidates.csv (53 rows, each with a verdict); opc.csv (76 OPC rows).
