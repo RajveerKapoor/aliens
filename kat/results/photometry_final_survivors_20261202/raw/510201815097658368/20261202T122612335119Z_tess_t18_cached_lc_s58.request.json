@@ -1,0 +1,27 @@
+{
+  "target_id": "510201815097658368",
+  "label": "tess_t18_cached_lc_s58",
+  "retrieved_utc": "2026-12-02T12:26:12.334716+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=58&quality=all&format=csv&release=tess-t18-a67c532631a0",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+  "params": {
+    "sectors": "58",
+    "quality": "all",
+    "format": "csv",
+    "release": "tess-t18-a67c532631a0"
+  },
+  "http_status": 503,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "133",
+    "Retry-After": "30"
+  },
+  "truncated_at_cap": false,
+  "response_bytes": 133,
+  "response_sha256": "fbcb245687dfb82e7e896f5afe7f64745f24a13f4f7a4bb1d8274aa69a8a8ae6",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612335119Z_tess_t18_cached_lc_s58.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612335119Z_tess_t18_cached_lc_s58.request.json",
+  "response_text": "{\"error\":\"dataset_unavailable\",\"message\":\"A published TESS index could not be read.\",\"request_id\":\"3b0d960fde36aaf38d2baf98dbf3f082\"}",
+  "response_json": null
+}
