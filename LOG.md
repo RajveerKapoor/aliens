@@ -55,3 +55,4 @@ STATUS: No genuinely new (unpublished, non-Gaia-listed) BH candidate found yet. 
 - 10:20-10:24 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~12:20 IST.
 - 12:21-12:25 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~14:20 IST.
 - 14:21-14:26 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~16:20 IST (worker lifetime ends 17:04 IST).
+- 16:22-16:26 (3 Dec) FINAL wake: SB1 query 20 tries, all 429. Lease released, recurring wake deleted (agent lifetime ends 17:04 IST). Search outside Gaia's own BH table NOT completed. Unrun: SB1 spectroscopic list, nss_masses, nss_acceleration_astro. Retry needs a less loaded archive or an ESA login.
