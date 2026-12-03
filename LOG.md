@@ -51,3 +51,4 @@ STATUS: No genuinely new (unpublished, non-Gaia-listed) BH candidate found yet. 
 - 02:18-02:23 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~04:20 IST.
 - 04:19-04:23 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~06:20 IST.
 - 06:19-06:23 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~08:20 IST.
+- 08:20-08:23 (3 Dec) Wake attempt: SB1 query 20 tries, all 429. Lease released. Next wake ~10:20 IST.
