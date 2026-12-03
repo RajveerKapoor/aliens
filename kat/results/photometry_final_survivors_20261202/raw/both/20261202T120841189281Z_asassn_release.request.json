@@ -1,0 +1,19 @@
+{
+  "target_id": "both",
+  "label": "asassn_release",
+  "retrieved_utc": "2026-12-02T12:08:41.189402+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/release",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/release",
+  "params": null,
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 922,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "922",
+    "Etag": "\"afe9108f89db52f9fa58116012ac2cd78c001553\""
+  },
+  "response_sha256": "0bbe3b0c4e224a730dfbb052cbe42cf214d3df234504931fbbdf619e44f7fd80",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/both/20261202T120841189281Z_asassn_release.raw"
+}

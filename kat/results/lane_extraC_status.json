@@ -1,0 +1,11 @@
+{
+  "lane": "extraC",
+  "last_attempted": "37",
+  "errors": [
+    {
+      "part": "44",
+      "error": "HTTPError('502 Server Error: Proxy Error for url: https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=2000000&QUERY=SELECT+n.source_id%2Cs.ra%2Cs.dec%2Cs.parallax%2Cs.parallax_error%2Cs.tentative_parallax_bias%2Cs.winning_source_id_astro%2Cs.astrometry_origin%2Cs.unreliable_astrometry%2Cs.phot_g_mean_mag%2Cs.phot_bp_mean_mag%2Cs.phot_rp_mean_mag%2Cs.teff%2Cs.logg%2Cs.ag%2Cs.ebpminrp%2Cs.ecl_lat%2Cs.nu_eff_used_in_astrometry%2Cs.fraction_double_lined%2Cs.blended%2Cs.rv_assumed_sb2+FROM+gaiadr4.nss_two_body_orbit+AS+n+LEFT+OUTER+JOIN+gaiadr4.gaia_source+AS+s+ON+n.source_id%3Ds.source_id+AND+s.source_id%3E%3D4400000000000000000+AND+s.source_id%3C4500000000000000000+WHERE+n.source_id%3E%3D4400000000000000000+AND+n.source_id%3C4500000000000000000')"
+    }
+  ],
+  "pipeline_sha256": "9327eccde6e35aea915276dc077858964d7679e002da4d880e1e3a4353fac6b6"
+}

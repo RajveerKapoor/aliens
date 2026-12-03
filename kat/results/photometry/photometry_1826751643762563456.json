@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-02T11:58:55.133247+00:00",
+  "source_id": "1826751643762563456",
+  "input_position": {
+    "ra_deg": 298.24696617734537,
+    "dec_deg": 21.72366643914536,
+    "coordinate_epoch_year": null,
+    "pmra_cosdec_masyr": null,
+    "pmdec_masyr": null,
+    "ra_error_mas": null,
+    "dec_error_mas": null,
+    "pmra_error_masyr": null,
+    "pmdec_error_masyr": null,
+    "identifier_type": "string"
+  },
+  "search_radius_arcsec": 5.0,
+  "uncertainty_diagnostic": {
+    "ztf_2019_proxy_1sigma_arcsec": null,
+    "asassn_v3_2015_5_1sigma_arcsec": null,
+    "warning": "Approximate independent errors, no covariance; not a match probability."
+  },
+  "surveys": {
+    "ztf_periodic": {
+      "catalog": "J/ApJS/249/18/table2",
+      "title": "ZTF periodic variables, Chen et al. 2020 table 2",
+      "request_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=298.2469661773+21.7236664391&-c.rs=5.0000&-out.max=100&-out.form=TSV&-out.add=_r",
+      "center_deg": [
+        298.24696617734537,
+        21.72366643914536
+      ],
+      "radius_arcsec": 5.0,
+      "retrieved_utc": "2026-12-02T11:58:55.133303+00:00",
+      "http_status": 200,
+      "response_bytes": 3439,
+      "raw_response_path": "results/photometry/raw/1826751643762563456_ztf_periodic.tsv",
+      "sha256": "2d6785934f27a4fa6574b55c03aa550a1fcf2c810dfb465a1b6383e3fe032e21",
+      "status": "no_records_within_search_radius",
+      "match_count": 0,
+      "matches": [],
+      "interpretation": "No record returned in this cone is not evidence of non-variability."
+    },
+    "ztf_suspected": {
+      "catalog": "J/ApJS/249/18/table3",
+      "title": "ZTF suspected variables, Chen et al. 2020 table 3",
+      "request_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable3&-c=298.2469661773+21.7236664391&-c.rs=5.0000&-out.max=100&-out.form=TSV&-out.add=_r",
+      "center_deg": [
+        298.24696617734537,
+        21.72366643914536
+      ],
+      "radius_arcsec": 5.0,
+      "retrieved_utc": "2026-12-02T11:58:55.496304+00:00",
+      "http_status": 200,
+      "response_bytes": 2957,
+      "raw_response_path": "results/photometry/raw/1826751643762563456_ztf_suspected.tsv",
+      "sha256": "a05671739e9185bcaec9ee1b23c61e4953467c37eacd0a9a70af6539ce519f6d",
+      "status": "no_records_within_search_radius",
+      "match_count": 0,
+      "matches": [],
+      "interpretation": "No record returned in this cone is not evidence of non-variability."
+    },
+    "asas_sn_2021": {
+      "catalog": "II/366/catv2021",
+      "title": "ASAS-SN variable-star catalogue, 2021 snapshot",
+      "request_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=298.2469661773+21.7236664391&-c.rs=5.0000&-out.max=100&-out.form=TSV&-out.add=_r",
+      "center_deg": [
+        298.24696617734537,
+        21.72366643914536
+      ],
+      "radius_arcsec": 5.0,
+      "retrieved_utc": "2026-12-02T11:58:55.687888+00:00",
+      "http_status": 200,
+      "response_bytes": 4512,
+      "raw_response_path": "results/photometry/raw/1826751643762563456_asas_sn_2021.tsv",
+      "sha256": "0baead5aa3f8dd2d6967692ad6e0e221c4ba85700544a713c8a90af8434aa581",
+      "status": "no_records_within_search_radius",
+      "match_count": 0,
+      "matches": [],
+      "interpretation": "No record returned in this cone is not evidence of non-variability."
+    },
+    "asas_sn_legacy_database": {
+      "catalog": "ASAS-SN Variable Stars Database legacy search",
+      "request_url": "https://asas-sn.osu.edu/variables?ra=298.2469661773&dec=21.7236664391&radius=0.0833&show_non_periodic=on&show_without_class=on",
+      "radius_arcsec": 5.0,
+      "retrieved_utc": "2026-12-02T11:58:55.995931+00:00",
+      "http_status": 200,
+      "response_bytes": 31960,
+      "raw_response_path": "results/photometry/raw/1826751643762563456_asas_sn_legacy.html",
+      "sha256": "dda36e8d6c4f0ed1e4e4b26d3c2fa8619bd483a2520706d159c2c13799f12cd9",
+      "status": "no_records_within_search_radius",
+      "match_count": 0,
+      "matches": [],
+      "site_reported_total_light_curves": 0,
+      "interpretation": "No record returned by this database query; not evidence of non-variability."
+    },
+    "asas_sn_sky_patrol_v3": {
+      "catalog": "ASAS-SN Sky Patrol V3 star-cone coverage",
+      "request_url": "https://asassn-v3.ifa.hawaii.edu/v3/stars/cone?ra=298.2469661773&dec=21.7236664391&r=5.0000&format=json",
+      "center_deg": [
+        298.24696617734537,
+        21.72366643914536
+      ],
+      "radius_arcsec": 5.0,
+      "retrieved_utc": "2026-12-02T11:58:56.730641+00:00",
+      "http_status": 200,
+      "response_bytes": 343,
+      "raw_response_path": "results/photometry/raw/1826751643762563456_asassn_v3_cone.json",
+      "sha256": "d8c63d2740d58cfa239600094c3991aaa4a49f4845022657dfa7ef6e2c598bdf",
+      "status": "records_found",
+      "match_count": 1,
+      "matches": [
+        {
+          "star_id": "21231399",
+          "name": "AV3_195259.27+214325.2",
+          "ra": 298.2469682,
+          "dec": 21.7236704,
+          "pmra": -3.35,
+          "pmdec": -7.02,
+          "mag": 15.258344011,
+          "mag_err": 0.0132575581463,
+          "n_fields": 2,
+          "sep_arcsec": 0.015775641564767715,
+          "n_epochs_g": 4540,
+          "n_epochs_V": 745,
+          "source_identifier": "21231399",
+          "separation_arcsec_reported": 0.015775641564767715,
+          "input_position_sep_arcsec_recomputed": 0.015782225146291056,
+          "period_days": null,
+          "variability_type": null
+        }
+      ],
+      "interpretation": "Survey coverage/epoch counts do not by themselves establish variability subtype or period."
+    },
+    "mast_tess": {
+      "catalog": "MAST TESS time-series products and Tesscut sector discovery",
+      "astroquery_method": "Observations.query_criteria + Tesscut.get_sectors",
+      "query_endpoint": "https://mast.stsci.edu/api/v0/invoke (MAST API, astroquery wrapper)",
+      "criteria": {
+        "ra_deg": 298.24696617734537,
+        "dec_deg": 21.72366643914536,
+        "radius_arcsec": 5.0,
+        "obs_collection": "TESS",
+        "dataproduct_type": "timeseries"
+      },
+      "no_science_files_downloaded": true,
+      "retrieved_utc": "2026-12-02T11:58:57.013167+00:00",
+      "raw_response_path": "results/photometry/raw/1826751643762563456_mast_tess_queries.json",
+      "sha256": "fa0ccea318b3bccb493d697b074311899a5435a3e0afe4927b0b078fda63c322",
+      "timeseries_observations": {
+        "status": "no_products_within_search_radius",
+        "match_count": 0,
+        "matches": []
+      },
+      "tesscut_sectors": {
+        "status": "sectors_found",
+        "match_count": 3,
+        "matches": [
+          {
+            "sectorName": "tess-s0014-1-3",
+            "sector": "14",
+            "camera": "1",
+            "ccd": "3"
+          },
+          {
+            "sectorName": "tess-s0041-1-3",
+            "sector": "41",
+            "camera": "1",
+            "ccd": "3"
+          },
+          {
+            "sectorName": "tess-s0081-2-4",
+            "sector": "81",
+            "camera": "2",
+            "ccd": "4"
+          }
+        ],
+        "interpretation": "FFI coverage only, not a downloaded light curve."
+      }
+    }
+  },
+  "limits": [
+    "Non-detection is not evidence of non-variability; no automated identity decision.",
+    "ZTF CPVS coordinates are queried near the input position; 2019.0 is only a cone-center proxy when proper motion is supplied.",
+    "ASAS-SN Sky Patrol V3 positions use documented epoch 2015.5 when source epoch and proper motion are supplied.",
+    "No ZVAR DR1 query: its official API requires credentials; https://api.zvar.caltech.edu/imdiff/docs and https://arxiv.org/html/2611.16166v1.",
+    "No light-curve files downloaded. For selected survivors, use Sky Patrol V3 LC endpoint or Lightkurve search_tesscut on available sectors."
+  ]
+}

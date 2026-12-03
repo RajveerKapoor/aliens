@@ -1,0 +1,55 @@
+{
+  "source_id": "2020131304964980992",
+  "input_file": "results/corrected_ranked_provisional.csv",
+  "teff_K": 6833.1763,
+  "catalogue_Ag_mag": 5.8091,
+  "period_d": 2212.587611454266,
+  "K_kms": 28.201573584196503,
+  "eccentricity": 0.39094346029877086,
+  "orbital_a1_sini_AU": 5.279172146506382,
+  "hypothetical_sinusoidal_radial_displacement_AU": 5.735645220510464,
+  "conditional_fixed_logg_scenarios": [
+    {
+      "assumed_M1_solar": 0.6,
+      "fixed_logg_cgs": 1.5056,
+      "radius_solar": 22.66258462632822,
+      "radius_AU": 0.1053916078535237,
+      "orbital_a1_sini_over_radius": 50.09101060345837,
+      "sinusoidal_radial_displacement_over_radius": 54.4222195422052
+    },
+    {
+      "assumed_M1_solar": 1.0,
+      "fixed_logg_cgs": 1.5056,
+      "radius_solar": 29.257270946595142,
+      "radius_AU": 0.13605998068224,
+      "orbital_a1_sini_over_radius": 38.800329972378684,
+      "sinusoidal_radial_displacement_over_radius": 42.155269990120914
+    },
+    {
+      "assumed_M1_solar": 3.0,
+      "fixed_logg_cgs": 1.5056,
+      "radius_solar": 50.67507977031157,
+      "radius_AU": 0.2356627994184797,
+      "orbital_a1_sini_over_radius": 22.401380954199134,
+      "sinusoidal_radial_displacement_over_radius": 24.33835647655766
+    },
+    {
+      "assumed_M1_solar": 9.168458,
+      "fixed_logg_cgs": 1.5056,
+      "radius_solar": 88.58944146672752,
+      "radius_AU": 0.4119822972079398,
+      "orbital_a1_sini_over_radius": 12.81407522188223,
+      "sinusoidal_radial_displacement_over_radius": 13.922067184395335
+    },
+    {
+      "assumed_M1_solar": 10.0,
+      "fixed_logg_cgs": 1.5056,
+      "radius_solar": 92.5196143119112,
+      "radius_AU": 0.43025943735438893,
+      "orbital_a1_sini_over_radius": 12.269741667881469,
+      "sinusoidal_radial_displacement_over_radius": 13.330666854812584
+    }
+  ],
+  "uncertainty": "No logg/extinction systematics or RV-epoch phase comparison included; these are not bounds. M1/logg/Teff are not independent of the catalogue stellar model.",
+  "interpretation": "A simple coherent radial-piston interpretation of this long-period RV amplitude would imply displacement many model stellar radii. This motivates skepticism of that specific pulsation alternative, but does not prove an orbit or exclude atmospheric/nonradial variability, blends, aliases, or an ordinary luminous companion. High Ag also makes a single-star optical SED inadequate for companion exclusion."
+}

@@ -1,0 +1,5 @@
+The independent F-star audit prose incorrectly called72.9 a percent. The machine-readable value and companion_visibility code both give a dimensionless ratio72.89841457015898. It is7289.841457percent of the observed total flux, not72.9percent. The coordinator repeated the prose error and explicitly retracts it.
+
+The nominal primary-mass model gives M2min6.983770054620688 solar masses. The dwarf-sequence interpolation predicts MG=-1.710685962835862 against intrinsic total MG=2.946109245101779, so flux ratio=10**(-0.4*(MGcomp-MGtotal))=72.89841457015898. This simple same-distance equal-extinction dwarf model is over the total-light budget. It does not establish a robust exclusion of all luminous binaries, triples, alternate primary masses, extinction/distance errors or faulty RV orbits. No BH promotion follows.
+
+Original audit report and summary remain unchanged as provenance. Corrected source-specific hold manifest and this erratum take precedence over its prose units. All table flux columns are ratios, never implicitly percentages. results/table_units_audit.json recomputes every emitted row's RV/astrometric mass functions and both dwarf-light diagnostics.

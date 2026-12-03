@@ -1,0 +1,227 @@
+{
+  "retrieved_utc": "2026-12-02T12:26:11.274520+00:00",
+  "tess_releases": {
+    "current": "tess-t18-a67c532631a0",
+    "previous": "tess-t17-9ed24031ff36"
+  },
+  "targets": {
+    "514726752123834240": {
+      "t18_source": {
+        "target_id": "514726752123834240",
+        "label": "tess_t18_source_retry",
+        "retrieved_utc": "2026-12-02T12:26:11.274536+00:00",
+        "method": "GET",
+        "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270?release=tess-t18-a67c532631a0",
+        "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270",
+        "params": {
+          "release": "tess-t18-a67c532631a0"
+        },
+        "http_status": 503,
+        "response_headers": {
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "158",
+          "Retry-After": "30"
+        },
+        "truncated_at_cap": false,
+        "response_bytes": 158,
+        "response_sha256": "7ead1f5151b7b7e176cce2a64b02a7f8e98079cfc013323fde5bc633efe2cecc",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611274716Z_tess_t18_source_retry.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611274716Z_tess_t18_source_retry.request.json",
+        "response_text": "{\"error\":\"dataset_unavailable\",\"message\":\"Part of the TESS catalogue is temporarily unreadable; retry later.\",\"request_id\":\"56f89ba2377c48501bb73c2ac1f9bf51\"}",
+        "response_json": {
+          "error": "dataset_unavailable",
+          "message": "Part of the TESS catalogue is temporarily unreadable; retry later.",
+          "request_id": "56f89ba2377c48501bb73c2ac1f9bf51"
+        }
+      },
+      "t18_sectors": [],
+      "t17_source": {
+        "target_id": "514726752123834240",
+        "label": "tess_t17_source",
+        "retrieved_utc": "2026-12-02T12:26:11.657457+00:00",
+        "method": "GET",
+        "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270?release=tess-t17-9ed24031ff36",
+        "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270",
+        "params": {
+          "release": "tess-t17-9ed24031ff36"
+        },
+        "http_status": 409,
+        "response_headers": {
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "186"
+        },
+        "truncated_at_cap": false,
+        "response_bytes": 295,
+        "response_sha256": "4302c953ac9f99c5f12cc6f538b538c79a787a2de12c17a7f2bc6a5fab7ad9d2",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611657759Z_tess_t17_source.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611657759Z_tess_t17_source.request.json",
+        "response_text": "{\"error\":\"release_mismatch\",\"message\":\"requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page\",\"request_id\":\"424286e3f33f791a0c286c85f9566aa6\",\"details\":{\"requested_release\":\"tess-t17-9ed24031ff36\",\"served_release\":\"tess-t18-a67c532631a0\"}}",
+        "response_json": {
+          "error": "release_mismatch",
+          "message": "requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page",
+          "request_id": "424286e3f33f791a0c286c85f9566aa6",
+          "details": {
+            "requested_release": "tess-t17-9ed24031ff36",
+            "served_release": "tess-t18-a67c532631a0"
+          }
+        }
+      },
+      "t17_sectors": []
+    },
+    "510201815097658368": {
+      "t18_sectors_cached": [
+        18,
+        58
+      ],
+      "t17_source": {
+        "target_id": "510201815097658368",
+        "label": "tess_t17_source",
+        "retrieved_utc": "2026-12-02T12:26:11.729197+00:00",
+        "method": "GET",
+        "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867?release=tess-t17-9ed24031ff36",
+        "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867",
+        "params": {
+          "release": "tess-t17-9ed24031ff36"
+        },
+        "http_status": 409,
+        "response_headers": {
+          "Content-Type": "application/json; charset=utf-8",
+          "Content-Length": "186"
+        },
+        "truncated_at_cap": false,
+        "response_bytes": 295,
+        "response_sha256": "5fa4a3c4dca52949dca7719b581d859e854bf5d8e10a919f182ed6270969d789",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611729524Z_tess_t17_source.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611729524Z_tess_t17_source.request.json",
+        "response_text": "{\"error\":\"release_mismatch\",\"message\":\"requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page\",\"request_id\":\"f05185e1a66f6818ffe929f33ec03bfe\",\"details\":{\"requested_release\":\"tess-t17-9ed24031ff36\",\"served_release\":\"tess-t18-a67c532631a0\"}}",
+        "response_json": {
+          "error": "release_mismatch",
+          "message": "requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page",
+          "request_id": "f05185e1a66f6818ffe929f33ec03bfe",
+          "details": {
+            "requested_release": "tess-t17-9ed24031ff36",
+            "served_release": "tess-t18-a67c532631a0"
+          }
+        }
+      },
+      "t17_sectors": [],
+      "tess_lc": [
+        {
+          "target_id": "510201815097658368",
+          "label": "tess_t18_cached_lc_s18",
+          "retrieved_utc": "2026-12-02T12:26:11.805120+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=18&quality=all&format=csv&release=tess-t18-a67c532631a0",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+          "params": {
+            "sectors": "18",
+            "quality": "all",
+            "format": "csv",
+            "release": "tess-t18-a67c532631a0"
+          },
+          "http_status": 200,
+          "response_headers": {
+            "Content-Type": "text/csv; charset=utf-8",
+            "Content-Length": "85002",
+            "X-Sp3-Serve-Id": "b2da8620026d232a",
+            "X-Sp3-Rows": "1103",
+            "Etag": "\"e80d495b2a829740226f2f16d593c3f4d643644d\""
+          },
+          "truncated_at_cap": false,
+          "response_bytes": 305580,
+          "response_sha256": "759bed02b53eec41e6e0a5084ea78a2e735e54d5e1ba9a870a44fe0d690ce1d3",
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611805415Z_tess_t18_cached_lc_s18.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611805415Z_tess_t18_cached_lc_s18.request.json",
+          "response_text": "# format: TESS-SKY-PATROL-CSV 1\n# citation: Please cite Ricker et al. (2015) and the TESS Sky Patrol paper (Shappee et al., in preparation), and give TESS release tess-t18-a67c532631a0 (TESS source 462174611816513867). See https://asassn-v3.ifa.hawaii.edu/docs/citation.html\n# cite_1: Ricker, G. R., et al. 2015, Journal of Astronomical Telescopes, Instruments, and Systems, 1, 014003 (doi:10.1117/1.JATIS.1.1.014003)\n# cite_2: Shappee, B. J., et al., in preparation, \"Sky Patrol V3 TESS: Full-Frame Light Curves for Long-Timescale Variability\"\n# acknowledgement: This paper includes data collected by the TESS mission. Funding for the TESS mission is provided by NASA's Science Mission Directorate.\n# bibtex: @ARTICLE{2015JATIS...1a4003R,\n# bibtex:   author  = {{Ricker}, G.~R. and {Winn}, J.~N. and {Vanderspek}, R. and others},\n# bibtex:   title   = \"{Transiting Exoplanet Survey Satellite}\",\n# bibtex:   journal = {Journal of Astronomical Telescopes, Instruments, and Systems},\n# bibtex:   year  ",
+          "response_json": null,
+          "download_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_tess_tess-t18-a67c532631a0_s18.csv"
+        },
+        {
+          "target_id": "510201815097658368",
+          "label": "tess_t18_cached_lc_s58",
+          "retrieved_utc": "2026-12-02T12:26:12.334716+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=58&quality=all&format=csv&release=tess-t18-a67c532631a0",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+          "params": {
+            "sectors": "58",
+            "quality": "all",
+            "format": "csv",
+            "release": "tess-t18-a67c532631a0"
+          },
+          "http_status": 503,
+          "response_headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Content-Length": "133",
+            "Retry-After": "30"
+          },
+          "truncated_at_cap": false,
+          "response_bytes": 133,
+          "response_sha256": "fbcb245687dfb82e7e896f5afe7f64745f24a13f4f7a4bb1d8274aa69a8a8ae6",
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612335119Z_tess_t18_cached_lc_s58.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612335119Z_tess_t18_cached_lc_s58.request.json",
+          "response_text": "{\"error\":\"dataset_unavailable\",\"message\":\"A published TESS index could not be read.\",\"request_id\":\"3b0d960fde36aaf38d2baf98dbf3f082\"}",
+          "response_json": null
+        }
+      ],
+      "asassn_singleband": [
+        {
+          "target_id": "510201815097658368",
+          "label": "asassn_9235727_g_allrows",
+          "retrieved_utc": "2026-12-02T12:26:12.449800+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&rows=all&exclude_quality=0&format=csv",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc",
+          "params": {
+            "band": "g",
+            "rows": "all",
+            "exclude_quality": "0",
+            "format": "csv"
+          },
+          "http_status": 500,
+          "response_headers": {
+            "Content-Type": "application/json; charset=utf-8",
+            "Content-Length": "147"
+          },
+          "truncated_at_cap": false,
+          "response_bytes": 147,
+          "response_sha256": "df366ec72c95c03f5a59ca2dfa24e0f2aab0622fe2c35ffbb96b17f0af54eeba",
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612450160Z_asassn_9235727_g_allrows.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612450160Z_asassn_9235727_g_allrows.request.json",
+          "response_text": "{\"error\":\"internal_error\",\"message\":\"internal error (request_id 7580961bca4896a4d53d13b681bd3cc6)\",\"request_id\":\"7580961bca4896a4d53d13b681bd3cc6\"}",
+          "response_json": null
+        },
+        {
+          "target_id": "510201815097658368",
+          "label": "asassn_9235727_V_allrows",
+          "retrieved_utc": "2026-12-02T12:26:12.526413+00:00",
+          "method": "GET",
+          "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=V&rows=all&exclude_quality=0&format=csv",
+          "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc",
+          "params": {
+            "band": "V",
+            "rows": "all",
+            "exclude_quality": "0",
+            "format": "csv"
+          },
+          "http_status": 200,
+          "response_headers": {
+            "Content-Type": "text/csv; charset=utf-8",
+            "Content-Length": "38798",
+            "Etag": "W/\"4d41e5339b1bf3f1-907c4cf42ae8e5bd\"",
+            "X-Sp3-Serve-Id": "4d41e5339b1bf3f1",
+            "X-Sp3-Rows": "1044"
+          },
+          "truncated_at_cap": false,
+          "response_bytes": 114713,
+          "response_sha256": "0e595e36b5c16e4e60bc6eb0b15176efc0af8ab6b92c69efaf6010ed744081b1",
+          "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612526810Z_asassn_9235727_V_allrows.raw",
+          "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612526810Z_asassn_9235727_V_allrows.request.json",
+          "response_text": "# format: SP3-CSV 1\n# citation: Please cite the Sky Patrol V3 paper (Shappee et al., in prep.), Kochanek et al. (2017) and Shappee et al. (2014), and give release 235572278394d67d (serve_id 4d41e5339b1bf3f1). See https://asassn-v3.ifa.hawaii.edu/docs/citation.html\n# cite_1: Shappee, B. J., Kochanek, C. S., Stanek, K. Z., et al., in prep., \"ASAS-SN Sky Patrol V1.5 and V3: Recalibrated On-Demand Photometry and 100+ Million Static Light-Curves for Stars and Solar System Objects\"\n# cite_2: Kochanek, C. S., et al. 2017, PASP, 129, 104502 (doi:10.1088/1538-3873/aa80d9)\n# cite_3: Shappee, B. J., et al. 2014, ApJ, 788, 48 (doi:10.1088/0004-637X/788/1/48)\n# acknowledgement: ASAS-SN is supported by the Gordon and Betty Moore Foundation through grants GBMF5490 and GBMF10501, by the Alfred P. Sloan Foundation through grants G-2021-14192 and G-2026-79678, and by the U.S. National Science Foundation through grant AST-2407205.\n# bibtex: @UNPUBLISHED{Shappee2026SkyPatrolV3,\n# bibtex:   author  = {{Sha",
+          "response_json": null,
+          "download_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_asassn_V_allrows.csv"
+        }
+      ]
+    }
+  }
+}

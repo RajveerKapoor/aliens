@@ -1,0 +1,17 @@
+{
+  "published_bh_table": 1,
+  "obvious_SB2": 26,
+  "pulsation_model": 0,
+  "VIMO_model": 0,
+  "large_gof": 2115,
+  "low_parallax_snr": 143,
+  "poorly_constrained_model": 5291,
+  "scanangle_model": 0,
+  "period_in_25_63d": 1553,
+  "near_annual_2pct": 103,
+  "high_dynamic_signal": 5226,
+  "input_rows": 23530,
+  "preliminary_quality_kept": 3893,
+  "novelty_unchecked": 3892,
+  "incomplete_maxrec_suspected": false
+}

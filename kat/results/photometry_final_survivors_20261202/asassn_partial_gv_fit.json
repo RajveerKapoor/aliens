@@ -1,0 +1,294 @@
+{
+  "target_id": "510201815097658368",
+  "period_orbit_days": 656.237369,
+  "quality_mask": 1559,
+  "ASAS_g_partial_fields": [
+    {
+      "field": "F0110+62_1134",
+      "raw_rows": 3611,
+      "accepted_rows": 2472,
+      "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123100548548Z_asassn_g_field_1.raw",
+      "download_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_asassn_g_F0110p62-1134.csv"
+    },
+    {
+      "field": "F0126+58_1133",
+      "raw_rows": 1101,
+      "accepted_rows": 691,
+      "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123101662567Z_asassn_g_field_2.raw",
+      "download_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_asassn_g_F0126p58-1133.csv"
+    }
+  ],
+  "raw_V_rows": 1044,
+  "accepted_V_rows": 756,
+  "accepted_g_rows": 3163,
+  "n_total": 3919,
+  "time_span_days": 5416.126395852305,
+  "period_search_0p2_300": {
+    "status": "ok",
+    "n": 3919,
+    "span_days": 5416.126395852305,
+    "bands": [
+      "ASAS/V",
+      "ASAS/g"
+    ],
+    "groups": 6,
+    "period_search_days": [
+      0.2,
+      300.0
+    ],
+    "grid_spacing_days_approx": 3.692676008321389e-05,
+    "null_chi2": 17675.800441975658,
+    "delta_bic_at_peak": -4112.392886057454,
+    "top_peaks": [
+      {
+        "period_days": 0.49931774271230667,
+        "delta_chi2": 4145.487253250253,
+        "delta_bic_sinusoid_minus_null": -4112.392886057454,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.01386713049821894,
+            "peak_to_peak": 0.02773426099643788,
+            "phase_rad": -1.8025905726657314
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.2547606928647202,
+            "peak_to_peak": 0.5095213857294404,
+            "phase_rad": 0.12127211362794832
+          }
+        }
+      },
+      {
+        "period_days": 0.4993085363683968,
+        "delta_chi2": 4043.4195804736055,
+        "delta_bic_sinusoid_minus_null": -4010.325213280807,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.01917176278617587,
+            "peak_to_peak": 0.03834352557235174,
+            "phase_rad": -1.9140736107881973
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.25187440786447546,
+            "peak_to_peak": 0.5037488157289509,
+            "phase_rad": 0.12872364364610722
+          }
+        }
+      },
+      {
+        "period_days": 0.4993269493957193,
+        "delta_chi2": 3871.244065454457,
+        "delta_bic_sinusoid_minus_null": -3838.1496982616586,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.011990484186326165,
+            "peak_to_peak": 0.02398096837265233,
+            "phase_rad": -1.421128291167841
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.24485701557280848,
+            "peak_to_peak": 0.48971403114561696,
+            "phase_rad": 0.12908604715648228
+          }
+        }
+      },
+      {
+        "period_days": 0.49929933036397106,
+        "delta_chi2": 3630.8158889654624,
+        "delta_bic_sinusoid_minus_null": -3597.721521772664,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.02573526122784935,
+            "peak_to_peak": 0.0514705224556987,
+            "phase_rad": -1.8822403922244484
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.23802753465692258,
+            "peak_to_peak": 0.47605506931384517,
+            "phase_rad": 0.14014073225978738
+          }
+        }
+      },
+      {
+        "period_days": 0.49933615641865353,
+        "delta_chi2": 3252.8393880421922,
+        "delta_bic_sinusoid_minus_null": -3219.7450208493938,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.01456493368631433,
+            "peak_to_peak": 0.02912986737262866,
+            "phase_rad": -1.0300800662082248
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.22153563703180887,
+            "peak_to_peak": 0.44307127406361774,
+            "phase_rad": 0.15536676796817953
+          }
+        }
+      }
+    ]
+  },
+  "period_search_20_60": {
+    "status": "ok",
+    "n": 3919,
+    "span_days": 5416.126395852305,
+    "bands": [
+      "ASAS/V",
+      "ASAS/g"
+    ],
+    "groups": 6,
+    "period_search_days": [
+      20.0,
+      60.0
+    ],
+    "grid_spacing_days_approx": 3.692676008321389e-05,
+    "null_chi2": 17675.800441975658,
+    "delta_bic_at_peak": -399.9871453271914,
+    "top_peaks": [
+      {
+        "period_days": 22.598381600099483,
+        "delta_chi2": 433.08151251998993,
+        "delta_bic_sinusoid_minus_null": -399.9871453271914,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.010302042237591208,
+            "peak_to_peak": 0.020604084475182416,
+            "phase_rad": 3.0100611411842415
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.07330792812832726,
+            "peak_to_peak": 0.14661585625665452,
+            "phase_rad": -0.9699014396010843
+          }
+        }
+      },
+      {
+        "period_days": 22.617255360792416,
+        "delta_chi2": 431.0999411027915,
+        "delta_bic_sinusoid_minus_null": -398.00557390999296,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.010551445082728811,
+            "peak_to_peak": 0.021102890165457622,
+            "phase_rad": 3.019547945607641
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.07340585397102173,
+            "peak_to_peak": 0.14681170794204346,
+            "phase_rad": -0.9572640655291418
+          }
+        }
+      },
+      {
+        "period_days": 22.579539312883373,
+        "delta_chi2": 395.39485544205377,
+        "delta_bic_sinusoid_minus_null": -362.30048824925524,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.010084999594475076,
+            "peak_to_peak": 0.02016999918895015,
+            "phase_rad": 3.0068132201391946
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.06998480370272027,
+            "peak_to_peak": 0.13996960740544054,
+            "phase_rad": -0.9747159657140527
+          }
+        }
+      },
+      {
+        "period_days": 22.63616067388634,
+        "delta_chi2": 387.2881712809384,
+        "delta_bic_sinusoid_minus_null": -354.19380408813987,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.010888436388528705,
+            "peak_to_peak": 0.02177687277705741,
+            "phase_rad": 3.0350270740999994
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.06982190056294843,
+            "peak_to_peak": 0.13964380112589686,
+            "phase_rad": -0.9453592045437939
+          }
+        }
+      },
+      {
+        "period_days": 24.70085600983474,
+        "delta_chi2": 336.9064976548316,
+        "delta_bic_sinusoid_minus_null": -303.81213046203305,
+        "band_amplitudes": {
+          "ASAS/V": {
+            "semi_amplitude": 0.007263403518630485,
+            "peak_to_peak": 0.01452680703726097,
+            "phase_rad": -1.104458037579046
+          },
+          "ASAS/g": {
+            "semi_amplitude": 0.06556282200279963,
+            "peak_to_peak": 0.13112564400559926,
+            "phase_rad": 1.432371797127781
+          }
+        }
+      }
+    ]
+  },
+  "fixed_33p4973d": {
+    "period_days": 33.4973,
+    "n": 3919,
+    "bands": {
+      "ASAS/V": {
+        "delta_chi2": 4.569679093151734,
+        "semi_amplitude": 0.009185470341566875,
+        "peak_to_peak": 0.01837094068313375,
+        "phase_rad": -0.6095356759564763
+      },
+      "ASAS/g": {
+        "delta_chi2": 29.79334593517977,
+        "semi_amplitude": 0.019309246232677914,
+        "peak_to_peak": 0.03861849246535583,
+        "phase_rad": 0.5511973841343499
+      }
+    },
+    "delta_chi2": 34.363025028331506,
+    "delta_bic_sinusoid_minus_null": -1.2686578355329772
+  },
+  "fixed_33p5d": {
+    "period_days": 33.5,
+    "n": 3919,
+    "bands": {
+      "ASAS/V": {
+        "delta_chi2": 4.549510156118705,
+        "semi_amplitude": 0.009166481899788028,
+        "peak_to_peak": 0.018332963799576055,
+        "phase_rad": -0.6057719499356878
+      },
+      "ASAS/g": {
+        "delta_chi2": 29.188724490938007,
+        "semi_amplitude": 0.019116245423588214,
+        "peak_to_peak": 0.03823249084717643,
+        "phase_rad": 0.5554302062620504
+      }
+    },
+    "delta_chi2": 33.738234647056714,
+    "delta_bic_sinusoid_minus_null": -0.643867454258185
+  },
+  "fixed_656p237369d": {
+    "period_days": 656.237369,
+    "n": 3919,
+    "bands": {
+      "ASAS/V": {
+        "delta_chi2": 6.089553230101438,
+        "semi_amplitude": 0.011369793904736301,
+        "peak_to_peak": 0.022739587809472602,
+        "phase_rad": 1.4510397613014354
+      },
+      "ASAS/g": {
+        "delta_chi2": 171.27646967294766,
+        "semi_amplitude": 0.0448119147149026,
+        "peak_to_peak": 0.0896238294298052,
+        "phase_rad": 1.7923346649677703
+      }
+    },
+    "delta_chi2": 177.3660229030491,
+    "delta_bic_sinusoid_minus_null": -144.27165571025057
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "target_id": "510201815097658368",
+  "label": "tess_t18_cached_lc_s18",
+  "retrieved_utc": "2026-12-02T12:26:11.805120+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=18&quality=all&format=csv&release=tess-t18-a67c532631a0",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+  "params": {
+    "sectors": "18",
+    "quality": "all",
+    "format": "csv",
+    "release": "tess-t18-a67c532631a0"
+  },
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "text/csv; charset=utf-8",
+    "Content-Length": "85002",
+    "X-Sp3-Serve-Id": "b2da8620026d232a",
+    "X-Sp3-Rows": "1103",
+    "Etag": "\"e80d495b2a829740226f2f16d593c3f4d643644d\""
+  },
+  "truncated_at_cap": false,
+  "response_bytes": 305580,
+  "response_sha256": "759bed02b53eec41e6e0a5084ea78a2e735e54d5e1ba9a870a44fe0d690ce1d3",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611805415Z_tess_t18_cached_lc_s18.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122611805415Z_tess_t18_cached_lc_s18.request.json",
+  "response_text": "# format: TESS-SKY-PATROL-CSV 1\n# citation: Please cite Ricker et al. (2015) and the TESS Sky Patrol paper (Shappee et al., in preparation), and give TESS release tess-t18-a67c532631a0 (TESS source 462174611816513867). See https://asassn-v3.ifa.hawaii.edu/docs/citation.html\n# cite_1: Ricker, G. R., et al. 2015, Journal of Astronomical Telescopes, Instruments, and Systems, 1, 014003 (doi:10.1117/1.JATIS.1.1.014003)\n# cite_2: Shappee, B. J., et al., in preparation, \"Sky Patrol V3 TESS: Full-Frame Light Curves for Long-Timescale Variability\"\n# acknowledgement: This paper includes data collected by the TESS mission. Funding for the TESS mission is provided by NASA's Science Mission Directorate.\n# bibtex: @ARTICLE{2015JATIS...1a4003R,\n# bibtex:   author  = {{Ricker}, G.~R. and {Winn}, J.~N. and {Vanderspek}, R. and others},\n# bibtex:   title   = \"{Transiting Exoplanet Survey Satellite}\",\n# bibtex:   journal = {Journal of Astronomical Telescopes, Instruments, and Systems},\n# bibtex:   year  ",
+  "response_json": null
+}

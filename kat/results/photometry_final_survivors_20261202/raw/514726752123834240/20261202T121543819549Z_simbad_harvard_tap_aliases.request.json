@@ -1,0 +1,22 @@
+{
+  "target_id": "514726752123834240",
+  "label": "simbad_harvard_tap_aliases",
+  "retrieved_utc": "2026-12-02T12:15:43.819619+00:00",
+  "method": "POST",
+  "requested_url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "form_data": {
+    "request": "doQuery",
+    "lang": "adql",
+    "format": "text",
+    "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE CONTAINS(POINT('ICRS', b.ra, b.dec), CIRCLE('ICRS', 34.420579560064, 63.431067965058, 0.002777777778))=1 AND b.ra IS NOT NULL AND b.dec IS NOT NULL"
+  },
+  "note": null,
+  "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "http_status": 200,
+  "response_bytes": 76,
+  "response_sha256": "e9535cc9b4eba473fb5abc171c4794d832fa029ab874a22db87c0bfd1ba251b8",
+  "response_headers": {
+    "Content-Type": "text/plain;charset=UTF-8"
+  },
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121543819549Z_simbad_harvard_tap_aliases.raw"
+}

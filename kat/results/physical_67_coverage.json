@@ -1,0 +1,10 @@
+{
+  "input_rows": 111048,
+  "with_nominal_primary": 98472,
+  "missing_primary": 12576,
+  "corrected_native_bias": 69119,
+  "missing_native_bias_for_ast": 12148,
+  "nominal_model_over_2p5": 18,
+  "nominal_model_over_3p0": 9,
+  "pipeline_sha256": "f424346e0f01d74a8b27532152979182c30d79883af9c32f0e4fdfd68e8d6ff4"
+}

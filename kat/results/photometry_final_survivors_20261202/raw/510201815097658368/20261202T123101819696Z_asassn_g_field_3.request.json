@@ -1,0 +1,28 @@
+{
+  "target_id": "510201815097658368",
+  "star_id": "9235727",
+  "field": "F0144+62_1135",
+  "params": {
+    "band": "g",
+    "fields": "F0144+62_1135",
+    "rows": "all",
+    "exclude_quality": "0",
+    "format": "csv",
+    "coverage": "available"
+  },
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&fields=F0144%2B62_1135&rows=all&exclude_quality=0&format=csv&coverage=available",
+  "retrieved_utc": "2026-12-02T12:31:01.819975+00:00",
+  "status": 500,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "147"
+  },
+  "bytes": 147,
+  "sha256": "98bab5c235b4d7613e530fb2f984bb3035cc453e6b7d222b9c33e8c2146f70a4",
+  "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123101819696Z_asassn_g_field_3.raw",
+  "json": {
+    "error": "internal_error",
+    "message": "internal error (request_id 381df336a5d50af5ab1393fe4a155c46)",
+    "request_id": "381df336a5d50af5ab1393fe4a155c46"
+  }
+}

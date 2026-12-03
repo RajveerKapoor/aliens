@@ -1,0 +1,36 @@
+{
+  "target_id": "514726752123834240",
+  "label": "ztf_strict_catflags_zero",
+  "retrieved_utc": "2026-12-02T12:16:22.969381+00:00",
+  "method": "GET",
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves",
+  "requested_url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves",
+  "params": [
+    [
+      "POS",
+      "CIRCLE 34.420579560064 63.431067965058 0.001388888889"
+    ],
+    [
+      "BANDNAME",
+      "g"
+    ],
+    [
+      "BANDNAME",
+      "r"
+    ],
+    [
+      "BANDNAME",
+      "i"
+    ],
+    [
+      "BAD_CATFLAGS_MASK",
+      "65535"
+    ],
+    [
+      "FORMAT",
+      "ipac_table"
+    ]
+  ],
+  "form_data": null,
+  "note": "ReadTimeout: HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=180)"
+}

@@ -1,0 +1,8 @@
+{
+  "orbit_join_rows": 74457,
+  "expected_orbit_rows": 74457,
+  "unique_source_rows": 71083,
+  "count_matches": true,
+  "native_source_id_multiset_matches": true,
+  "left_join_preserves_missing_sources": true
+}

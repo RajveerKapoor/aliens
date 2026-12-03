@@ -1,0 +1,89 @@
+[
+  {
+    "target_id": "510201815097658368",
+    "label": "asassn_g_detected_attempt1",
+    "retrieved_utc": "2026-12-02T12:29:24.054487+00:00",
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&rows=detected&exclude_quality=1559&aperture=default&format=csv",
+    "params": {
+      "band": "g",
+      "rows": "detected",
+      "exclude_quality": "1559",
+      "aperture": "default",
+      "format": "csv"
+    },
+    "method": "GET",
+    "http_status": 500,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "147"
+    },
+    "response_bytes": 147,
+    "truncated_at_cap": false,
+    "sha256": "7ccce22907a2f91724d501a8361d60601828edea420e4f6cb7b381a2f717bb23",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924054451Z_asassn_g_detected_attempt1.raw",
+    "response_json": {
+      "error": "internal_error",
+      "message": "internal error (request_id f52ced9fa3e0d9b9b6a9844ed5881049)",
+      "request_id": "f52ced9fa3e0d9b9b6a9844ed5881049"
+    },
+    "metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924054451Z_asassn_g_detected_attempt1.request.json"
+  },
+  {
+    "target_id": "510201815097658368",
+    "label": "asassn_g_detected_attempt2",
+    "retrieved_utc": "2026-12-02T12:29:24.838179+00:00",
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&rows=detected&exclude_quality=0&aperture=default&format=csv",
+    "params": {
+      "band": "g",
+      "rows": "detected",
+      "exclude_quality": "0",
+      "aperture": "default",
+      "format": "csv"
+    },
+    "method": "GET",
+    "http_status": 500,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "147"
+    },
+    "response_bytes": 147,
+    "truncated_at_cap": false,
+    "sha256": "214ae67b99c7773e9cc4d605936eb572f23df030d43a50d7d46105284875c5ac",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924838150Z_asassn_g_detected_attempt2.raw",
+    "response_json": {
+      "error": "internal_error",
+      "message": "internal error (request_id 5858e14a7bd6ea73a0c3afac31793b09)",
+      "request_id": "5858e14a7bd6ea73a0c3afac31793b09"
+    },
+    "metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924838150Z_asassn_g_detected_attempt2.request.json"
+  },
+  {
+    "target_id": "510201815097658368",
+    "label": "asassn_g_detected_attempt3",
+    "retrieved_utc": "2026-12-02T12:29:24.911740+00:00",
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&rows=all&exclude_quality=1559&aperture=default&format=csv",
+    "params": {
+      "band": "g",
+      "rows": "all",
+      "exclude_quality": "1559",
+      "aperture": "default",
+      "format": "csv"
+    },
+    "method": "GET",
+    "http_status": 500,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "147"
+    },
+    "response_bytes": 147,
+    "truncated_at_cap": false,
+    "sha256": "c272c4a6610dd848d25c697e53f8223becbb3b8d9b8e64f30b3bd0435caffac0",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924911711Z_asassn_g_detected_attempt3.raw",
+    "response_json": {
+      "error": "internal_error",
+      "message": "internal error (request_id 1083f507a6b69f7b814e5e64cf3bfdb8)",
+      "request_id": "1083f507a6b69f7b814e5e64cf3bfdb8"
+    },
+    "metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122924911711Z_asassn_g_detected_attempt3.request.json"
+  }
+]

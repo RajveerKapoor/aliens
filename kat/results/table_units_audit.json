@@ -1,0 +1,29 @@
+{
+  "units": {
+    "f_RV": "solar masses, mass function not companion mass",
+    "F_corrected": "solar masses, photocentre function; dark-companion interpretation conditional",
+    "normal_MS_companion_G_flux_over_total": "dimensionless flux ratio, NOT percent; multiply by100 for percent"
+  },
+  "rows": 107281,
+  "f_RV": {
+    "finite_rows_checked": 8617,
+    "mismatches": 0,
+    "max_absolute_difference": 1.1368683772161603e-13
+  },
+  "F_corrected": {
+    "finite_rows_checked": 11165,
+    "mismatches": 0,
+    "max_absolute_difference": 0.0
+  },
+  "normal_MS_companion_G_flux_over_total_RV": {
+    "finite_rows_checked": 4759,
+    "mismatches": 0,
+    "max_absolute_difference": 0.0
+  },
+  "normal_MS_companion_G_flux_over_total_ast_dark": {
+    "finite_rows_checked": 2890,
+    "mismatches": 0,
+    "max_absolute_difference": 0.0
+  },
+  "all_checks_passed": true
+}

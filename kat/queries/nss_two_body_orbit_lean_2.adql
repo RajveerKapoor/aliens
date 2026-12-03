@@ -1,0 +1,1 @@
+SELECT source_id,solution_id,solution_type,period,eccentricity,semi_amplitude_primary,semi_major_axis,parallax FROM gaiadr4.nss_two_body_orbit WHERE source_id>=2000000000000000000 AND source_id<3000000000000000000

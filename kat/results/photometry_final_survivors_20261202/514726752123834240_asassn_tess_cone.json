@@ -1,0 +1,312 @@
+{
+  "target_id": "514726752123834240",
+  "label": "asassn_tess_cone",
+  "retrieved_utc": "2026-12-02T12:08:44.437036+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/cone?ra=34.420579560064&dec=63.431067965058&radius=30.0&limit=100&view=full",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/cone",
+  "params": [
+    [
+      "ra",
+      "34.420579560064"
+    ],
+    [
+      "dec",
+      "63.431067965058"
+    ],
+    [
+      "radius",
+      "30.0"
+    ],
+    [
+      "limit",
+      "100"
+    ],
+    [
+      "view",
+      "full"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 4338,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "4338",
+    "X-Sp3-Serve-Id": "b2da8620026d232a",
+    "X-Sp3-Rows": "3",
+    "Etag": "\"cc2c435be68a51c911bc90d4854fcaee4a8cdcd4\""
+  },
+  "response_sha256": "91b06224824bebb66eb76146753097e0e8678d223a0ca0a8e477cb197bdb1a17",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120844436996Z_asassn_tess_cone.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120844436996Z_asassn_tess_cone.request.json",
+  "status": "records_found",
+  "match_count": 3,
+  "matches": [
+    {
+      "source_id": "739176345760938270",
+      "ra": 34.42058079,
+      "dec": 63.4310686,
+      "epoch": 2015.5,
+      "pmra": -1.2400000095367432,
+      "pmdec": -1.0700000524520874,
+      "groups": [
+        "star"
+      ],
+      "catalog_ids": {
+        "refcat": "739176345760938270"
+      },
+      "mags": {
+        "G": 13.399999618530273,
+        "g": 15.180000305175781,
+        "r": 13.637999534606934,
+        "i": 12.831000328063965,
+        "T_est": 12.386359214782715,
+        "T_est_method": "G_BP_RP_colour"
+      },
+      "aperture_radius_pix": 1.5,
+      "crowding": {
+        "kind": "representative",
+        "contam_ratio": 0.47990837693214417,
+        "contam_fraction": 0.3242824971675873,
+        "note": "representative PRF/aperture model; per-footprint values in footprints[]"
+      },
+      "footprints": [
+        {
+          "key": "s0018-c2-d1",
+          "sector": 18,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0058-c2-d1",
+          "sector": 58,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0085-c2-d1",
+          "sector": 85,
+          "camera": 2,
+          "ccd": 1,
+          "state": "not_released",
+          "crowding": null
+        },
+        {
+          "key": "s0086-c2-d2",
+          "sector": 86,
+          "camera": 2,
+          "ccd": 2,
+          "state": "released",
+          "crowding": null
+        }
+      ],
+      "footprints_note": "master_v1 footprint membership (reverse_parts) + released field lookups; released = a released contribution exists in this release",
+      "availability": "released",
+      "sep_arcsec": 0.003073585126505738,
+      "footprints_crowding_note": "per-footprint crowding: see /v3/tess/sources/<id>",
+      "sector_load_hints": {
+        "18": {
+          "indexed": true,
+          "images": 1103
+        },
+        "58": {
+          "indexed": true,
+          "images": 11692
+        },
+        "86": {
+          "indexed": true,
+          "images": 10489
+        }
+      },
+      "indexed_sectors": [
+        18,
+        58,
+        86
+      ],
+      "input_position_sep_arcsec_recomputed": 0.003024389398982173,
+      "separation_arcsec_reported": 0.003073585126505738
+    },
+    {
+      "source_id": "739376124017174593",
+      "ra": 34.42988367,
+      "dec": 63.42572174,
+      "epoch": 2015.5,
+      "pmra": -0.5899999737739563,
+      "pmdec": -0.1899999976158142,
+      "groups": [
+        "star"
+      ],
+      "catalog_ids": {
+        "refcat": "739376124017174593"
+      },
+      "mags": {
+        "G": 14.744000434875488,
+        "g": 15.99899959564209,
+        "r": 14.864999771118164,
+        "i": 14.244000434875488,
+        "T_est": 13.869243621826172,
+        "T_est_method": "G_BP_RP_colour"
+      },
+      "aperture_radius_pix": 1.5,
+      "crowding": {
+        "kind": "representative",
+        "contam_ratio": 3.6967380046844482,
+        "contam_fraction": 0.7870862483978271,
+        "note": "representative PRF/aperture model; per-footprint values in footprints[]"
+      },
+      "footprints": [
+        {
+          "key": "s0018-c2-d1",
+          "sector": 18,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0058-c2-d1",
+          "sector": 58,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0085-c2-d1",
+          "sector": 85,
+          "camera": 2,
+          "ccd": 1,
+          "state": "not_released",
+          "crowding": null
+        },
+        {
+          "key": "s0086-c2-d2",
+          "sector": 86,
+          "camera": 2,
+          "ccd": 2,
+          "state": "released",
+          "crowding": null
+        }
+      ],
+      "footprints_note": "master_v1 footprint membership (reverse_parts) + released field lookups; released = a released contribution exists in this release",
+      "availability": "released",
+      "sep_arcsec": 24.39073471538688,
+      "footprints_crowding_note": "per-footprint crowding: see /v3/tess/sources/<id>",
+      "sector_load_hints": {
+        "18": {
+          "indexed": true,
+          "images": 1103
+        },
+        "58": {
+          "indexed": true,
+          "images": 11692
+        },
+        "86": {
+          "indexed": true,
+          "images": 10489
+        }
+      },
+      "indexed_sectors": [
+        18,
+        58,
+        86
+      ],
+      "input_position_sep_arcsec_recomputed": 24.390720509403025,
+      "separation_arcsec_reported": 24.39073471538688
+    },
+    {
+      "source_id": "739044189617166959",
+      "ra": 34.41442676,
+      "dec": 63.4237295,
+      "epoch": 2015.5,
+      "pmra": -1.0,
+      "pmdec": 0.46000000834465027,
+      "groups": [
+        "star"
+      ],
+      "catalog_ids": {
+        "refcat": "739044189617166959"
+      },
+      "mags": {
+        "G": 15.116999626159668,
+        "g": 16.3439998626709,
+        "r": 15.222999572753906,
+        "i": 14.61299991607666,
+        "T_est": 14.245447158813477,
+        "T_est_method": "G_BP_RP_colour"
+      },
+      "aperture_radius_pix": 1.5,
+      "crowding": {
+        "kind": "representative",
+        "contam_ratio": 5.034694194793701,
+        "contam_fraction": 0.8342915177345276,
+        "note": "representative PRF/aperture model; per-footprint values in footprints[]"
+      },
+      "footprints": [
+        {
+          "key": "s0018-c2-d1",
+          "sector": 18,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0058-c2-d1",
+          "sector": 58,
+          "camera": 2,
+          "ccd": 1,
+          "state": "released",
+          "crowding": null
+        },
+        {
+          "key": "s0085-c2-d1",
+          "sector": 85,
+          "camera": 2,
+          "ccd": 1,
+          "state": "not_released",
+          "crowding": null
+        },
+        {
+          "key": "s0086-c2-d2",
+          "sector": 86,
+          "camera": 2,
+          "ccd": 2,
+          "state": "released",
+          "crowding": null
+        }
+      ],
+      "footprints_note": "master_v1 footprint membership (reverse_parts) + released field lookups; released = a released contribution exists in this release",
+      "availability": "released",
+      "sep_arcsec": 28.215486204914065,
+      "footprints_crowding_note": "per-footprint crowding: see /v3/tess/sources/<id>",
+      "sector_load_hints": {
+        "18": {
+          "indexed": true,
+          "images": 1103
+        },
+        "58": {
+          "indexed": true,
+          "images": 11692
+        },
+        "86": {
+          "indexed": true,
+          "images": 10489
+        }
+      },
+      "indexed_sectors": [
+        18,
+        58,
+        86
+      ],
+      "input_position_sep_arcsec_recomputed": 28.21546942846614,
+      "separation_arcsec_reported": 28.215486204914065
+    }
+  ],
+  "epoch_note": "ASAS-SN TESS cone positions are epoch 2015.5; no PM propagation applied."
+}

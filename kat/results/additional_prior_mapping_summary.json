@@ -1,0 +1,9 @@
+{
+  "verified_DR3_records": 172,
+  "unique_DR3_IDs": 172,
+  "mapped_unique_DR3_IDs": 172,
+  "unmapped_DR3_IDs": [],
+  "probable_rows": 167,
+  "ambiguous_rows": 22,
+  "isolated_microlensing_numeric_ID_list_unresolved": true
+}

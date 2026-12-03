@@ -1,0 +1,14 @@
+{
+  "observations": {
+    "status": "COMPLETE",
+    "message": "",
+    "match_count": 0,
+    "observations": [],
+    "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120942779651Z_mast_tess_timeseries_observations.request.json",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120942779651Z_mast_tess_timeseries_observations.raw",
+    "radius_arcsec": 5.0
+  },
+  "products": [],
+  "lc_products": [],
+  "downloads": []
+}

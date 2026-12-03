@@ -1,0 +1,94 @@
+{
+  "514726752123834240": {
+    "harvard": {
+      "meta": {
+        "target_id": "514726752123834240",
+        "label": "simbad_exact_id_harvard",
+        "retrieved_utc": "2026-12-02T12:19:08.863216+00:00",
+        "method": "POST",
+        "requested_url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+        "form_data": {
+          "request": "doQuery",
+          "lang": "adql",
+          "format": "text",
+          "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 514726752123834240'"
+        },
+        "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+        "http_status": 200,
+        "response_bytes": 76,
+        "response_sha256": "e9535cc9b4eba473fb5abc171c4794d832fa029ab874a22db87c0bfd1ba251b8",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121908862873Z_simbad_exact_id_harvard.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121908862873Z_simbad_exact_id_harvard.request.json"
+      },
+      "response_text": "simbad_oid|main_id|ra|dec|otype|alias\n----------|-------|--|---|-----|-----\n"
+    },
+    "idia": {
+      "meta": {
+        "target_id": "514726752123834240",
+        "label": "simbad_exact_id_idia",
+        "retrieved_utc": "2026-12-02T12:19:10.176965+00:00",
+        "method": "POST",
+        "requested_url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+        "form_data": {
+          "request": "doQuery",
+          "lang": "adql",
+          "format": "text",
+          "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 514726752123834240'"
+        },
+        "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+        "http_status": 200,
+        "response_bytes": 76,
+        "response_sha256": "e9535cc9b4eba473fb5abc171c4794d832fa029ab874a22db87c0bfd1ba251b8",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121910176710Z_simbad_exact_id_idia.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121910176710Z_simbad_exact_id_idia.request.json"
+      },
+      "response_text": "simbad_oid|main_id|ra|dec|otype|alias\n----------|-------|--|---|-----|-----\n"
+    }
+  },
+  "510201815097658368": {
+    "harvard": {
+      "meta": {
+        "target_id": "510201815097658368",
+        "label": "simbad_exact_id_harvard",
+        "retrieved_utc": "2026-12-02T12:19:10.262032+00:00",
+        "method": "POST",
+        "requested_url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+        "form_data": {
+          "request": "doQuery",
+          "lang": "adql",
+          "format": "text",
+          "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 510201815097658368'"
+        },
+        "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+        "http_status": 200,
+        "response_bytes": 309,
+        "response_sha256": "60ba9fc75bbb8355db1c497223003a0121ea608d8136e1a817da1571926b6b42",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121910261828Z_simbad_exact_id_harvard.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121910261828Z_simbad_exact_id_harvard.request.json"
+      },
+      "response_text": "simbad_oid|     main_id      |        ra        |       dec       |otype|            alias            \n----------|------------------|------------------|-----------------|-----|-----------------------------\n19290811  |\"UCAC4 752-016449\"|21.521675320619583|60.20199497430057|\"SB*\"|\"Gaia DR3 510201815097658368\"\n"
+    },
+    "idia": {
+      "meta": {
+        "target_id": "510201815097658368",
+        "label": "simbad_exact_id_idia",
+        "retrieved_utc": "2026-12-02T12:19:10.524213+00:00",
+        "method": "POST",
+        "requested_url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+        "form_data": {
+          "request": "doQuery",
+          "lang": "adql",
+          "format": "text",
+          "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 510201815097658368'"
+        },
+        "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync",
+        "http_status": 200,
+        "response_bytes": 309,
+        "response_sha256": "60ba9fc75bbb8355db1c497223003a0121ea608d8136e1a817da1571926b6b42",
+        "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121910523896Z_simbad_exact_id_idia.raw",
+        "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T121910523896Z_simbad_exact_id_idia.request.json"
+      },
+      "response_text": "simbad_oid|     main_id      |        ra        |       dec       |otype|            alias            \n----------|------------------|------------------|-----------------|-----|-----------------------------\n19290811  |\"UCAC4 752-016449\"|21.521675320619583|60.20199497430057|\"SB*\"|\"Gaia DR3 510201815097658368\"\n"
+    }
+  }
+}

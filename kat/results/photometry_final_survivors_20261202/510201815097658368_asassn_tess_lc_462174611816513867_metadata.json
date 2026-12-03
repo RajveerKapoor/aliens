@@ -1,0 +1,37 @@
+{
+  "target_id": "510201815097658368",
+  "label": "asassn_tess_lc_462174611816513867",
+  "retrieved_utc": "2026-12-02T12:09:05.956664+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc?sectors=all&quality=all&format=csv&diagnostics=1",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867/lc",
+  "params": [
+    [
+      "sectors",
+      "all"
+    ],
+    [
+      "quality",
+      "all"
+    ],
+    [
+      "format",
+      "csv"
+    ],
+    [
+      "diagnostics",
+      "1"
+    ]
+  ],
+  "note": null,
+  "http_status": 404,
+  "response_bytes": 195,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "195"
+  },
+  "response_sha256": "fa0b8494d5f56181168cca0dfaa8f228ce3b52fc5a77a10a7d61b887d268107b",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120905956611Z_asassn_tess_lc_462174611816513867.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120905956611Z_asassn_tess_lc_462174611816513867.request.json",
+  "status": "http_error"
+}

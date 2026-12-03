@@ -1,0 +1,42 @@
+{
+  "target_id": "510201815097658368",
+  "label": "ztf_irsa_lightcurves",
+  "retrieved_utc": "2026-12-02T12:09:21.062927+00:00",
+  "method": "GET",
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+21.521683152150+60.201991116723+0.001388888889&BANDNAME=g&BANDNAME=r&BANDNAME=i&BAD_CATFLAGS_MASK=32768&FORMAT=ipac_table",
+  "requested_url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves",
+  "params": [
+    [
+      "POS",
+      "CIRCLE 21.521683152150 60.201991116723 0.001388888889"
+    ],
+    [
+      "BANDNAME",
+      "g"
+    ],
+    [
+      "BANDNAME",
+      "r"
+    ],
+    [
+      "BANDNAME",
+      "i"
+    ],
+    [
+      "BAD_CATFLAGS_MASK",
+      "32768"
+    ],
+    [
+      "FORMAT",
+      "ipac_table"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 73393,
+  "response_headers": {
+    "Content-Type": "text/html"
+  },
+  "response_sha256": "849f2f185d36bd5d6e8a4af3bb43bda6a88ca78bc1d515c9f69cbc0871c6c177",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120921062872Z_ztf_irsa_lightcurves.raw"
+}

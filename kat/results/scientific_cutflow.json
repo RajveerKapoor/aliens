@@ -1,0 +1,92 @@
+{
+  "physical_rows": 5938714,
+  "current_version_physical_rows": 5938714,
+  "expected_native_rows": 5938714,
+  "physical_pipeline_sha256": "f424346e0f01d74a8b27532152979182c30d79883af9c32f0e4fdfd68e8d6ff4",
+  "legacy_rows": 0,
+  "never_processed_rows": 0,
+  "catalogue_overlapping_diagnostics_not_sequential_cuts": {
+    "novelty_ambiguous_crossrelease_match": 0,
+    "source_astrometry_quality_hold": 4485743,
+    "published_compact_match": 1162,
+    "catalogue_flag_missing_or_unknown": 0,
+    "catalogue_fit_warning": 1544861,
+    "catalogue_scan_warning": 1061,
+    "catalogue_double_lines": 1200117,
+    "gof_missing_or_high": 1005696,
+    "rv_amplitude_weak_or_missing": 2146,
+    "ast_parallax_weak_or_missing": 693525,
+    "nonstandard_orbit": 1750659,
+    "giant_review_needed": 2061108,
+    "alias_review_needed": 223309,
+    "plausible_mass_in_either_model": 5643,
+    "needs_primary_model": 772038,
+    "needs_native_bias": 660232,
+    "blend_flag": 2307
+  },
+  "retained_scheduling_queue_native_rows": 107281,
+  "retained_scheduling_queue_sources": 106445,
+  "outside_followup_queue_not_scientifically_rejected": 5831433,
+  "covariance_request_priority_rows": 9301,
+  "covariance_deferred_rows_retained": 97980,
+  "covariance_priority_sequential_deferrals_not_scientific_rejections": [
+    {
+      "reason": "published_compact_match",
+      "before": 107281,
+      "deferred_at_this_step": 266,
+      "remaining": 107015
+    },
+    {
+      "reason": "catalogue_double_lines",
+      "before": 107015,
+      "deferred_at_this_step": 302,
+      "remaining": 106713
+    },
+    {
+      "reason": "catalogue_fit_warning",
+      "before": 106713,
+      "deferred_at_this_step": 30657,
+      "remaining": 76056
+    },
+    {
+      "reason": "gof_missing_or_high",
+      "before": 76056,
+      "deferred_at_this_step": 5656,
+      "remaining": 70400
+    },
+    {
+      "reason": "nonstandard_orbit",
+      "before": 70400,
+      "deferred_at_this_step": 61087,
+      "remaining": 9313
+    },
+    {
+      "reason": "blend_flag",
+      "before": 9313,
+      "deferred_at_this_step": 12,
+      "remaining": 9301
+    }
+  ],
+  "ranked_native_rows": 107281,
+  "ranked_sources": 106445,
+  "ranked_explicit_holds_missing": 0,
+  "ranked_MC_assessment_missing_or_failed": 97777,
+  "ranked_MC_native_key_ambiguous": 303,
+  "covariance_fetch_status": {
+    "request_priority_native_rows": 9301,
+    "newly_retrieved_native_responses": 104,
+    "preexisting_cache_reused": true,
+    "unresolved_blocks": [],
+    "worklist_complete": true,
+    "scientific_validation_complete": false
+  },
+  "scientific_disposition": "No validated BH claim and no catalogue-wide clean null. Scheduling thresholds and diagnostic warnings are not astrophysical exclusion cuts.",
+  "luminous_companion_interpretation": "Correction: F-star nominal ordinary-companion G flux is72.898 times observed total, NOT72.9percent. This equal-extinction same-distance dwarf model exceeds total observed light, but robust exclusion across RV, extinction, distance and composite-model systematics remains outstanding. No robust spectral/SED companion exclusion exists for either audited finalist.",
+  "scientific_validation_complete": false,
+  "required_missing_evidence": [
+    "Primary and composite-model validity",
+    "Independent RV/alias validation",
+    "Luminous companion or hierarchical triple alternatives",
+    "Exhaustive novelty including unresolved microlensing IDs"
+  ]
+}

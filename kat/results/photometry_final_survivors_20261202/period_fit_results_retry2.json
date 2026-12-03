@@ -1,0 +1,1261 @@
+{
+  "orbital_period_days": {
+    "514726752123834240": 1540.602907,
+    "510201815097658368": 656.237369
+  },
+  "fits": {
+    "514726752123834240": {
+      "ASAS-SN": {
+        "metadata": {
+          "raw_rows": 3766,
+          "accepted_rows": 2921,
+          "quality_mask": 1559
+        },
+        "n": 2921,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 2921,
+            "span_days": 4353.127963238861,
+            "bands": [
+              "ASAS/V",
+              "ASAS/g"
+            ],
+            "groups": 2,
+            "period_search_days": [
+              0.2,
+              300.0
+            ],
+            "grid_spacing_days_approx": 4.59439744682336e-05,
+            "null_chi2": 2271.051997198179,
+            "delta_bic_at_peak": -1.779543877665077,
+            "top_peaks": [
+              {
+                "period_days": 0.9999580863096369,
+                "delta_chi2": 33.69826908721604,
+                "delta_bic_sinusoid_minus_null": -1.779543877665077,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.006527514413554419,
+                    "peak_to_peak": 0.013055028827108838,
+                    "phase_rad": 1.479256090530405
+                  },
+                  "ASAS/g": {
+                    "semi_amplitude": 0.012296417850031324,
+                    "peak_to_peak": 0.024592835700062647,
+                    "phase_rad": -2.3377364898957533
+                  }
+                }
+              },
+              {
+                "period_days": 1.0000040285435032,
+                "delta_chi2": 33.17934547241135,
+                "delta_bic_sinusoid_minus_null": -1.2606202628603853,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.004550882535086523,
+                    "peak_to_peak": 0.009101765070173046,
+                    "phase_rad": 1.6519624933936323
+                  },
+                  "ASAS/g": {
+                    "semi_amplitude": 0.011938088629927832,
+                    "peak_to_peak": 0.023876177259855663,
+                    "phase_rad": -2.6525678038067584
+                  }
+                }
+              },
+              {
+                "period_days": 0.9999121482969374,
+                "delta_chi2": 30.372195762124814,
+                "delta_bic_sinusoid_minus_null": 1.546529447426149,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.006929466069674143,
+                    "peak_to_peak": 0.013858932139348286,
+                    "phase_rad": 1.4508981505880187
+                  },
+                  "ASAS/g": {
+                    "semi_amplitude": 0.011775887801302206,
+                    "peak_to_peak": 0.02355177560260441,
+                    "phase_rad": -2.1670632475147524
+                  }
+                }
+              },
+              {
+                "period_days": 1.000049974999118,
+                "delta_chi2": 27.991017233431126,
+                "delta_bic_sinusoid_minus_null": 3.9277079761198372,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.0024104451123793244,
+                    "peak_to_peak": 0.004820890224758649,
+                    "phase_rad": 2.444026736793168
+                  },
+                  "ASAS/g": {
+                    "semi_amplitude": 0.011093667797087712,
+                    "peak_to_peak": 0.022187335594175423,
+                    "phase_rad": -2.863909934054964
+                  }
+                }
+              },
+              {
+                "period_days": 0.4993086676502299,
+                "delta_chi2": 26.028543509563367,
+                "delta_bic_sinusoid_minus_null": 5.890181699987597,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.0019538547450624285,
+                    "peak_to_peak": 0.003907709490124857,
+                    "phase_rad": 2.6855777253780118
+                  },
+                  "ASAS/g": {
+                    "semi_amplitude": 0.00978808767543899,
+                    "peak_to_peak": 0.01957617535087798,
+                    "phase_rad": -2.1024974703259898
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 1540.602907,
+            "n": 2921,
+            "bands": {
+              "ASAS/V": {
+                "delta_chi2": 0.3225711143090101,
+                "semi_amplitude": 0.0017984250475619815,
+                "peak_to_peak": 0.003596850095123963,
+                "phase_rad": 2.221839127861401
+              },
+              "ASAS/g": {
+                "delta_chi2": 4.926087691293899,
+                "semi_amplitude": 0.004042072984718989,
+                "peak_to_peak": 0.008084145969437979,
+                "phase_rad": -0.14807266481472903
+              }
+            },
+            "delta_chi2": 5.2486588056029095
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 2921,
+            "bands": {
+              "ASAS/V": {
+                "delta_chi2": 1.61067185877934,
+                "semi_amplitude": 0.0037029390394345907,
+                "peak_to_peak": 0.0074058780788691814,
+                "phase_rad": -2.6550150691103096
+              },
+              "ASAS/g": {
+                "delta_chi2": 0.6439870853194871,
+                "semi_amplitude": 0.0014827953543966657,
+                "peak_to_peak": 0.0029655907087933315,
+                "phase_rad": 1.007514309249487
+              }
+            },
+            "delta_chi2": 2.254658944098827,
+            "delta_bic_sinusoid_minus_null": 29.664066265452135
+          },
+          "fixed_1540.602907d": {
+            "period_days": 1540.602907,
+            "n": 2921,
+            "bands": {
+              "ASAS/V": {
+                "delta_chi2": 0.3225711143090101,
+                "semi_amplitude": 0.0017984250475619815,
+                "peak_to_peak": 0.003596850095123963,
+                "phase_rad": 2.221839127861401
+              },
+              "ASAS/g": {
+                "delta_chi2": 4.926087691293899,
+                "semi_amplitude": 0.004042072984718989,
+                "peak_to_peak": 0.008084145969437979,
+                "phase_rad": -0.14807266481472903
+              }
+            },
+            "delta_chi2": 5.2486588056029095,
+            "delta_bic_sinusoid_minus_null": 26.670066403948056
+          }
+        }
+      },
+      "ZTF-standard": {
+        "metadata": {
+          "raw_rows": 1397,
+          "accepted_rows": 1397,
+          "catflags_counts": {
+            "0": 1395,
+            "1": 1,
+            "256": 1
+          },
+          "quality_mode": "catflags<32768"
+        },
+        "n": 1397,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 1397,
+            "span_days": 2692.9043828332797,
+            "bands": [
+              "ZTF/zg",
+              "ZTF/zr"
+            ],
+            "groups": 4,
+            "period_search_days": [
+              0.2,
+              300.0
+            ],
+            "grid_spacing_days_approx": 7.426925414617745e-05,
+            "null_chi2": 2889.1442817187963,
+            "delta_bic_at_peak": -135.4408136256882,
+            "top_peaks": [
+              {
+                "period_days": 0.9977502710929205,
+                "delta_chi2": 164.40914306271605,
+                "delta_bic_sinusoid_minus_null": -135.4408136256882,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.007347374719766202,
+                    "peak_to_peak": 0.014694749439532404,
+                    "phase_rad": 0.45406868420395147
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005237326362261279,
+                    "peak_to_peak": 0.010474652724522557,
+                    "phase_rad": -0.23434354021501708
+                  }
+                }
+              },
+              {
+                "period_days": 0.9976763411126245,
+                "delta_chi2": 152.73022985246828,
+                "delta_bic_sinusoid_minus_null": -123.76190041544044,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.006261872326881772,
+                    "peak_to_peak": 0.012523744653763543,
+                    "phase_rad": 0.502536134553257
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005306538380817789,
+                    "peak_to_peak": 0.010613076761635578,
+                    "phase_rad": -0.18839152835079054
+                  }
+                }
+              },
+              {
+                "period_days": 0.9978242120307719,
+                "delta_chi2": 140.02590892834172,
+                "delta_bic_sinusoid_minus_null": -111.05757949131387,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.007476970005839731,
+                    "peak_to_peak": 0.014953940011679462,
+                    "phase_rad": 0.39945616546638507
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.0044265107246131185,
+                    "peak_to_peak": 0.008853021449226237,
+                    "phase_rad": -0.3725734328048746
+                  }
+                }
+              },
+              {
+                "period_days": 0.9995278834993625,
+                "delta_chi2": 132.83437790997294,
+                "delta_bic_sinusoid_minus_null": -103.8660484729451,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.006371314047307827,
+                    "peak_to_peak": 0.012742628094615654,
+                    "phase_rad": 2.323760894380949
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.00490184820472304,
+                    "peak_to_peak": 0.00980369640944608,
+                    "phase_rad": 3.1017062497568566
+                  }
+                }
+              },
+              {
+                "period_days": 0.9996020881511044,
+                "delta_chi2": 127.72859052096635,
+                "delta_bic_sinusoid_minus_null": -98.7602610839385,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.00512106011377278,
+                    "peak_to_peak": 0.01024212022754556,
+                    "phase_rad": 2.408600191201488
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005079972490401241,
+                    "peak_to_peak": 0.010159944980802482,
+                    "phase_rad": 3.088276333407512
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 1540.602907,
+            "n": 1397,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 21.383626208845016,
+                "semi_amplitude": 0.0034942443220136927,
+                "peak_to_peak": 0.006988488644027385,
+                "phase_rad": 2.1096129618169486
+              },
+              "ZTF/zr": {
+                "delta_chi2": 13.448553100484078,
+                "semi_amplitude": 0.001970336465659661,
+                "peak_to_peak": 0.003940672931319322,
+                "phase_rad": -1.7237421194584754
+              }
+            },
+            "delta_chi2": 34.83217930932909
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 1397,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 2.975678362871129,
+                "semi_amplitude": 0.0013146391234907474,
+                "peak_to_peak": 0.002629278246981495,
+                "phase_rad": 1.1911830907504084
+              },
+              "ZTF/zr": {
+                "delta_chi2": 0.374853211325893,
+                "semi_amplitude": 0.0003509873212987768,
+                "peak_to_peak": 0.0007019746425975536,
+                "phase_rad": -1.097458823489562
+              }
+            },
+            "delta_chi2": 3.350531574197022,
+            "delta_bic_sinusoid_minus_null": 25.617797862830827
+          },
+          "fixed_1540.602907d": {
+            "period_days": 1540.602907,
+            "n": 1397,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 21.383626208845016,
+                "semi_amplitude": 0.0034942443220136927,
+                "peak_to_peak": 0.006988488644027385,
+                "phase_rad": 2.1096129618169486
+              },
+              "ZTF/zr": {
+                "delta_chi2": 13.448553100484078,
+                "semi_amplitude": 0.001970336465659661,
+                "peak_to_peak": 0.003940672931319322,
+                "phase_rad": -1.7237421194584754
+              }
+            },
+            "delta_chi2": 34.83217930932909,
+            "delta_bic_sinusoid_minus_null": -5.863849872301245
+          }
+        }
+      },
+      "ZTF-catflags-zero": {
+        "metadata": {
+          "raw_rows": 1397,
+          "accepted_rows": 1395,
+          "catflags_counts": {
+            "0": 1395,
+            "1": 1,
+            "256": 1
+          },
+          "quality_mode": "catflags==0"
+        },
+        "n": 1395,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 1395,
+            "span_days": 2692.9043828332797,
+            "bands": [
+              "ZTF/zg",
+              "ZTF/zr"
+            ],
+            "groups": 4,
+            "period_search_days": [
+              0.2,
+              300.0
+            ],
+            "grid_spacing_days_approx": 7.426925414617745e-05,
+            "null_chi2": 2875.474257465527,
+            "delta_bic_at_peak": -133.9954667680397,
+            "top_peaks": [
+              {
+                "period_days": 0.9977502710929205,
+                "delta_chi2": 162.95806554506157,
+                "delta_bic_sinusoid_minus_null": -133.9954667680397,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.007273550288289808,
+                    "peak_to_peak": 0.014547100576579616,
+                    "phase_rad": -2.6905948572696166
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005249050823690647,
+                    "peak_to_peak": 0.010498101647381294,
+                    "phase_rad": -0.20318437469014847
+                  }
+                }
+              },
+              {
+                "period_days": 0.9976763411126245,
+                "delta_chi2": 150.87179926854907,
+                "delta_bic_sinusoid_minus_null": -121.9092004915272,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.006164409329719105,
+                    "peak_to_peak": 0.01232881865943821,
+                    "phase_rad": -2.6465790529046154
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005320872616559538,
+                    "peak_to_peak": 0.010641745233119075,
+                    "phase_rad": -0.15711661430988424
+                  }
+                }
+              },
+              {
+                "period_days": 0.9978242120307719,
+                "delta_chi2": 139.5802062169049,
+                "delta_bic_sinusoid_minus_null": -110.61760743988305,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.0074306373006590735,
+                    "peak_to_peak": 0.014861274601318147,
+                    "phase_rad": -2.741112485335932
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.004437569122716328,
+                    "peak_to_peak": 0.008875138245432656,
+                    "phase_rad": -0.34186364302219563
+                  }
+                }
+              },
+              {
+                "period_days": 0.9995278834993625,
+                "delta_chi2": 131.36502866630917,
+                "delta_bic_sinusoid_minus_null": -102.4024298892873,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.006279190320601387,
+                    "peak_to_peak": 0.012558380641202774,
+                    "phase_rad": -0.8534891265250655
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.0049173069613715975,
+                    "peak_to_peak": 0.009834613922743195,
+                    "phase_rad": 3.1225555043379924
+                  }
+                }
+              },
+              {
+                "period_days": 0.9996020881511044,
+                "delta_chi2": 126.03744603626672,
+                "delta_bic_sinusoid_minus_null": -97.07484725924485,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.005004301180705926,
+                    "peak_to_peak": 0.010008602361411852,
+                    "phase_rad": -0.7616707200269669
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.005096240220703908,
+                    "peak_to_peak": 0.010192480441407817,
+                    "phase_rad": 3.1086431693247096
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 1540.602907,
+            "n": 1395,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 23.60681002411642,
+                "semi_amplitude": 0.0036754953841800593,
+                "peak_to_peak": 0.0073509907683601185,
+                "phase_rad": 2.1066787503796407
+              },
+              "ZTF/zr": {
+                "delta_chi2": 13.399035885611866,
+                "semi_amplitude": 0.0019675597489410245,
+                "peak_to_peak": 0.003935119497882049,
+                "phase_rad": -1.7226669838057507
+              }
+            },
+            "delta_chi2": 37.005845909728286
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 1395,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 3.5280387306151244,
+                "semi_amplitude": 0.0014337308660032995,
+                "peak_to_peak": 0.002867461732006599,
+                "phase_rad": 1.189397699507786
+              },
+              "ZTF/zr": {
+                "delta_chi2": 0.39595464862130836,
+                "semi_amplitude": 0.000361034442443709,
+                "peak_to_peak": 0.000722068884887418,
+                "phase_rad": -0.9000140647687107
+              }
+            },
+            "delta_chi2": 3.9239933792364328,
+            "delta_bic_sinusoid_minus_null": 25.03860539778543
+          },
+          "fixed_1540.602907d": {
+            "period_days": 1540.602907,
+            "n": 1395,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 23.60681002411642,
+                "semi_amplitude": 0.0036754953841800593,
+                "peak_to_peak": 0.0073509907683601185,
+                "phase_rad": 2.1066787503796407
+              },
+              "ZTF/zr": {
+                "delta_chi2": 13.399035885611866,
+                "semi_amplitude": 0.0019675597489410245,
+                "peak_to_peak": 0.003935119497882049,
+                "phase_rad": -1.7226669838057507
+              }
+            },
+            "delta_chi2": 37.005845909728286,
+            "delta_bic_sinusoid_minus_null": -8.043247132706423
+          }
+        }
+      }
+    },
+    "510201815097658368": {
+      "ASAS-SN": {
+        "metadata": {
+          "file": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_asassn_V_allrows.csv",
+          "raw_rows": 1044,
+          "accepted_rows": 756,
+          "quality_mask": 1559,
+          "bands": [
+            "V"
+          ]
+        },
+        "n": 756,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 756,
+            "span_days": 2502.920367970597,
+            "bands": [
+              "ASAS/V"
+            ],
+            "groups": 4,
+            "period_search_days": [
+              0.2,
+              300.0
+            ],
+            "grid_spacing_days_approx": 7.990665726299666e-05,
+            "null_chi2": 611.1241217809682,
+            "delta_bic_at_peak": -44.219939950043496,
+            "top_peaks": [
+              {
+                "period_days": 0.9962494374104198,
+                "delta_chi2": 57.47602270240257,
+                "delta_bic_sinusoid_minus_null": -44.219939950043496,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.03544249277075586,
+                    "peak_to_peak": 0.07088498554151172,
+                    "phase_rad": -1.1357068474771126
+                  }
+                }
+              },
+              {
+                "period_days": 0.9963287521158714,
+                "delta_chi2": 56.799198743619044,
+                "delta_bic_sinusoid_minus_null": -43.54311599125998,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.03399859540777573,
+                    "peak_to_peak": 0.06799719081555146,
+                    "phase_rad": -1.328817583088731
+                  }
+                }
+              },
+              {
+                "period_days": 0.49839680261859454,
+                "delta_chi2": 52.063900353238836,
+                "delta_bic_sinusoid_minus_null": -38.80781760087977,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.032828646460889566,
+                    "peak_to_peak": 0.06565729292177913,
+                    "phase_rad": -2.3321927235845177
+                  }
+                }
+              },
+              {
+                "period_days": 0.9964080794513394,
+                "delta_chi2": 50.64771464006336,
+                "delta_bic_sinusoid_minus_null": -37.39163188770429,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.031094259465464916,
+                    "peak_to_peak": 0.06218851893092983,
+                    "phase_rad": -1.5622246210963506
+                  }
+                }
+              },
+              {
+                "period_days": 0.9961701353319686,
+                "delta_chi2": 50.185455860074185,
+                "delta_bic_sinusoid_minus_null": -36.92937310771512,
+                "band_amplitudes": {
+                  "ASAS/V": {
+                    "semi_amplitude": 0.0337936686747377,
+                    "peak_to_peak": 0.0675873373494754,
+                    "phase_rad": -0.9645645064329432
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 656.237369,
+            "n": 756,
+            "bands": {
+              "ASAS/V": {
+                "delta_chi2": 6.089553230101438,
+                "semi_amplitude": 0.011369793904736301,
+                "peak_to_peak": 0.022739587809472602,
+                "phase_rad": 1.4510397613014354
+              }
+            },
+            "delta_chi2": 6.089553230101438
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 756,
+            "bands": {
+              "ASAS/V": {
+                "delta_chi2": 4.549510156118705,
+                "semi_amplitude": 0.009166481899788028,
+                "peak_to_peak": 0.018332963799576055,
+                "phase_rad": -0.6057719499356878
+              }
+            },
+            "delta_chi2": 4.549510156118705,
+            "delta_bic_sinusoid_minus_null": 8.706572596240362
+          }
+        }
+      },
+      "ZTF-standard": {
+        "metadata": {
+          "raw_rows": 235,
+          "accepted_rows": 235,
+          "catflags_counts": {
+            "4097": 79,
+            "4096": 129,
+            "4352": 13,
+            "4353": 14
+          },
+          "quality_mode": "catflags<32768"
+        },
+        "n": 235,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 235,
+            "span_days": 2125.0663346103393,
+            "bands": [
+              "ZTF/zg",
+              "ZTF/zi",
+              "ZTF/zr"
+            ],
+            "groups": 3,
+            "period_search_days": [
+              0.2,
+              300.0
+            ],
+            "grid_spacing_days_approx": 9.411470914703131e-05,
+            "null_chi2": 1700.1459984939954,
+            "delta_bic_at_peak": -263.01205854232245,
+            "top_peaks": [
+              {
+                "period_days": 0.3694428835211896,
+                "delta_chi2": 295.7695716271874,
+                "delta_bic_sinusoid_minus_null": -263.01205854232245,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.015697257536997994,
+                    "peak_to_peak": 0.03139451507399599,
+                    "phase_rad": 2.072333694175952
+                  },
+                  "ZTF/zi": {
+                    "semi_amplitude": 0.03897605996067461,
+                    "peak_to_peak": 0.07795211992134922,
+                    "phase_rad": 1.0754803540885354
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.002280311447568336,
+                    "peak_to_peak": 0.004560622895136672,
+                    "phase_rad": -2.286755195366026
+                  }
+                }
+              },
+              {
+                "period_days": 0.3694557295004249,
+                "delta_chi2": 292.37849252945006,
+                "delta_bic_sinusoid_minus_null": -259.6209794445851,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.01520553225686462,
+                    "peak_to_peak": 0.03041106451372924,
+                    "phase_rad": 2.1459366810457823
+                  },
+                  "ZTF/zi": {
+                    "semi_amplitude": 0.03928532121440315,
+                    "peak_to_peak": 0.0785706424288063,
+                    "phase_rad": 1.0518844859256464
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.003532838661797885,
+                    "peak_to_peak": 0.00706567732359577,
+                    "phase_rad": -2.0717638664039035
+                  }
+                }
+              },
+              {
+                "period_days": 0.24073842439777168,
+                "delta_chi2": 282.6917585996218,
+                "delta_bic_sinusoid_minus_null": -249.9342455147568,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.007356929185232136,
+                    "peak_to_peak": 0.014713858370464272,
+                    "phase_rad": -1.342353374453217
+                  },
+                  "ZTF/zi": {
+                    "semi_amplitude": 0.046633116043134165,
+                    "peak_to_peak": 0.09326623208626833,
+                    "phase_rad": 1.343545915486768
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.0025206075575793835,
+                    "peak_to_peak": 0.005041215115158767,
+                    "phase_rad": -1.5575362839494404
+                  }
+                }
+              },
+              {
+                "period_days": 0.2695798206242767,
+                "delta_chi2": 279.48800515490956,
+                "delta_bic_sinusoid_minus_null": -246.7304920700446,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.014411884528373614,
+                    "peak_to_peak": 0.028823769056747228,
+                    "phase_rad": 2.3518890279575992
+                  },
+                  "ZTF/zi": {
+                    "semi_amplitude": 0.03936958910375259,
+                    "peak_to_peak": 0.07873917820750519,
+                    "phase_rad": 1.1005614903140961
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.0032896991326062408,
+                    "peak_to_peak": 0.0065793982652124815,
+                    "phase_rad": -2.37704342244334
+                  }
+                }
+              },
+              {
+                "period_days": 0.26957298117322276,
+                "delta_chi2": 276.8486147876122,
+                "delta_bic_sinusoid_minus_null": -244.0911017027472,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.014664703485685793,
+                    "peak_to_peak": 0.029329406971371586,
+                    "phase_rad": 2.3298502126037137
+                  },
+                  "ZTF/zi": {
+                    "semi_amplitude": 0.04045003432618167,
+                    "peak_to_peak": 0.08090006865236334,
+                    "phase_rad": 1.1698537124328252
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.0022310033708543933,
+                    "peak_to_peak": 0.0044620067417087865,
+                    "phase_rad": -2.496980251412184
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 656.237369,
+            "n": 235,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 1.7004929996167113,
+                "semi_amplitude": 0.002690004737051418,
+                "peak_to_peak": 0.005380009474102836,
+                "phase_rad": -2.2436968307154057
+              },
+              "ZTF/zi": {
+                "delta_chi2": 6.738847761965122,
+                "semi_amplitude": 0.011197173577982951,
+                "peak_to_peak": 0.022394347155965902,
+                "phase_rad": -0.1899431742175103
+              },
+              "ZTF/zr": {
+                "delta_chi2": 7.718124902825199,
+                "semi_amplitude": 0.004540769349705469,
+                "peak_to_peak": 0.009081538699410937,
+                "phase_rad": -2.8021036860625927
+              }
+            },
+            "delta_chi2": 16.157465664407034
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 235,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 25.878413488101025,
+                "semi_amplitude": 0.009731233747908982,
+                "peak_to_peak": 0.019462467495817964,
+                "phase_rad": 0.9757233920480293
+              },
+              "ZTF/zi": {
+                "delta_chi2": 10.732137539264349,
+                "semi_amplitude": 0.009233093562396457,
+                "peak_to_peak": 0.018466187124792914,
+                "phase_rad": -2.1468460203622564
+              },
+              "ZTF/zr": {
+                "delta_chi2": 17.12080592537071,
+                "semi_amplitude": 0.006394030011762839,
+                "peak_to_peak": 0.012788060023525678,
+                "phase_rad": -2.694012156666174
+              }
+            },
+            "delta_chi2": 53.731356952736085,
+            "delta_bic_sinusoid_minus_null": -20.973843867871132
+          }
+        }
+      },
+      "ZTF-catflags-zero": {
+        "metadata": {
+          "raw_rows": 235,
+          "accepted_rows": 0,
+          "catflags_counts": {
+            "4097": 79,
+            "4096": 129,
+            "4352": 13,
+            "4353": 14
+          },
+          "quality_mode": "catflags==0"
+        },
+        "n": 0,
+        "fit": {}
+      },
+      "ZTF-halo-only-gr": {
+        "metadata": {
+          "raw_rows": 235,
+          "accepted_rows": 124,
+          "selection": "catflags exactly 4096, g/r only"
+        },
+        "n": 124,
+        "fit": {
+          "period_search": {
+            "status": "ok",
+            "n": 124,
+            "span_days": 439.84413186786696,
+            "bands": [
+              "ZTF/zg",
+              "ZTF/zr"
+            ],
+            "groups": 2,
+            "period_search_days": [
+              0.2,
+              219.92206593393348
+            ],
+            "grid_spacing_days_approx": 0.0004547065324042603,
+            "null_chi2": 393.9113197239501,
+            "delta_bic_at_peak": -71.48431162036708,
+            "top_peaks": [
+              {
+                "period_days": 0.2710068588218526,
+                "delta_chi2": 90.76543788278723,
+                "delta_bic_sinusoid_minus_null": -71.48431162036708,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.022653838097629907,
+                    "peak_to_peak": 0.04530767619525981,
+                    "phase_rad": -1.975794845963675
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.006022189993155083,
+                    "peak_to_peak": 0.012044379986310166,
+                    "phase_rad": 2.576915280139889
+                  }
+                }
+              },
+              {
+                "period_days": 0.5927818488785267,
+                "delta_chi2": 90.67397422873148,
+                "delta_bic_sinusoid_minus_null": -71.39284796631134,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.023120994859295023,
+                    "peak_to_peak": 0.046241989718590046,
+                    "phase_rad": -2.4409045286492668
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.006163486104663026,
+                    "peak_to_peak": 0.012326972209326052,
+                    "phase_rad": 2.0083689338525352
+                  }
+                }
+              },
+              {
+                "period_days": 0.9683930688416267,
+                "delta_chi2": 90.11136031521897,
+                "delta_bic_sinusoid_minus_null": -70.83023405279883,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.021759010838188576,
+                    "peak_to_peak": 0.04351802167637715,
+                    "phase_rad": 2.6857752183012664
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.007295569731378359,
+                    "peak_to_peak": 0.014591139462756718,
+                    "phase_rad": 2.7925368780525717
+                  }
+                }
+              },
+              {
+                "period_days": 0.7414769586444147,
+                "delta_chi2": 89.7789539816037,
+                "delta_bic_sinusoid_minus_null": -70.49782771918356,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.02389061997544199,
+                    "peak_to_peak": 0.04778123995088398,
+                    "phase_rad": -1.2914328322806374
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.003538840507818707,
+                    "peak_to_peak": 0.007077681015637414,
+                    "phase_rad": 2.3186032475775806
+                  }
+                }
+              },
+              {
+                "period_days": 14.960684757410437,
+                "delta_chi2": 88.9838703086056,
+                "delta_bic_sinusoid_minus_null": -69.70274404618546,
+                "band_amplitudes": {
+                  "ZTF/zg": {
+                    "semi_amplitude": 0.02675150812327266,
+                    "peak_to_peak": 0.05350301624654532,
+                    "phase_rad": -0.7811751731110892
+                  },
+                  "ZTF/zr": {
+                    "semi_amplitude": 0.003240566312755642,
+                    "peak_to_peak": 0.006481132625511284,
+                    "phase_rad": -3.094888926859213
+                  }
+                }
+              }
+            ]
+          },
+          "orbital": {
+            "period_days": 656.237369,
+            "n": 124,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 1.6061825663409608,
+                "semi_amplitude": 0.005367195366759924,
+                "peak_to_peak": 0.010734390733519847,
+                "phase_rad": -2.778432871134603
+              },
+              "ZTF/zr": {
+                "delta_chi2": 9.434807161403373,
+                "semi_amplitude": 0.009550932869997282,
+                "peak_to_peak": 0.019101865739994565,
+                "phase_rad": 2.893167806840613
+              }
+            },
+            "delta_chi2": 11.040989727744334
+          },
+          "fixed_33.5d": {
+            "period_days": 33.5,
+            "n": 124,
+            "bands": {
+              "ZTF/zg": {
+                "delta_chi2": 67.61070102622863,
+                "semi_amplitude": 0.020817971230946017,
+                "peak_to_peak": 0.041635942461892034,
+                "phase_rad": 2.781089753101569
+              },
+              "ZTF/zr": {
+                "delta_chi2": 21.77674631935338,
+                "semi_amplitude": 0.008267281812845174,
+                "peak_to_peak": 0.01653456362569035,
+                "phase_rad": -2.859290238792432
+              }
+            },
+            "delta_chi2": 89.387447345582,
+            "delta_bic_sinusoid_minus_null": -70.10632108316186
+          }
+        },
+        "20_60d_search": {
+          "status": "ok",
+          "n": 124,
+          "span_days": 439.84413186786696,
+          "bands": [
+            "ZTF/zg",
+            "ZTF/zr"
+          ],
+          "groups": 2,
+          "period_search_days": [
+            20.0,
+            60.0
+          ],
+          "grid_spacing_days_approx": 0.0004547065324042603,
+          "null_chi2": 393.9113197239501,
+          "delta_bic_at_peak": -70.11461326517849,
+          "top_peaks": [
+            {
+              "period_days": 33.4972957779143,
+              "delta_chi2": 89.39573952759864,
+              "delta_bic_sinusoid_minus_null": -70.11461326517849,
+              "band_amplitudes": {
+                "ZTF/zg": {
+                  "semi_amplitude": 0.02081925087088274,
+                  "peak_to_peak": 0.04163850174176548,
+                  "phase_rad": 2.7827508854852865
+                },
+                "ZTF/zr": {
+                  "semi_amplitude": 0.008267240372361545,
+                  "peak_to_peak": 0.01653448074472309,
+                  "phase_rad": -2.8567163584547357
+                }
+              }
+            },
+            {
+              "period_days": 36.866472374664006,
+              "delta_chi2": 77.35932886328823,
+              "delta_bic_sinusoid_minus_null": -58.07820260086808,
+              "band_amplitudes": {
+                "ZTF/zg": {
+                  "semi_amplitude": 0.020848447507958428,
+                  "peak_to_peak": 0.041696895015916856,
+                  "phase_rad": 3.015620343333584
+                },
+                "ZTF/zr": {
+                  "semi_amplitude": 0.00528175135196929,
+                  "peak_to_peak": 0.01056350270393858,
+                  "phase_rad": -1.511561048594163
+                }
+              }
+            },
+            {
+              "period_days": 32.994738425400804,
+              "delta_chi2": 72.2582272083083,
+              "delta_bic_sinusoid_minus_null": -52.977100945888154,
+              "band_amplitudes": {
+                "ZTF/zg": {
+                  "semi_amplitude": 0.018655068033018196,
+                  "peak_to_peak": 0.03731013606603639,
+                  "phase_rad": 3.104718255353483
+                },
+                "ZTF/zr": {
+                  "semi_amplitude": 0.007187974487644119,
+                  "peak_to_peak": 0.014375948975288239,
+                  "phase_rad": -2.3548832179867647
+                }
+              }
+            },
+            {
+              "period_days": 34.01539926394212,
+              "delta_chi2": 71.21863493381645,
+              "delta_bic_sinusoid_minus_null": -51.9375086713963,
+              "band_amplitudes": {
+                "ZTF/zg": {
+                  "semi_amplitude": 0.018648995128003356,
+                  "peak_to_peak": 0.03729799025600671,
+                  "phase_rad": 2.5272029751213765
+                },
+                "ZTF/zr": {
+                  "semi_amplitude": 0.00725282676877183,
+                  "peak_to_peak": 0.01450565353754366,
+                  "phase_rad": 2.878115146048035
+                }
+              }
+            },
+            {
+              "period_days": 37.49501731588832,
+              "delta_chi2": 66.77918726353123,
+              "delta_bic_sinusoid_minus_null": -47.49806100111108,
+              "band_amplitudes": {
+                "ZTF/zg": {
+                  "semi_amplitude": 0.019849324711860586,
+                  "peak_to_peak": 0.03969864942372117,
+                  "phase_rad": 2.8557881193455708
+                },
+                "ZTF/zr": {
+                  "semi_amplitude": 0.005323921696904774,
+                  "peak_to_peak": 0.010647843393809548,
+                  "phase_rad": -2.0702255223706514
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ASAS-V-20-60": {
+        "metadata": {
+          "file": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_asassn_V_allrows.csv",
+          "raw_rows": 1044,
+          "accepted_rows": 756,
+          "quality_mask": 1559,
+          "bands": [
+            "V"
+          ]
+        },
+        "n": 756,
+        "search": {
+          "status": "ok",
+          "n": 756,
+          "span_days": 2502.920367970597,
+          "bands": [
+            "ASAS/V"
+          ],
+          "groups": 4,
+          "period_search_days": [
+            20.0,
+            60.0
+          ],
+          "grid_spacing_days_approx": 7.990665726299666e-05,
+          "null_chi2": 611.1241217809682,
+          "delta_bic_at_peak": -6.479607201739277,
+          "top_peaks": [
+            {
+              "period_days": 44.13127720875723,
+              "delta_chi2": 19.735689954098344,
+              "delta_bic_sinusoid_minus_null": -6.479607201739277,
+              "band_amplitudes": {
+                "ASAS/V": {
+                  "semi_amplitude": 0.019094607908474937,
+                  "peak_to_peak": 0.038189215816949874,
+                  "phase_rad": -2.1348531729416296
+                }
+              }
+            },
+            {
+              "period_days": 43.976200290574276,
+              "delta_chi2": 18.530390405874225,
+              "delta_bic_sinusoid_minus_null": -5.274307653515159,
+              "band_amplitudes": {
+                "ASAS/V": {
+                  "semi_amplitude": 0.0185848204937346,
+                  "peak_to_peak": 0.0371696409874692,
+                  "phase_rad": -2.008120998079679
+                }
+              }
+            },
+            {
+              "period_days": 39.28285384556874,
+              "delta_chi2": 17.801334259771444,
+              "delta_bic_sinusoid_minus_null": -4.545251507412377,
+              "band_amplitudes": {
+                "ASAS/V": {
+                  "semi_amplitude": 0.01858312214115778,
+                  "peak_to_peak": 0.03716624428231556,
+                  "phase_rad": 1.8275803271597832
+                }
+              }
+            },
+            {
+              "period_days": 44.28745171863581,
+              "delta_chi2": 17.64435626934622,
+              "delta_bic_sinusoid_minus_null": -4.388273516987152,
+              "band_amplitudes": {
+                "ASAS/V": {
+                  "semi_amplitude": 0.01804170763071972,
+                  "peak_to_peak": 0.03608341526143944,
+                  "phase_rad": -2.2643624376591576
+                }
+              }
+            },
+            {
+              "period_days": 39.406549488780996,
+              "delta_chi2": 17.49038944630516,
+              "delta_bic_sinusoid_minus_null": -4.234306693946092,
+              "band_amplitudes": {
+                "ASAS/V": {
+                  "semi_amplitude": 0.01849981017492571,
+                  "peak_to_peak": 0.03699962034985142,
+                  "phase_rad": 1.814116155512904
+                }
+              }
+            }
+          ]
+        },
+        "at_33_5d": {
+          "period_days": 33.5,
+          "n": 756,
+          "bands": {
+            "ASAS/V": {
+              "delta_chi2": 4.549510156118705,
+              "semi_amplitude": 0.009166481899788028,
+              "peak_to_peak": 0.018332963799576055,
+              "phase_rad": -0.6057719499356878
+            }
+          },
+          "delta_chi2": 4.549510156118705
+        }
+      },
+      "TESS-sector18": {
+        "metadata": {
+          "file": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/downloads/510201815097658368/510201815097658368_tess_tess-t18-a67c532631a0_s18.csv",
+          "raw_rows": 1103,
+          "accepted_rows": 0,
+          "default_quality_mask": 49335,
+          "quality_counts": {
+            "5122": 24,
+            "7170": 1,
+            "4098": 37,
+            "2": 807,
+            "18": 44,
+            "4114": 14,
+            "6162": 35,
+            "1026": 66,
+            "2050": 41,
+            "3074": 20,
+            "2066": 14
+          },
+          "median_mag_pass": null,
+          "median_flux_mjy_pass": null,
+          "mag_range_pass": null,
+          "quality_evaluated_counts": {
+            "57343": 1103
+          }
+        },
+        "n": 0,
+        "fit": {}
+      }
+    }
+  }
+}

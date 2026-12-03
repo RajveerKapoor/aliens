@@ -1,0 +1,44 @@
+{
+  "local_deliverable_commit": "ea1fea2",
+  "native_rows": 107281,
+  "distinct_sources": 106445,
+  "scientific_validation_complete": false,
+  "files": {
+    "independent_finalist_audits.json": {
+      "bytes": 1901,
+      "sha256": "93b1f6752cbb5ff73a063ffbccea349940b24d1ef9e833521faf39bd4a1d0bc6"
+    },
+    "fstar_flux_units_erratum.md": {
+      "bytes": 1174,
+      "sha256": "6cae24278d72cccfecc1b0bfd7c237a6876cd6e589736d74d27d66ff547f8653"
+    },
+    "corrected_ranked_deliverable_manifest.json": {
+      "bytes": 1650,
+      "sha256": "74287b6ab006a79e0c6d768939dd258e47770de39957a06d283dda35f79aca61"
+    },
+    "README.md": {
+      "bytes": 893,
+      "sha256": "81782b77fd1b84ee97d0dd9b74d64ab8ba77c78519f0cf43f178ef49f6726c4a"
+    },
+    "table_units_audit.json": {
+      "bytes": 872,
+      "sha256": "845e6599a93d1de018371106332d6c5736e107e3a69b80af67edaa9ee1336224"
+    },
+    "scientific_ranked_slim.csv.gz": {
+      "bytes": 3398526,
+      "sha256": "228251a0e10e5c9d53762d6e10da6fe835677fc388d40dc9f717f0ae6afdfbab"
+    },
+    "scientific_cutflow.json": {
+      "bytes": 3348,
+      "sha256": "40122cdbc181db09af3f86a10d519e84238f55846accbc366c69b1ede337a1d7"
+    },
+    "scientific_ranked_report.md": {
+      "bytes": 13224,
+      "sha256": "25f02043de628e8dc5811e78f92c0c105ec9432d8ace45cbc36106adb3e9c7b7"
+    },
+    "top_RV_diagnostic_priority_holds.csv": {
+      "bytes": 3606,
+      "sha256": "a6ece79df22820a1f6d1447f9b4dd959288f9603883ac9f840070796637a41f2"
+    }
+  }
+}

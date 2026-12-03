@@ -1,0 +1,18 @@
+{
+  "target_id": "514726752123834240",
+  "label": "simbad_exact_id_harvard",
+  "retrieved_utc": "2026-12-02T12:19:08.863216+00:00",
+  "method": "POST",
+  "requested_url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "form_data": {
+    "request": "doQuery",
+    "lang": "adql",
+    "format": "text",
+    "query": "SELECT TOP 200 b.oid AS simbad_oid, b.main_id AS main_id, b.ra AS ra, b.dec AS dec, b.otype AS otype, i.id AS alias FROM basic AS b JOIN ident AS i ON b.oid=i.oidref WHERE i.id='Gaia DR3 514726752123834240'"
+  },
+  "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "http_status": 200,
+  "response_bytes": 76,
+  "response_sha256": "e9535cc9b4eba473fb5abc171c4794d832fa029ab874a22db87c0bfd1ba251b8",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T121908862873Z_simbad_exact_id_harvard.raw"
+}

@@ -1,0 +1,42 @@
+{
+  "target_id": "514726752123834240",
+  "label": "asassn_tess_cone",
+  "retrieved_utc": "2026-12-02T12:08:44.437036+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/cone?ra=34.420579560064&dec=63.431067965058&radius=30.0&limit=100&view=full",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/cone",
+  "params": [
+    [
+      "ra",
+      "34.420579560064"
+    ],
+    [
+      "dec",
+      "63.431067965058"
+    ],
+    [
+      "radius",
+      "30.0"
+    ],
+    [
+      "limit",
+      "100"
+    ],
+    [
+      "view",
+      "full"
+    ]
+  ],
+  "note": null,
+  "http_status": 200,
+  "response_bytes": 4338,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "4338",
+    "X-Sp3-Serve-Id": "b2da8620026d232a",
+    "X-Sp3-Rows": "3",
+    "Etag": "\"cc2c435be68a51c911bc90d4854fcaee4a8cdcd4\""
+  },
+  "response_sha256": "91b06224824bebb66eb76146753097e0e8678d223a0ca0a8e477cb197bdb1a17",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T120844436996Z_asassn_tess_cone.raw"
+}

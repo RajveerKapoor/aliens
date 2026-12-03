@@ -1,0 +1,5901 @@
+[
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1847,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      47.89005333771468,
+      111.67308620896702,
+      156.86703264963046,
+      209.0065456175365,
+      324.92191834473584
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      50.49671492216224,
+      114.40953985484178,
+      159.51616418559652,
+      211.74436941877656,
+      327.64465222658134
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "1826751643762563456",
+    "solution_type": "SB1",
+    "native_index": 529,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      23.26923009389207,
+      62.00537070719805,
+      92.37224160174915,
+      130.86138022629,
+      232.3428251853119
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      27.306484703124163,
+      66.4426834512923,
+      96.85025576426484,
+      135.24894071771416,
+      236.76528992270374
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "1834635485708786816",
+    "solution_type": "SB1",
+    "native_index": 534,
+    "preliminary_NOT_CLEAN_reasons": "low_px_SNR;catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      18.020891323819452,
+      39.545117567123995,
+      57.01141370363555,
+      80.33355784826583,
+      145.5283797105358
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      21.017463557793295,
+      42.732570530022215,
+      60.25061404211277,
+      83.5212309107628,
+      148.8041432834316
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "511723710986123648",
+    "solution_type": "SB1",
+    "native_index": 515,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      14.537056469175536,
+      34.03135365081443,
+      47.31930433201559,
+      63.100899819221745,
+      100.64055147900176
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      17.52670683427958,
+      37.16141282769201,
+      50.532509529965736,
+      66.31150859624056,
+      103.96320371147803
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "414186962202983040",
+    "solution_type": "SB1",
+    "native_index": 480,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      9.688538091080297,
+      23.534035456280016,
+      34.263492138690985,
+      46.55864967656255,
+      80.45181745715504
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      12.999624947125103,
+      27.117222581486804,
+      37.985227926706436,
+      50.31130830462815,
+      84.19204804591207
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "404739923929878400",
+    "solution_type": "SB1",
+    "native_index": 475,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":387.430501992,\"period_error\":2.5890954,\"semi_major_axis\":0.1591904951}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1946,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      12.411315517582786,
+      23.62538183988778,
+      31.58914158405772,
+      41.2184061042326,
+      62.7374958552378
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      16.20287050865234,
+      27.615970536826026,
+      35.86624682986363,
+      45.46349287266745,
+      67.29438016733462
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "466511861573517312",
+    "solution_type": "SB1",
+    "native_index": 499,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":464.6232466062,\"period_error\":4.2931967,\"semi_major_axis\":0.2033821512}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      9.412379599979982,
+      23.36341310358635,
+      32.72434024274705,
+      44.12371546929346,
+      70.33456790152924
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      12.35208555871747,
+      26.72934409550641,
+      36.11087337046105,
+      47.6375070029369,
+      73.83252890586681
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "511593659376349696",
+    "solution_type": "SB1",
+    "native_index": 514,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      15.315298695047407,
+      26.110262595409264,
+      32.098676557967636,
+      39.220291639319335,
+      55.99485556202236
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      17.941768481638427,
+      28.836543323718928,
+      34.85432363752166,
+      42.08705111448372,
+      58.66795530046999
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "270565283042812800",
+    "solution_type": "SB1",
+    "native_index": 468,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      5.6923971114059,
+      16.594285343386034,
+      25.17970638885982,
+      35.784662314770365,
+      68.9368451100223
+    ],
+    "f_rv_fraction_gt3": 0.9995,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      8.477428274574292,
+      19.776885926572703,
+      28.52727878943751,
+      39.21424041525335,
+      72.42907010354213
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "419577627193920000",
+    "solution_type": "SB1",
+    "native_index": 481,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1990,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      8.402957610532173,
+      15.890111945581086,
+      21.717855628112794,
+      28.90854777596112,
+      49.75068470919095
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      12.104881704252644,
+      19.82645817346451,
+      25.83536989370674,
+      33.16663531723896,
+      54.31924226248425
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2011809513770848640",
+    "solution_type": "SB1",
+    "native_index": 549,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":651.7484353024,\"period_error\":1.8863271,\"semi_major_axis\":0.3862301342}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1637,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      7.365507672951874,
+      15.111779149293811,
+      19.07736822525152,
+      24.254150056054257,
+      35.307657798756914
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      11.755702636103338,
+      20.03700518425315,
+      24.216020197779557,
+      29.45575658917585,
+      41.147828582976125
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "428617365124445312",
+    "solution_type": "SB1",
+    "native_index": 487,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":1769.8105585545,\"period_error\":231.37233,\"semi_major_axis\":0.1771409086}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      5.361403546495306,
+      13.194239123283488,
+      19.213155554749605,
+      25.753437684279145,
+      41.34979770886059
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      8.057183764580794,
+      16.304190794781714,
+      22.47962189134899,
+      29.135465147825435,
+      44.86479912891341
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "457080216472293632",
+    "solution_type": "SB1",
+    "native_index": 494,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.560224245004398,
+      11.879843059638775,
+      16.585559778011284,
+      22.19589343706364,
+      36.76123092533984
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.340693794241497,
+      15.188474275210066,
+      20.045793709873518,
+      25.704182176068425,
+      40.422936415324315
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "472328862196332672",
+    "solution_type": "SB1",
+    "native_index": 503,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.178836065947679,
+      10.454359672019471,
+      17.51949065437229,
+      27.379618616273273,
+      52.54582769233064
+    ],
+    "f_rv_fraction_gt3": 0.9985,
+    "f_rv_fraction_gt2p5": 0.999,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.013045698523036,
+      12.778019633849045,
+      19.9830394970734,
+      29.890286184596825,
+      55.17341386232987
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2057684098122582656",
+    "solution_type": "SB1",
+    "native_index": 571,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1999,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.549281223162362,
+      4.485578824118158,
+      4.9798492792909395,
+      5.485795128381151,
+      6.554159473817111
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      11.40744127992068,
+      15.235362808943181,
+      17.051669018779105,
+      18.92407966566411,
+      22.14967525990708
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "1825678073689450240",
+    "solution_type": "SB1",
+    "native_index": 528,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      5.939070550352702,
+      10.293174224885698,
+      13.328477207782312,
+      16.633383444179753,
+      26.389564268657345
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      8.576159610679522,
+      13.14444908563452,
+      16.28624572111711,
+      19.632745812188357,
+      29.585742503712684
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "410695050704449408",
+    "solution_type": "SB1",
+    "native_index": 478,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      5.58698497531358,
+      9.64106400556837,
+      12.203577373228239,
+      14.908408921302259,
+      21.353556076488637
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      8.599818215125964,
+      13.00733798637564,
+      15.658101010114708,
+      18.48232028044189,
+      25.03989240047454
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "506600467840149248",
+    "solution_type": "SB1",
+    "native_index": 507,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      5.60268999733944,
+      8.482125028495684,
+      10.574309553933835,
+      12.752431446861832,
+      18.361770042779796
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      9.948418758012966,
+      13.189201108005808,
+      15.457223280701395,
+      17.83347391059064,
+      23.733191951310435
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2033960519877289600",
+    "solution_type": "SB1",
+    "native_index": 569,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1919,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.782105807443477,
+      5.984129059962526,
+      6.591193197606487,
+      7.238938548404392,
+      8.624405306240265
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      12.511286263834258,
+      14.306019645353748,
+      15.250577269055773,
+      16.271790428298377,
+      18.197589784047715
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "468704425196906240",
+    "solution_type": "SB1",
+    "native_index": 502,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.6831253988871646,
+      8.155601154943014,
+      11.847657412643226,
+      17.01162798552907,
+      28.302238684436606
+    ],
+    "f_rv_fraction_gt3": 0.998,
+    "f_rv_fraction_gt2p5": 0.9985,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.896390161933888,
+      10.962172824299532,
+      14.816129460161784,
+      20.09268379718869,
+      31.504135825471504
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "410189412793790208",
+    "solution_type": "SB1",
+    "native_index": 477,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1985,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.08115782481678,
+      4.75264007775071,
+      5.071587558073995,
+      5.421606763623332,
+      6.152526728884404
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      12.80851160739393,
+      13.952810806008253,
+      14.652793797338015,
+      15.357761839183638,
+      16.901153953824558
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2006266020976147840",
+    "solution_type": "SB1",
+    "native_index": 545,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.546516302032365,
+      4.015246640421082,
+      4.270287678277226,
+      4.5478806524068265,
+      5.178070957073076
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.430116093559884,
+      11.823550747690405,
+      14.417348295321437,
+      15.695861504430304,
+      17.76840459805891
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "464131487618669824",
+    "solution_type": "SB1",
+    "native_index": 496,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"EclipsingBinary\",\"period\":5.1619058658,\"period_error\":null,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.2407163477739838,
+      5.629745043263262,
+      7.003467957091765,
+      8.480922276132672,
+      11.851723918526938
+    ],
+    "f_rv_fraction_gt3": 0.999,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      9.233927734577621,
+      12.68731623566678,
+      14.524435329123438,
+      16.364653138990494,
+      20.343448733503163
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "510836233307058432",
+    "solution_type": "SB1",
+    "native_index": 513,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.2349089630084995,
+      7.662176616485752,
+      10.037039584343614,
+      12.996713639129544,
+      20.015164944614508
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.730642317215093,
+      11.532863965556707,
+      14.149363266489184,
+      17.279436803624666,
+      24.55084244417844
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "466454132912236032",
+    "solution_type": "SB1",
+    "native_index": 498,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.291756097208183,
+      7.801329556946721,
+      10.055804353176258,
+      12.831354274912039,
+      19.123275647843
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.436376801187281,
+      11.347645021669441,
+      13.768303926181218,
+      16.680124848778764,
+      23.189901834144486
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "516311698128115712",
+    "solution_type": "SB1",
+    "native_index": 519,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.5325026938471447,
+      6.305241338192469,
+      9.371119779188454,
+      13.491236729203782,
+      24.029553213743505
+    ],
+    "f_rv_fraction_gt3": 0.995,
+    "f_rv_fraction_gt2p5": 0.9995,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.565136078284908,
+      10.15682180433773,
+      13.529333331427818,
+      17.919200478018958,
+      28.907790647130515
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "466865320199281792",
+    "solution_type": "SB1",
+    "native_index": 501,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1265,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.35656910606848,
+      5.999957508280624,
+      9.891787600830156,
+      14.672211399113367,
+      25.939543008445817
+    ],
+    "f_rv_fraction_gt3": 0.9905138339920949,
+    "f_rv_fraction_gt2p5": 0.9960474308300395,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.085313119031421,
+      8.10607822790436,
+      12.149495240813653,
+      17.09737345441786,
+      28.27785445340542
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "339374984153619840",
+    "solution_type": "SB1",
+    "native_index": 469,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.2838076595119765,
+      7.829363543918094,
+      11.04675223230755,
+      14.7751430347775,
+      22.463936764183487
+    ],
+    "f_rv_fraction_gt3": 0.9995,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.359586058809905,
+      10.260568622611439,
+      13.590805337298129,
+      17.402361623427705,
+      25.187310642996085
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "212443105530934272",
+    "solution_type": "SB1",
+    "native_index": 462,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.979239316495614,
+      5.695604564183123,
+      7.545514283465785,
+      9.973541520549622,
+      14.679067144732041
+    ],
+    "f_rv_fraction_gt3": 0.9985,
+    "f_rv_fraction_gt2p5": 0.999,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.34496195452855,
+      10.857861965649066,
+      13.106720961831487,
+      15.854511009126494,
+      21.032677530370805
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2028987016449487232",
+    "solution_type": "SB1",
+    "native_index": 565,
+    "preliminary_NOT_CLEAN_reasons": "low_px_SNR;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1856,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.2250389536526103,
+      3.6319340923516097,
+      3.8586940507973155,
+      4.10793690713808,
+      4.549511910591106
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      9.550616589635574,
+      12.111926464645347,
+      13.05119108487171,
+      13.900796961278136,
+      15.650446256366102
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "524243471939039104",
+    "solution_type": "SB1",
+    "native_index": 524,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"EclipsingBinary\",\"period\":5.6780514989,\"period_error\":null,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1984,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      4.189184842804325,
+      5.737248260977112,
+      6.7054944329058515,
+      7.749961555664806,
+      9.863263474870815
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      9.736919568745725,
+      11.760035727840533,
+      12.980429610466675,
+      14.255867060050955,
+      16.72939358494539
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "187125029237532800",
+    "solution_type": "SB1",
+    "native_index": 458,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.8182697674817881,
+      1.6920394849463702,
+      2.239146893354768,
+      2.900153736880346,
+      4.366552434191079
+    ],
+    "f_rv_fraction_gt3": 0.129,
+    "f_rv_fraction_gt2p5": 0.337,
+    "F_ast_dark_conditional_quantiles": [
+      0.6390063496872084,
+      0.793595869184617,
+      0.8899053192668137,
+      1.0005437803475563,
+      1.26062526561391
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      8.149750707233023,
+      11.256894362272583,
+      12.81718031194275,
+      14.476281583359137,
+      17.92030079197389
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      7.307888638006547,
+      8.089519874403367,
+      8.538298136650837,
+      9.006277301656478,
+      10.08120497683471
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.158848673987787,
+      0.2862791122508435,
+      0.3933371453030083,
+      0.5573513635783137,
+      1.2655113099417052
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.08146805608101768,
+      0.17704449714938283,
+      0.2673076913041935,
+      0.34093252755278597,
+      0.4584219655797103
+    ],
+    "source_id": "2005881810384205696",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 85,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.814054093656539,
+      3.935012918975093,
+      4.009336621827717,
+      4.0820661790742445,
+      4.224094672565089
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      11.906485012666579,
+      12.145796403642198,
+      12.297132013112389,
+      12.47586287049192,
+      12.94239555479491
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2020131304964980992",
+    "solution_type": "SB1",
+    "native_index": 555,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1981,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.2494432466074668,
+      3.4555114347532476,
+      3.5547601686370456,
+      3.6528796106131116,
+      3.8653428842638284
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      11.419528440662116,
+      11.787147527408399,
+      11.961252152750568,
+      12.134633475011386,
+      12.506320217213226
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "430640638318900096",
+    "solution_type": "SB1",
+    "native_index": 489,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1999,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      1.5439690428598134,
+      5.247612953087877,
+      8.191534300273066,
+      12.12118556080875,
+      22.11481427010491
+    ],
+    "f_rv_fraction_gt3": 0.984992496248124,
+    "f_rv_fraction_gt2p5": 0.992496248124062,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.748383127327801,
+      8.228832401514206,
+      11.445723544912646,
+      15.537205908902394,
+      25.78708148489441
+    ],
+    "M2min_rv_fraction_gt3": 0.9994997498749375,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "419777085473547392",
+    "solution_type": "SB1",
+    "native_index": 482,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1932,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      1.508426213010955,
+      3.5313712262750627,
+      5.226884761110605,
+      7.242734034264254,
+      12.44049719510799
+    ],
+    "f_rv_fraction_gt3": 0.922360248447205,
+    "f_rv_fraction_gt2p5": 0.9699792960662525,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.886137951691905,
+      9.259685713152216,
+      11.671284138733625,
+      14.228137273200142,
+      20.461533360826582
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2029999902863877632",
+    "solution_type": "SB1",
+    "native_index": 566,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1991,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.0465334493474905,
+      3.728979466385567,
+      4.7743113704610876,
+      5.958030096331677,
+      9.445996003393672
+    ],
+    "f_rv_fraction_gt3": 0.9613259668508287,
+    "f_rv_fraction_gt2p5": 0.9919638372677047,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      6.745966219254064,
+      9.413208260257113,
+      11.048852846278297,
+      12.722801843936514,
+      17.07316134628467
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "506188357139141632",
+    "solution_type": "SB1",
+    "native_index": 505,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":1433.7514119954,\"period_error\":26.179558,\"semi_major_axis\":0.3864563227}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.3244637557496577,
+      3.7462548608239863,
+      3.9586136039604645,
+      4.188213675932813,
+      4.660442577288106
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      10.04546702945008,
+      10.72551977605426,
+      11.070838474369584,
+      11.446689290709894,
+      12.197386183705097
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "251157906379754496",
+    "solution_type": "SB1",
+    "native_index": 466,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      2.7774804446257035,
+      4.830652769310771,
+      6.227203686281973,
+      7.883287003735907,
+      11.621579864294858
+    ],
+    "f_rv_fraction_gt3": 0.9975,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      6.431209588285151,
+      9.11987149127139,
+      10.793574073133815,
+      12.694083044403305,
+      16.95907277818566
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2020588809192817664",
+    "solution_type": "SB1",
+    "native_index": 557,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1980,
+    "ast_valid_draws": 0,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary"
+    ],
+    "f_rv_quantiles": [
+      3.145996235009522,
+      3.651961572705356,
+      3.913030530251694,
+      4.170448452992739,
+      4.828633543822539
+    ],
+    "f_rv_fraction_gt3": 1.0,
+    "f_rv_fraction_gt2p5": 1.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.439229736468322,
+      9.840159904177566,
+      10.768115440609751,
+      11.425083382608918,
+      12.71187417870782
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "source_id": "2060749433483586816",
+    "solution_type": "SB1",
+    "native_index": 574,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"Orbital\",\"period\":2626.1563331905,\"period_error\":529.82196,\"semi_major_axis\":0.3251041632}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      1.0075047628973814,
+      1.2631097851945465,
+      1.402812942288334,
+      1.5599556353146253,
+      1.935876263882599
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      6.442288114798325,
+      8.772125090593617,
+      9.812262458325844,
+      10.529821486889018,
+      11.765878607961765
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "2008383302396655488",
+    "solution_type": "Orbital",
+    "native_index": 88,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      1.1437778771407154,
+      1.6193559177295194,
+      1.9230849097843643,
+      2.2669325482580582,
+      3.168170025875725
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0065,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0625,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      6.765643244833251,
+      7.961985988674169,
+      8.704721022280768,
+      9.487215478516326,
+      11.239335127422475
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "2029696648129291904",
+    "solution_type": "Orbital",
+    "native_index": 102,
+    "preliminary_NOT_CLEAN_reasons": "large_GOF;catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"SB1\",\"period\":749.0618954788,\"period_error\":0.83219844,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.32820438760793336,
+      0.8238984354035671,
+      1.205434100032099,
+      1.6413838349642824,
+      2.7103398142272095
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.004,
+    "F_ast_dark_conditional_quantiles": [
+      0.7408952065524153,
+      1.0732240297023148,
+      1.3347309043006097,
+      1.6734830372976488,
+      2.8096484365944736
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0045,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.641233641444324,
+      5.424231147257073,
+      6.450105841665863,
+      7.515257037606467,
+      9.647124104357781
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.91678973644883,
+      6.092396400914089,
+      6.777885549783074,
+      7.56422729100211,
+      10.038665164864044
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.342056791736995,
+      0.6990118196031436,
+      1.1018077392211563,
+      1.8492580622631354,
+      7.806992835480552
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.9837842844419858,
+      -0.2274368855360299,
+      -0.03284527644672952,
+      0.11251401021466936,
+      0.30064587103782703
+    ],
+    "source_id": "2027930488871660288",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 564,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.1578525489225651,
+      0.4353904879613278,
+      0.6100875658611699,
+      0.8131642861552555,
+      1.3284848072213409
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.7580182639176148,
+      1.1784373990798858,
+      1.4475127679485624,
+      1.830073721623715,
+      3.066607784074281
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0015,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0135,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.4526410447857074,
+      3.6365124082072002,
+      4.214679905807696,
+      4.8101537151886635,
+      6.085577078421479
+    ],
+    "M2min_rv_fraction_gt3": 0.985,
+    "M2min_rv_fraction_gt2p5": 0.998,
+    "M2_dark_ast_conditional_quantiles": [
+      4.574237921354013,
+      5.707810343911877,
+      6.314384144537213,
+      7.130272880936868,
+      9.277422376521278
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.13995654191573945,
+      0.40405008647238294,
+      0.7353022330608037,
+      1.3698804426012667,
+      8.324833271138564
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -1.0263625060349482,
+      -0.11060823262932074,
+      0.09741392676998284,
+      0.2607152744320719,
+      0.4808454758331592
+    ],
+    "source_id": "2055805513795070720",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 108,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.4822093312189246,
+      0.8337643732906588,
+      1.0595371544644006,
+      1.2935039096620025,
+      1.9078515475896098
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.7011991535693999,
+      0.9752792787893027,
+      1.1537419851455737,
+      1.387605785548503,
+      2.0347937263019134
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.2323224628080185,
+      5.4296118687407695,
+      6.044795990969273,
+      6.674255976599815,
+      8.071564782879078
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.972664347262914,
+      5.79015862138752,
+      6.311022829882512,
+      6.87724582457857,
+      8.415357347027138
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.19453728111828858,
+      0.4337968078193655,
+      0.637117468754157,
+      0.9958914503799103,
+      2.647714016926728
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.38327237011382126,
+      0.0013713985029345506,
+      0.1395218722973649,
+      0.24300078821247229,
+      0.42057833792566995
+    ],
+    "source_id": "2012946928501469824",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 89,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      2.0753699243479025,
+      2.622371366021971,
+      2.975933504223734,
+      3.3524950548805763,
+      4.0714682631070795
+    ],
+    "f_rv_fraction_gt3": 0.472,
+    "f_rv_fraction_gt2p5": 0.9245,
+    "F_ast_dark_conditional_quantiles": [
+      1.0982946925715527,
+      1.367969665853997,
+      1.536149166402791,
+      1.7154528656375385,
+      2.1156585916768575
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      7.3052937687535335,
+      8.272293127807677,
+      8.849416248115087,
+      9.46031027084964,
+      10.66773693205014
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      5.2910080339665795,
+      5.931742077202545,
+      6.288807854912879,
+      6.664842790253837,
+      7.515047034259678
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.25464712893284164,
+      0.37559180113965746,
+      0.4693466341882448,
+      0.5912675485711647,
+      0.9173267653789157
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.02838338657276241,
+      0.1606791499754406,
+      0.22286243456249083,
+      0.2784960708035006,
+      0.36618052213794716
+    ],
+    "source_id": "2014715694800702848",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 90,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      1.260040983878792,
+      1.3763619869506127,
+      1.4398374506613307,
+      1.504489533983432,
+      1.6243989012550057
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      1.2573400875529417,
+      1.3611924634083439,
+      1.4180736071602162,
+      1.4796454494329034,
+      1.6195801304671282
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.795163692263078,
+      6.093798935433615,
+      6.273481659656058,
+      6.453473142545842,
+      6.8221544906245075
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      5.769183236975088,
+      6.054039158815687,
+      6.230766639315557,
+      6.409314791683598,
+      6.8136458278839935
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.7386365274644183,
+      0.8626475865335298,
+      0.9359117287874767,
+      1.0232069719663885,
+      1.2194783413984145
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.0683642597900146,
+      -0.007676576697415394,
+      0.021836102111742695,
+      0.04805657805594832,
+      0.09605196491893693
+    ],
+    "source_id": "2020885024507500544",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 203,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.8584356369789498,
+      1.0552278997758728,
+      1.1700722613808083,
+      1.3074797160658314,
+      1.6113941290347094
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      5.174805345937023,
+      5.845615891961648,
+      6.208001563836554,
+      6.596473803802238,
+      7.373761645864082
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "428893136381722240",
+    "solution_type": "Orbital",
+    "native_index": 252,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1826,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.6468885656184482,
+      0.770010392708051,
+      0.8541982542336044,
+      0.9483676083685864,
+      1.1735522977968684
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.909184434090755,
+      5.423796978684507,
+      6.05749052527727,
+      6.478980389882246,
+      7.364318631563189
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "524075074862538240",
+    "solution_type": "Orbital",
+    "native_index": 161,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1674,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      1.0987486504655966,
+      1.458137065756057,
+      1.7048676548879693,
+      1.9740301921052497,
+      2.499915939356141
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0017921146953405018,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      4.735573991966522,
+      5.5006138205017185,
+      5.9814740433110245,
+      6.47856990377046,
+      7.520939784247453
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "1972851209762785664",
+    "solution_type": "Orbital",
+    "native_index": 78,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.6668118702951554,
+      0.8689328083535909,
+      1.0017770237797459,
+      1.1562451465586392,
+      1.5464264102148544
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      4.675963348697413,
+      5.362033432874609,
+      5.734802765062776,
+      6.17424623529825,
+      7.231754844712287
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "429264908751546752",
+    "solution_type": "Orbital",
+    "native_index": 253,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"SB1\",\"period\":622.4314256096,\"period_error\":0.49975488,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1950,
+    "ast_valid_draws": 1950,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.5338173288932397,
+      0.8236415249685226,
+      0.9918409535177408,
+      1.1707603741075994,
+      1.591210315942578
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.7184470984809609,
+      0.9718520765374659,
+      1.1598772338046452,
+      1.3844163436133459,
+      2.0941089265172215
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.026939053841299,
+      4.852515258149041,
+      5.299399159783808,
+      5.738634175665854,
+      6.625626887454468
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.519048539091714,
+      5.225467079887,
+      5.6933165037900935,
+      6.234304412956946,
+      7.581716757986932
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.3705695681741024,
+      0.6782472329360291,
+      0.9573997009129733,
+      1.3823382885401796,
+      3.007688710966834
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.4419888328183119,
+      -0.11396473574204526,
+      0.014406676890422743,
+      0.12139026824574435,
+      0.28173488984545547
+    ],
+    "source_id": "2067310631656421248",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 342,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.1548314798240651,
+      0.8493194866444279,
+      1.5107534715981354,
+      2.5133736255529406,
+      5.626969211680031
+    ],
+    "f_rv_fraction_gt3": 0.086,
+    "f_rv_fraction_gt2p5": 0.1625,
+    "F_ast_dark_conditional_quantiles": [
+      0.6164648742331591,
+      1.1262233679512528,
+      1.4612420385180371,
+      1.8781267847727205,
+      3.0082573637353835
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0015,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.017,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.026863251605726,
+      4.331375639916526,
+      5.727161371971675,
+      7.491725344310619,
+      12.19381715762459
+    ],
+    "M2min_rv_fraction_gt3": 0.9785,
+    "M2min_rv_fraction_gt2p5": 0.994,
+    "M2_dark_ast_conditional_quantiles": [
+      3.7512530412031184,
+      4.914112288774531,
+      5.654981783830644,
+      6.445901883073295,
+      8.23433155184361
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.0032395891933009314,
+      0.0686432718907658,
+      0.24220925909532937,
+      0.7744357527939943,
+      10.981606070992996
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -1.222683324842315,
+      0.08167770194267679,
+      0.3766524667553717,
+      0.5905515071060444,
+      0.8520742300289386
+    ],
+    "source_id": "194149259271851648",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 4,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.5182944019583343,
+      0.7617645284173744,
+      0.9085116437818417,
+      1.0741363972309044,
+      1.4804272798726634
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.6760950022134821,
+      0.8287167724622573,
+      0.9222136244998249,
+      1.0207803442484524,
+      1.2805788667218396
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.274500392880328,
+      5.031632081897098,
+      5.4461541224916665,
+      5.8903406803398966,
+      6.929382741797444
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.6755753885253215,
+      5.204299194862282,
+      5.473857958696401,
+      5.775357447165153,
+      6.45088086867598
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.48386503927958424,
+      0.7507454508177088,
+      0.9674883106076455,
+      1.25966050735441,
+      2.152797163505933
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.291218578253344,
+      -0.07998528403180721,
+      0.01095684443794398,
+      0.09113879008377208,
+      0.21493054508068504
+    ],
+    "source_id": "2030800351637970048",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 331,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.4810366543008362,
+      0.6291772963979947,
+      0.7198500779729493,
+      0.8193459723141899,
+      1.0345713766326539
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.5696505500086007,
+      0.6701345692633024,
+      0.7427798100538852,
+      0.8185851764204018,
+      0.9864007964514667
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.444703823176654,
+      5.057372655486392,
+      5.385124771208973,
+      5.7258475001105325,
+      6.455246332041443
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.800380504979005,
+      5.202148705206123,
+      5.4595596458009155,
+      5.722772183864608,
+      6.281458480656498
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.27769766812756874,
+      0.4473281800251294,
+      0.5683617636044305,
+      0.7397724151461035,
+      1.2188014733099395
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.06817970306403003,
+      0.09558858528877547,
+      0.17166066693292942,
+      0.23521020423049732,
+      0.34760910482917856
+    ],
+    "source_id": "524061846361234048",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 391,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.5030414025956532,
+      1.6125288582268456,
+      2.575933684270744,
+      3.7056132159237967,
+      7.444577862459286
+    ],
+    "f_rv_fraction_gt3": 0.346,
+    "f_rv_fraction_gt2p5": 0.524,
+    "F_ast_dark_conditional_quantiles": [
+      0.8274836537798481,
+      1.259998639532358,
+      1.5540258260178574,
+      1.9083237418992747,
+      2.746912929298784
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0005,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0065,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.108826148240641,
+      5.521041621643966,
+      7.128734413831371,
+      8.781352351228609,
+      13.700174341672131
+    ],
+    "M2min_rv_fraction_gt3": 0.9995,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.014319790498465,
+      4.875420803024057,
+      5.458927987482436,
+      6.071662230471335,
+      7.4670694196194045
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.15812910719787932,
+      0.36726702776855674,
+      0.5874796006719205,
+      0.9962247194403991,
+      3.7687936673413276
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.5559527797571635,
+      0.0012600300413974552,
+      0.16247535277259306,
+      0.2838665522927377,
+      0.45924104444629377
+    ],
+    "source_id": "2061131616830990464",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 115,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.43660347011602957,
+      1.2981893075836808,
+      1.9155330319301278,
+      2.6650169038880946,
+      5.221101103836737
+    ],
+    "f_rv_fraction_gt3": 0.101,
+    "f_rv_fraction_gt2p5": 0.21,
+    "F_ast_dark_conditional_quantiles": [
+      0.458485529156643,
+      0.6021211699462338,
+      0.6986348498526218,
+      0.8172973708141897,
+      1.0968447293865937
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.281118820694383,
+      7.101395030675043,
+      8.511196898674845,
+      10.088675808762293,
+      14.740287945982828
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.39320599858687,
+      5.005702222392834,
+      5.359073513876762,
+      5.762557498241506,
+      6.787119684748207
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.07616687432589624,
+      0.18687201527204397,
+      0.29234549559249834,
+      0.48051252645507403,
+      1.7629971244317388
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.2079548550248644,
+      0.21674789484658663,
+      0.33630970237536195,
+      0.4282827577610023,
+      0.5761424598704193
+    ],
+    "source_id": "198920383821500544",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 5,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.749271508576177,
+      1.255522176336059,
+      1.6280653982021143,
+      2.0561157577225244,
+      3.277587301630413
+    ],
+    "f_rv_fraction_gt3": 0.0035,
+    "f_rv_fraction_gt2p5": 0.0265,
+    "F_ast_dark_conditional_quantiles": [
+      0.6452710045242455,
+      0.898108511456124,
+      1.0749644232636806,
+      1.3016398091384724,
+      1.9469853850226408
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.444995305328162,
+      5.666300054565376,
+      6.4717198306352195,
+      7.300436634243778,
+      9.312737599834152
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.128491767514626,
+      4.82985974300247,
+      5.284481871779659,
+      5.787876039094371,
+      7.096856652499709
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.18276959129639492,
+      0.41005951029497567,
+      0.6130840648916146,
+      0.9446451516980913,
+      2.333904779776079
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.3264249423224973,
+      0.01880295406531263,
+      0.1504805198463357,
+      0.2570681846010425,
+      0.4325360000061785
+    ],
+    "source_id": "445064684677614848",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 31,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.6942511089045919,
+      1.507498333532429,
+      2.104715560879978,
+      2.9451966422435545,
+      5.131409964479057
+    ],
+    "f_rv_fraction_gt3": 0.1445,
+    "f_rv_fraction_gt2p5": 0.314,
+    "F_ast_dark_conditional_quantiles": [
+      0.3127009374934043,
+      0.7013040604035562,
+      1.020862258509733,
+      1.4163211026988574,
+      2.472582785792467
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.001,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.317372037988595,
+      6.283495305987935,
+      7.466280521405983,
+      8.959727040429096,
+      12.387983889104596
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      2.9800066749574508,
+      4.364578699071401,
+      5.22366749846997,
+      6.137978621639132,
+      8.122578861592746
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.998,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.04727449375448721,
+      0.15033489625084592,
+      0.270437406986042,
+      0.4802666561022728,
+      1.4376587521118807
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.1285583347802796,
+      0.21688150926404484,
+      0.35332076478621083,
+      0.4682756035863282,
+      0.6384163369948217
+    ],
+    "source_id": "450312584959067648",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 491,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1989,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.19382608331003756,
+      0.36702938771574367,
+      0.49584879385107866,
+      0.6512869281447953,
+      1.0566115669448783
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.230733758221127,
+      4.381564103749901,
+      5.072900202301284,
+      5.817207687226762,
+      7.477659884417226
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "523380935121083648",
+    "solution_type": "Orbital",
+    "native_index": 393,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"SB1\",\"period\":80.4450813939,\"period_error\":0.055584457,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.1491557228603102,
+      0.30392278427096864,
+      0.4006965477221981,
+      0.5237514160595632,
+      0.8586295073189484
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.6001268832112565,
+      0.7958570310208082,
+      0.9285656685823871,
+      1.0754484191640892,
+      1.4867458325355005
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.3053953388693875,
+      3.0332545682005834,
+      3.4385778472720574,
+      3.8715295643394114,
+      4.8305107082332635
+    ],
+    "M2min_rv_fraction_gt3": 0.8575,
+    "M2min_rv_fraction_gt2p5": 0.9925,
+    "M2_dark_ast_conditional_quantiles": [
+      4.078811503329096,
+      4.649863554086687,
+      5.0006253392084545,
+      5.390095178908456,
+      6.380722146613818
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.1545783834263302,
+      0.38132247267479,
+      0.6294974496436703,
+      1.0468007841128515,
+      3.20803469380166
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.4744097130302774,
+      -0.015363028022840309,
+      0.14296612408609172,
+      0.2748451014648365,
+      0.4633835160282623
+    ],
+    "source_id": "511413129008132096",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 46,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.1739877751361672,
+      0.3291724587802551,
+      0.4295522604110494,
+      0.5484000199246564,
+      0.846382821392873
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.4086502493608504,
+      0.5930059097239831,
+      0.7144668530511729,
+      0.8689344038140009,
+      1.291288362784956
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.7069982349410155,
+      3.5552013150278134,
+      3.9928448796081497,
+      4.43872635768683,
+      5.3518116717528335
+    ],
+    "M2min_rv_fraction_gt3": 0.989,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.907317647407674,
+      4.56183991753201,
+      4.977750624745113,
+      5.459794304014919,
+      6.598596337218344
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.3179232800040547,
+      0.7232239537885014,
+      1.1247652656040754,
+      1.7877623433908103,
+      5.155943594369721
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.7275715794501644,
+      -0.21367738319670743,
+      -0.03996957014085778,
+      0.10238328685479171,
+      0.3177109510190253
+    ],
+    "source_id": "1825499265650879616",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 288,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.46276621298785175,
+      0.8161860383282197,
+      1.024355408907891,
+      1.2791790217545516,
+      1.7704270611853437
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.9913204518270464,
+      1.0962935494774229,
+      1.1612041046300243,
+      1.233440725873565,
+      1.3885035281576599
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.268485716205829,
+      4.167410991031808,
+      4.661008834815765,
+      5.195455836047929,
+      6.111576646940726
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.460996674519607,
+      4.7881705961992695,
+      4.948967292045481,
+      5.121366199706932,
+      5.51876683642026
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.4140303441982341,
+      0.6028866584556037,
+      0.7778179745295901,
+      1.0072296158373542,
+      1.8442390595395415
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.22632541458378522,
+      -0.0024040874425867715,
+      0.08034276959645759,
+      0.15521688600961464,
+      0.25468284861596796
+    ],
+    "source_id": "518527729455336064",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 266,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.584766679224407,
+      0.7780641341969124,
+      0.9058078803560672,
+      1.0600763462740026,
+      1.4592654924099668
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      2.855732051818036,
+      4.320415805437041,
+      4.806610657849756,
+      5.231665705806795,
+      6.0335584989305335
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.9975,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.9995,
+    "source_id": "2017049515612177920",
+    "solution_type": "Orbital",
+    "native_index": 91,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1972,
+    "ast_valid_draws": 1972,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.1223474109827101,
+      0.2526208007674052,
+      0.33595655030013827,
+      0.4440863815189588,
+      0.696049567284213
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.6433131699485485,
+      0.8689902477549716,
+      1.0165335547499716,
+      1.1858901628157648,
+      1.5859179572565283
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.9672131670516404,
+      2.6141744341671003,
+      2.9578237960348748,
+      3.3512103317201887,
+      4.093986541063114
+    ],
+    "M2min_rv_fraction_gt3": 0.45841784989858014,
+    "M2min_rv_fraction_gt2p5": 0.902129817444219,
+    "M2_dark_ast_conditional_quantiles": [
+      3.864299036288457,
+      4.525468496881163,
+      4.882380183813205,
+      5.276027775135627,
+      6.102747665359812
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.1341991808086893,
+      0.4189152980707489,
+      0.7713772961833472,
+      1.3835978906021495,
+      4.6635400995779905
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.6691548667940346,
+      -0.11430297723648873,
+      0.08288819741322834,
+      0.2517580161761,
+      0.48927856722198043
+    ],
+    "source_id": "1825588115591405312",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 286,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.34431210712223975,
+      0.6042096983469979,
+      0.7719887564650256,
+      0.9848515338024801,
+      1.5275045090899793
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.4503309820526981,
+      0.6448086241169357,
+      0.7917077623899587,
+      0.966689988895476,
+      1.5198300478176607
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.3106768843035668,
+      4.256995633712881,
+      4.771938339245519,
+      5.335969669567626,
+      6.651993548769125
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.6803703150545206,
+      4.373070625505181,
+      4.820720842068368,
+      5.295626511714321,
+      6.59208309729301
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.3240948661686138,
+      0.6505479307115974,
+      0.9672007697347849,
+      1.4734085519609832,
+      3.9249442427045254
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.5773810009678357,
+      -0.1379095105068767,
+      0.011054835849175493,
+      0.13351757337596853,
+      0.3131932188455586
+    ],
+    "source_id": "448511752412516352",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 133,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.624584332004661,
+      0.8250882714711221,
+      0.9303515896000227,
+      1.0473429257464695,
+      1.2765325108911265
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.6415147921503159,
+      0.7917570220390827,
+      0.8831408129577871,
+      0.9866750668798985,
+      1.2408668019224995
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.998498354821568,
+      4.631564883697723,
+      4.954011343232084,
+      5.309920808384041,
+      6.033801368016809
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      4.05570907728422,
+      4.538831615360565,
+      4.833898988771448,
+      5.162759409684274,
+      5.899284876534436
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.48141141567210144,
+      0.7267398751810662,
+      0.9064856241172301,
+      1.1295315232472083,
+      1.8847815611346241
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.23522600757391082,
+      -0.04143647713278259,
+      0.03219697844326491,
+      0.10093105655139878,
+      0.21626237487183855
+    ],
+    "source_id": "2061037471150838144",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 223,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1942,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.5620013242690503,
+      0.7948781388120891,
+      0.9248854410922315,
+      1.0815250917514767,
+      1.4521308900411911
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.7008120532265094,
+      4.332576267009292,
+      4.649045435695058,
+      5.010321065138135,
+      5.764111068584577
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "2060571037709464064",
+    "solution_type": "Orbital",
+    "native_index": 113,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"SB1\",\"period\":0.8564435338,\"period_error\":0.0000307379,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.5372886123959896,
+      0.7546408826134563,
+      0.9009002194298223,
+      1.0780961981386228,
+      1.483577735552588
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.6692975377957757,
+      4.231442094455227,
+      4.621456419945549,
+      5.023526948897675,
+      5.916445194920049
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "2030143977579293696",
+    "solution_type": "Orbital",
+    "native_index": 329,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1979,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.6268137380984597,
+      0.8624534415787762,
+      1.021488781028768,
+      1.1879383096263145,
+      1.638521053463509
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.5540946335916206,
+      4.18797016983329,
+      4.553805809953926,
+      4.923216095020902,
+      5.7197453681199235
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "428617468202189824",
+    "solution_type": "Orbital",
+    "native_index": 128,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1341,
+    "ast_valid_draws": 1341,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      2.0456980786887606,
+      2.4090046295222742,
+      2.5914927107802934,
+      2.7809464253870866,
+      3.1293041303564286
+    ],
+    "f_rv_fraction_gt3": 0.015659955257270694,
+    "f_rv_fraction_gt2p5": 0.6927665920954511,
+    "F_ast_dark_conditional_quantiles": [
+      0.7668869181368788,
+      1.1291404143945774,
+      1.3668866269995565,
+      1.642006713924479,
+      2.317709451603619
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      5.560810216640779,
+      6.094774810692837,
+      6.392327371841934,
+      6.699503140577571,
+      7.303101797757962
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.3489149125660638,
+      4.050251587819008,
+      4.488619228081372,
+      4.95376917627994,
+      6.003177533176624
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.20294067189837117,
+      0.3207551895136856,
+      0.4177431497132101,
+      0.54254820962446,
+      0.8535392705663992
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.051426323669340475,
+      0.1843958856959258,
+      0.25245654121524697,
+      0.3154719953598326,
+      0.41234420148219236
+    ],
+    "source_id": "446089498233928832",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 32,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.8576074542211153,
+      0.9882360551045344,
+      1.062190304268528,
+      1.144405427331906,
+      1.306284637154186
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.9723809513462482,
+      4.311795678382024,
+      4.504198947192906,
+      4.698503268462157,
+      5.1246668104799
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "525035463900850944",
+    "solution_type": "Orbital",
+    "native_index": 268,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.7742883145504196,
+      1.861003125195883,
+      2.746389617961604,
+      4.028301616115882,
+      7.282495246152846
+    ],
+    "f_rv_fraction_gt3": 0.4155,
+    "f_rv_fraction_gt2p5": 0.6,
+    "F_ast_dark_conditional_quantiles": [
+      0.5067277960915656,
+      0.8296172993083404,
+      1.0402304549145156,
+      1.2968907964947851,
+      2.1893211203038416
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.8422179677326813,
+      6.013304506436845,
+      7.431275190851986,
+      9.255587273254735,
+      13.428762016953536
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.1777742926697066,
+      4.004995303643937,
+      4.470600909539314,
+      4.983687350569384,
+      6.669681662561051
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.9995,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.08340486268472161,
+      0.21623867859750887,
+      0.37848641396289784,
+      0.6579640892164638,
+      2.1882715898886462
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.29805763258671847,
+      0.1302373975553991,
+      0.2766473485694407,
+      0.3997791013744665,
+      0.563086417709346
+    ],
+    "source_id": "464432307125045888",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 37,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.33486080991919526,
+      0.5581503947186542,
+      0.6933892628493614,
+      0.8425968154367259,
+      1.19867905669055
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.3895953118932791,
+      0.5588967297202951,
+      0.6775820283534117,
+      0.8195002268617455,
+      1.2346545136778597
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.31708570746795,
+      4.061247516146946,
+      4.491993488120679,
+      4.933560784810577,
+      5.927636529125765
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.4650734265862773,
+      4.05262369437729,
+      4.456940704653275,
+      4.863250339304206,
+      5.9351373562040095
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.2718979222770268,
+      0.5333981591016107,
+      0.7868422614948596,
+      1.1736548232472828,
+      2.9996385870520914
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.44213497135553537,
+      -0.054824244637039984,
+      0.07679979449272334,
+      0.18900689523222303,
+      0.35216356298356094
+    ],
+    "source_id": "1825393536394947584",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 414,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      1.032335723416163,
+      1.2399751731328288,
+      1.3496868281097023,
+      1.4737765354375145,
+      1.7029235255262172
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.8011740054150384,
+      0.9294089332470773,
+      1.0026087059467064,
+      1.0829913413255503,
+      1.2673136237738096
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.4327618025326885,
+      4.889491727717254,
+      5.140108490715515,
+      5.390203317687042,
+      5.845787005549695
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.8634211736715294,
+      4.237564396616019,
+      4.427588137069224,
+      4.617188101483717,
+      4.997245972136467
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.3943944263117755,
+      0.5189811189986555,
+      0.6088801765486872,
+      0.7151410196704313,
+      0.9868434324404841
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.004422696751510986,
+      0.10573981231807433,
+      0.1524266784513611,
+      0.1963804021086271,
+      0.26665186115079675
+    ],
+    "source_id": "507511997334469248",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 261,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.6153689352318874,
+      0.8735993643767501,
+      1.0205551254196816,
+      1.1857498437068419,
+      1.5695583802357858
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.4751361530152953,
+      0.5867628763812722,
+      0.6624647729965043,
+      0.7510729106953083,
+      0.9717469421213846
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.135381962667761,
+      4.861808118949296,
+      5.253640624344123,
+      5.643727509087403,
+      6.584811164472995
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.661585516624711,
+      4.04853295432239,
+      4.301898876877576,
+      4.56391453634798,
+      5.203527875987089
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.28912515752042856,
+      0.4684798430080155,
+      0.6118997375400175,
+      0.8069942279367172,
+      1.4581285495100786
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.13380560653782841,
+      0.06898471898729669,
+      0.15102789377809073,
+      0.22334113644263046,
+      0.3387623811202635
+    ],
+    "source_id": "2030541554129131264",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 330,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.19737565272606036,
+      0.29171814202568924,
+      0.3529888564025292,
+      0.4193981696477255,
+      0.5795111518557406
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.4561519003128889,
+      0.5672336815444732,
+      0.639244892243147,
+      0.7227726093843423,
+      0.929116434526987
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.573482811725386,
+      3.0512198336815017,
+      3.3133311163044787,
+      3.577064538910394,
+      4.167235966725446
+    ],
+    "M2min_rv_fraction_gt3": 0.891,
+    "M2min_rv_fraction_gt2p5": 0.9995,
+    "M2_dark_ast_conditional_quantiles": [
+      3.6233456102858543,
+      4.05539805178041,
+      4.2992743101192765,
+      4.558425155018532,
+      5.083572598080925
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.20397090165180387,
+      0.42830328238868143,
+      0.6238907096322335,
+      0.9186660323641643,
+      2.0002059670802907
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.25995804306348574,
+      0.027881479741774694,
+      0.14551815556791803,
+      0.2462098489087065,
+      0.41167173551522623
+    ],
+    "source_id": "2008547060916253184",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 435,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1359,
+    "ast_valid_draws": 1359,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      1.0892965077985226,
+      1.4954958276624046,
+      1.7295407907433737,
+      1.9684768639625165,
+      2.509731612532763
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0014716703458425313,
+    "F_ast_dark_conditional_quantiles": [
+      0.8124176163785021,
+      1.0355574522803979,
+      1.1941558440612945,
+      1.3803898344841523,
+      1.738522928402109
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.158646010737558,
+      4.841204569886342,
+      5.221011811141234,
+      5.618123135741806,
+      6.439690647545981
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      3.5831841682948706,
+      3.9980873118799014,
+      4.2985327434733565,
+      4.6328879355135895,
+      5.281590754575025
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.35627251504388613,
+      0.5380733441643473,
+      0.6714518773053307,
+      0.8602897192126318,
+      1.3121070470695693
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.0947649241074538,
+      0.048924801413648904,
+      0.12433438301398414,
+      0.18664434228645513,
+      0.2910855739103544
+    ],
+    "source_id": "1826385849976147840",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 61,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.4613816360484429,
+      0.5828963566942881,
+      0.650532968058323,
+      0.7288816630455697,
+      0.9091767507084075
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      3.66605972130181,
+      4.077702777252752,
+      4.292127523873294,
+      4.532261612380544,
+      5.055911300886857
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "source_id": "1825522625930085376",
+    "solution_type": "Orbital",
+    "native_index": 415,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1433,
+    "ast_valid_draws": 1433,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.10727473676440535,
+      0.2205041262095606,
+      0.29208653077794994,
+      0.3720602050725434,
+      0.582709724440507
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      1.021891993468243,
+      1.3424861243204103,
+      1.534649807444896,
+      1.7549827920203922,
+      2.200750260073119
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.1672590026661436,
+      1.579874471996516,
+      1.7929619159119008,
+      2.015421146230784,
+      2.4596737244016724
+    ],
+    "M2min_rv_fraction_gt3": 0.0,
+    "M2min_rv_fraction_gt2p5": 0.0013956734124214933,
+    "M2_dark_ast_conditional_quantiles": [
+      3.2873073388676137,
+      3.8339376114386696,
+      4.138595061599747,
+      4.45959549918459,
+      5.0760483748050165
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 1.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.2950402596508931,
+      1.0062985254291679,
+      1.8714207325692231,
+      3.3763822255351936,
+      10.611983417196981
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -1.1973276181455346,
+      -0.5002044785653299,
+      -0.23232089446185822,
+      -0.002095042886934549,
+      0.3342771721010758
+    ],
+    "source_id": "210430307760009216",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 7,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.06955701707136246,
+      0.13598027437343052,
+      0.18831802240580892,
+      0.2570555896587399,
+      0.4029660596827333
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.20961577450307245,
+      0.8863588477809619,
+      1.443599688510019,
+      2.2215605571373622,
+      4.259307324665025
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0395,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0965,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      0.8426213026857297,
+      1.1441140716356628,
+      1.321191909473831,
+      1.528197207367934,
+      1.9056300849249497
+    ],
+    "M2min_rv_fraction_gt3": 0.0,
+    "M2min_rv_fraction_gt2p5": 0.0,
+    "M2_dark_ast_conditional_quantiles": [
+      1.394421642426371,
+      2.789485812960671,
+      3.67650020030285,
+      4.71946003415284,
+      7.263314298156985
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.7645,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.918,
+    "dark_consistency_ratio_quantiles": [
+      0.6090603978438182,
+      3.3733143099558824,
+      6.833201747450125,
+      13.081540106252325,
+      44.487424754017816
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -2.543025968376696,
+      -1.356240541046611,
+      -0.8976146943449297,
+      -0.499749729136059,
+      0.1526724301892079
+    ],
+    "source_id": "424414310125712128",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 247,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.16196698853562946,
+      0.32167233397459927,
+      0.44951416274379496,
+      0.5892745329602769,
+      0.979027707836321
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.4330488189614346,
+      0.7298490094364974,
+      0.9549623982826854,
+      1.27901052575787,
+      2.3702712102562358
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.001,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.3855010477623069,
+      1.882101227005129,
+      2.1977128625124314,
+      2.5164543694344097,
+      3.327808633211485
+    ],
+    "M2min_rv_fraction_gt3": 0.0055,
+    "M2min_rv_fraction_gt2p5": 0.1705,
+    "M2_dark_ast_conditional_quantiles": [
+      2.1792979486048423,
+      2.7864497973205444,
+      3.2068779782804837,
+      3.7478271389048126,
+      5.387301865499014
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.666,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.964,
+    "dark_consistency_ratio_quantiles": [
+      0.4329244014013442,
+      1.1955871760885124,
+      1.9897834723451782,
+      3.601303890738207,
+      12.734474655450887
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -1.3342388943475556,
+      -0.5328037577649688,
+      -0.2577719878147505,
+      -0.06135418568451286,
+      0.24353983733243015
+    ],
+    "source_id": "1825407525141282944",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 287,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1914,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.303480377767142,
+      1.074523712350023,
+      1.7470712139853797,
+      2.6874603019289127,
+      4.682019771252772
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.1044932079414838,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.203239289446186,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.14930815361679,
+      2.3116310861252054,
+      3.15764175056213,
+      4.250951880460163,
+      6.472176500778539
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.5679205851619644,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.7722048066875653,
+    "source_id": "2153098892541038720",
+    "solution_type": "Orbital",
+    "native_index": 77,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1997,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.19924170476174757,
+      1.0956651535992339,
+      1.9651384129491964,
+      3.174057514479692,
+      7.056462279266037
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.1957936905358037,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.3024536805207812,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8221602730991343,
+      2.1302931337804947,
+      3.1529080746602696,
+      4.475920270752523,
+      8.501577183039993
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.5553329994992489,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.729594391587381,
+    "source_id": "919985057116353280",
+    "solution_type": "Orbital",
+    "native_index": 58,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1364,
+    "ast_valid_draws": 1364,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.2771670172077662,
+      0.4329245922690306,
+      0.5122607579873879,
+      0.5929060915574504,
+      0.7870372195722612
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.6657389875522192,
+      0.8033892832670075,
+      0.8954539260489349,
+      1.0048033734933446,
+      1.278268571307209
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.7676935308253088,
+      2.1403049669586585,
+      2.3237290068903222,
+      2.512529711699837,
+      2.9470073375263066
+    ],
+    "M2min_rv_fraction_gt3": 0.0,
+    "M2min_rv_fraction_gt2p5": 0.1810850439882698,
+    "M2_dark_ast_conditional_quantiles": [
+      2.6290607679600724,
+      2.8947187650189226,
+      3.0880174409793346,
+      3.2917438344584715,
+      3.7344065314369908
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.6774193548387096,
+    "M2_dark_ast_conditional_fraction_gt2p5": 1.0,
+    "dark_consistency_ratio_quantiles": [
+      0.40870587628402805,
+      0.7053559151171269,
+      0.9416794247610856,
+      1.2851062491543843,
+      2.7862223770196954
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.4071441308884632,
+      -0.0872089321256275,
+      0.019830921131940626,
+      0.10983720978139365,
+      0.2578865674051896
+    ],
+    "source_id": "510201815097658368",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 45,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.599596688458637,
+      0.8834291398764268,
+      1.0800228874605258,
+      1.3021685840982102,
+      1.923832550492204
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.5391548055616874,
+      0.7114350127430542,
+      0.8179692904328694,
+      0.95727081428737,
+      1.2601138836833263
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.572940513677838,
+      3.1745333239214464,
+      3.573215718707914,
+      3.9749471352627754,
+      5.023319343770682
+    ],
+    "M2min_rv_fraction_gt3": 0.926,
+    "M2min_rv_fraction_gt2p5": 0.9995,
+    "M2_dark_ast_conditional_quantiles": [
+      2.448980490689951,
+      2.8442431965306194,
+      3.0982466813526655,
+      3.3660476871148033,
+      4.037738480463026
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.652,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.9935,
+    "dark_consistency_ratio_quantiles": [
+      0.28000898926125906,
+      0.5445693603006566,
+      0.7489373349299986,
+      1.0636863168537958,
+      1.9685984921052622
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.2531190746191183,
+      -0.02079340952448425,
+      0.09186903549001618,
+      0.18338428336589793,
+      0.3457812348546527
+    ],
+    "source_id": "514726752123834240",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 48,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.486925543547582,
+      0.7288331071599232,
+      0.8843580387274026,
+      1.0731870144198474,
+      1.5026986516733045
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.835533736370354,
+      2.650200371751533,
+      3.1127692863909946,
+      3.6251252062147326,
+      4.673244212526516
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.599,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.919,
+    "source_id": "1827649772931571584",
+    "solution_type": "Orbital",
+    "native_index": 420,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.3590563400590008,
+      0.4788545108747426,
+      0.552488549276628,
+      0.630888042383985,
+      0.8511327432604446
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.5796420673651349,
+      0.719923757932878,
+      0.7972433187545922,
+      0.8938038172074741,
+      1.087942727929702
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.7274108660508756,
+      2.239445610300934,
+      2.487520247744235,
+      2.7349022658737883,
+      3.2433342611485454
+    ],
+    "M2min_rv_fraction_gt3": 0.0215,
+    "M2min_rv_fraction_gt2p5": 0.4795,
+    "M2_dark_ast_conditional_quantiles": [
+      2.122274531530479,
+      2.7116090717387444,
+      2.996176499348195,
+      3.2703149040121415,
+      3.823063309063163
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.4965,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.966,
+    "dark_consistency_ratio_quantiles": [
+      0.5528845407761257,
+      0.8937187632785875,
+      1.1287406326530554,
+      1.441764322642595,
+      2.249670690437395
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.31029789378192585,
+      -0.12970423643959725,
+      -0.041193349832185366,
+      0.03676196015032645,
+      0.17924948153378079
+    ],
+    "source_id": "2019702053105977344",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 201,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.3634249105836053,
+      0.6660891541425734,
+      0.927663938910608,
+      1.301754004062452,
+      2.280574621546452
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0005,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.801795626047196,
+      2.420742426427034,
+      2.8797685972275033,
+      3.4759429027240105,
+      4.865172535600863
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.4135,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.79,
+    "source_id": "1969667883085469440",
+    "solution_type": "Orbital",
+    "native_index": 307,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1405,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.7624347735738399,
+      0.9479790517067923,
+      1.0650398131853636,
+      1.187573938756569,
+      1.5529088683255914
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      2.330004159717659,
+      2.682041220683954,
+      2.899679081531394,
+      3.119498940513752,
+      3.7395008103173275
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.3281138790035587,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.9679715302491103,
+    "source_id": "1960574784479681024",
+    "solution_type": "Orbital",
+    "native_index": 189,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[{\"solution_type\":\"SB1\",\"period\":86.4404527687,\"period_error\":0.019847926,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.404831650715279,
+      0.6555246842693394,
+      0.8377951866539395,
+      1.0394258563882062,
+      1.5238801685797776
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.41623440797082906,
+      0.5711284503352705,
+      0.6959991125514831,
+      0.8556693850828893,
+      1.3127275627739394
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.080911153408416,
+      2.7300052915251123,
+      3.1189307878482877,
+      3.539159626870993,
+      4.383273185599475
+    ],
+    "M2min_rv_fraction_gt3": 0.615,
+    "M2min_rv_fraction_gt2p5": 0.951,
+    "M2_dark_ast_conditional_quantiles": [
+      1.971595998203122,
+      2.548505784767937,
+      2.8503509115362458,
+      3.2233781906407972,
+      4.082648710416044
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.3475,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.8745,
+    "dark_consistency_ratio_quantiles": [
+      0.26620555588721573,
+      0.5058031873924098,
+      0.7620523853680318,
+      1.172215966739176,
+      2.7815264731127067
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.40630133029999055,
+      -0.05439305802980086,
+      0.08659873457538936,
+      0.20324063482309573,
+      0.3567116639072414
+    ],
+    "source_id": "1837121859441543040",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 421,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1668,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.37989738235400383,
+      1.2025459991611567,
+      1.9286386908820907,
+      3.04665992569989,
+      6.460252018558989
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.1696642685851319,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.2841726618705036,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.0828123067769566,
+      2.163831414354185,
+      2.9831090431866114,
+      4.19933922275319,
+      7.723501421155719
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.4940047961630695,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.7110311750599521,
+    "source_id": "65932871892708480",
+    "solution_type": "Orbital",
+    "native_index": 231,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.08683946437951746,
+      0.374779935780052,
+      0.6290657528899755,
+      0.9621415549495574,
+      1.8877587639560207
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.5106406660909745,
+      0.6449235466407357,
+      0.7282566517063149,
+      0.8181245545015179,
+      1.0555638848322544
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.1030079482115414,
+      2.0332162670515928,
+      2.6303880112566196,
+      3.315409472994707,
+      4.975099503621641
+    ],
+    "M2min_rv_fraction_gt3": 0.284,
+    "M2min_rv_fraction_gt2p5": 0.5975,
+    "M2_dark_ast_conditional_quantiles": [
+      2.216825570942948,
+      2.603832142976097,
+      2.8294993671868687,
+      3.067314564338189,
+      3.644323660423095
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.2335,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.9265,
+    "dark_consistency_ratio_quantiles": [
+      0.13773349844172308,
+      0.3582082957186147,
+      0.6262462023942108,
+      1.1541429405976067,
+      6.9725256784726914
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.9103201584105435,
+      -0.04894598159930194,
+      0.14444414384045734,
+      0.28980347445172705,
+      0.48357223506551367
+    ],
+    "source_id": "428578779134815744",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 251,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1957,
+    "ast_valid_draws": 1957,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.20892423819590625,
+      0.4914859745675867,
+      0.7222895575173826,
+      1.010327462716545,
+      1.7867039401273714
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.35783391191829844,
+      0.5393910088261274,
+      0.684468130655724,
+      0.891427657640359,
+      1.4737747901926233
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.525042586409055,
+      2.3541209503556755,
+      2.900680454452823,
+      3.474557960936592,
+      4.957156589578845
+    ],
+    "M2min_rv_fraction_gt3": 0.4343382728666326,
+    "M2min_rv_fraction_gt2p5": 0.7547266223811957,
+    "M2_dark_ast_conditional_quantiles": [
+      1.8553223744707195,
+      2.4433298694773833,
+      2.8319568606507697,
+      3.2752808834843568,
+      4.327503780605298
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.3561573837506387,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.7986714358712315,
+    "dark_consistency_ratio_quantiles": [
+      0.2124058920268678,
+      0.525294743211381,
+      0.9067623806998741,
+      1.6241936728270752,
+      5.7248463289860965
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.7880276602091681,
+      -0.1754728493700846,
+      0.032098496044299596,
+      0.19313475094567792,
+      0.403346541040694
+    ],
+    "source_id": "1827342214600280192",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 419,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1995,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.3693399021054749,
+      0.5569877079162234,
+      0.6795494367941924,
+      0.8195123458048869,
+      1.1511352759050735
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.3521754262524786,
+      2.295451331190588,
+      2.7584787431874496,
+      3.1797456653795617,
+      4.044426653562828
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.28972431077694233,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.7177944862155389,
+    "source_id": "2007653742086602752",
+    "solution_type": "Orbital",
+    "native_index": 318,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.3612401554768243,
+      0.541770890139494,
+      0.6705337919610431,
+      0.8397116284720931,
+      1.3161641497568954
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8046449439924984,
+      2.0684230812326345,
+      2.704067873681719,
+      3.2848887332335672,
+      4.50248677463478
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.30397584297936586,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.6451937594363362,
+    "source_id": "1824378691525280256",
+    "solution_type": "Orbital",
+    "native_index": 413,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1990,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.1476715693184579,
+      0.6761895547692554,
+      1.2086548227718947,
+      1.9450091059021895,
+      3.793982500628151
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.019597989949748745,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.05628140703517588,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      0.90282226639011,
+      1.9293331881092572,
+      2.7021849286486743,
+      3.6380750703764746,
+      5.86559340082742
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.3708542713567839,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5984924623115578,
+    "source_id": "492667731364580480",
+    "solution_type": "Orbital",
+    "native_index": 149,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      2.8703923188780234,
+      3.23851998031064,
+      3.4284459355097687,
+      3.62825574056768,
+      4.047177458296235
+    ],
+    "f_rv_fraction_gt3": 0.9905,
+    "f_rv_fraction_gt2p5": 1.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.8926963274146337,
+      0.9951117691937975,
+      1.0509437446713927,
+      1.1037852851033394,
+      1.2206213953097471
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      4.330141860554091,
+      5.2500703700593565,
+      5.654765935485637,
+      6.053015150481033,
+      6.776412094168753
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      1.9703730190354196,
+      2.455104867942935,
+      2.6779570118685827,
+      2.903520015879001,
+      3.302204625060903
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0785,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.791,
+    "dark_consistency_ratio_quantiles": [
+      0.21682733681169267,
+      0.2673474253781451,
+      0.29873918848964987,
+      0.3303206705196508,
+      0.4036858107141898
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.260938501133134,
+      0.30873391443209985,
+      0.33150617652741066,
+      0.3557931554100279,
+      0.3992419959309506
+    ],
+    "source_id": "2027101594525526656",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 562,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1823,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.08154348452808376,
+      0.6281700204528753,
+      1.1800531936692191,
+      2.085893885743679,
+      4.876879427260705
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.038946791003839826,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.07899067471201317,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      0.6069605479952978,
+      1.7534665977918538,
+      2.537383577968157,
+      3.6241781538301785,
+      6.589961525645895
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.33296763576522215,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5123422929237521,
+    "source_id": "1635836292952239104",
+    "solution_type": "Orbital",
+    "native_index": 282,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1999,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.8244440068161417,
+      1.2108039917603814,
+      1.444269316144592,
+      1.714456911365812,
+      2.4003094616014837
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0005002501250625312,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.8397825043517868,
+      2.3415177661121533,
+      2.6282039071104832,
+      2.949820303772129,
+      3.77157043344963
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.12356178089044523,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.6598299149574788,
+    "source_id": "1435385118365916672",
+    "solution_type": "Orbital",
+    "native_index": 281,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1995,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.3654361644858389,
+      0.5191317215253103,
+      0.6211131879901498,
+      0.7489783874500661,
+      1.1314152781731723
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.9405361933746719,
+      2.3586979213863,
+      2.5904329638407186,
+      2.8788148960166544,
+      3.5304620759810152
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.08771929824561403,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.6486215538847118,
+    "source_id": "2030406211114110336",
+    "solution_type": "Orbital",
+    "native_index": 443,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.16538197733801777,
+      1.0393335576993683,
+      1.946958900123696,
+      3.4142231548114124,
+      8.499285740810441
+    ],
+    "f_rv_fraction_gt3": 0.231,
+    "f_rv_fraction_gt2p5": 0.3325,
+    "F_ast_dark_conditional_quantiles": [
+      0.41167936345722667,
+      0.5883470858110315,
+      0.6910536261358713,
+      0.8145448815889347,
+      1.1188532094334525
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.3228709031265773,
+      3.193955021333499,
+      4.572178489574226,
+      6.502055977507287,
+      12.19591207832366
+    ],
+    "M2min_rv_fraction_gt3": 0.875,
+    "M2min_rv_fraction_gt2p5": 0.9485,
+    "M2_dark_ast_conditional_quantiles": [
+      1.9764119040791874,
+      2.363283597489009,
+      2.588718962706431,
+      2.8571030320145674,
+      3.4580463463451814
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.065,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.6425,
+    "dark_consistency_ratio_quantiles": [
+      0.06656280213274204,
+      0.19486654040447215,
+      0.35356474623117373,
+      0.6834182467824913,
+      4.417770761433542
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.640845632862901,
+      0.11916346457044981,
+      0.29288585769618103,
+      0.42024332724613045,
+      0.5948674402761951
+    ],
+    "source_id": "201704622143041152",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 233,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.19922908617441765,
+      0.5534162253299779,
+      0.8196367298317246,
+      1.1920641450978469,
+      2.2765783625484333
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.001,
+    "F_ast_dark_conditional_quantiles": [
+      0.14788697830373984,
+      0.425500193031412,
+      0.6076818904900549,
+      0.8489111726441427,
+      1.6580458774942977
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.5209008595034013,
+      2.423443939445292,
+      3.0034480596068502,
+      3.688911362265681,
+      5.299410488672426
+    ],
+    "M2min_rv_fraction_gt3": 0.502,
+    "M2min_rv_fraction_gt2p5": 0.803,
+    "M2_dark_ast_conditional_quantiles": [
+      1.3162177902772723,
+      2.1271106995567743,
+      2.580711671378867,
+      3.105998016869659,
+      4.421067812018422
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.2065,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5655,
+    "dark_consistency_ratio_quantiles": [
+      0.12799851388427178,
+      0.3416048704529315,
+      0.5864555480036809,
+      1.0362108422463343,
+      4.420281024158404
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.641109422181746,
+      -0.011927428755312506,
+      0.16296231610366285,
+      0.30095044483776473,
+      0.49667250648197026
+    ],
+    "source_id": "2019778675323730688",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 202,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.38834911843636544,
+      0.5752083404976528,
+      0.7087539023459272,
+      0.8839028472885126,
+      1.4824017613133083
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.1837810384268073,
+      2.0860842768914387,
+      2.5940404622360878,
+      3.1724798670727594,
+      4.559660718867738
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.24062031015507754,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5642821410705353,
+    "source_id": "2069382352086871040",
+    "solution_type": "Orbital",
+    "native_index": 227,
+    "preliminary_NOT_CLEAN_reasons": "catalogue_model_warning;",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.3722223935283464,
+      0.880272016751738,
+      1.2823470536802435,
+      1.7621831483706583,
+      3.1588114732000916
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.002,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.013,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      1.1518625384151935,
+      1.9977657179477575,
+      2.5302690705858777,
+      3.1196380961662262,
+      4.793874878144436
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.213,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.514,
+    "source_id": "942445708850399488",
+    "solution_type": "Orbital",
+    "native_index": 169,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 0,
+    "ast_valid_draws": 1988,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "F_ast_dark_conditional_quantiles": [
+      0.22822451101233787,
+      0.9868077420218181,
+      1.5324749116936847,
+      2.273328175280348,
+      4.147942269655758
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.035211267605633804,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.10311871227364185,
+    "M1_uncertainty_used": true,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8257048443922443,
+      1.9055596121350757,
+      2.554790705732171,
+      3.3791656132289596,
+      5.387463716063767
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.2902414486921529,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5352112676056338,
+    "source_id": "868849382648584960",
+    "solution_type": "Orbital",
+    "native_index": 277,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1993,
+    "ast_valid_draws": 1993,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.10846345558094542,
+      0.43871555921353195,
+      0.7912022546179891,
+      1.3342022285815995,
+      3.2738132805401223
+    ],
+    "f_rv_fraction_gt3": 0.002007024586051179,
+    "f_rv_fraction_gt2p5": 0.0035122930255895636,
+    "F_ast_dark_conditional_quantiles": [
+      0.19714644007405724,
+      0.6055582700170707,
+      0.8896382672880089,
+      1.2372536031262373,
+      1.952025975949515
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      0.856834301107659,
+      1.7256475287971433,
+      2.353166897834181,
+      3.1544609759543096,
+      5.7421431851222575
+    ],
+    "M2min_rv_fraction_gt3": 0.2012042147516307,
+    "M2min_rv_fraction_gt2p5": 0.40943301555444056,
+    "M2_dark_ast_conditional_quantiles": [
+      1.1489137278341848,
+      2.0164153562052274,
+      2.5169343164229367,
+      3.051001186965936,
+      4.048014292523366
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.17461113898645259,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.5102860010035123,
+    "dark_consistency_ratio_quantiles": [
+      0.3452263695213802,
+      0.7307065422638502,
+      1.0698385343210137,
+      1.6879456091741396,
+      4.9480281040767276
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      -0.7040250515367174,
+      -0.19065553150827363,
+      -0.022757671029133508,
+      0.0992982665247264,
+      0.29850605968152555
+    ],
+    "source_id": "2023664933489838336",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 97,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.3993511201951996,
+      0.8928626148095166,
+      1.2613826515012896,
+      1.770710075841702,
+      2.938653866971311
+    ],
+    "f_rv_fraction_gt3": 0.001,
+    "f_rv_fraction_gt2p5": 0.0125,
+    "F_ast_dark_conditional_quantiles": [
+      0.19031807473950552,
+      0.2619608214366206,
+      0.3027560824601608,
+      0.34630784738476006,
+      0.4447300525003039
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.936329153962757,
+      3.0146671929115807,
+      3.660846713560624,
+      4.41166358895055,
+      5.984157027522487
+    ],
+    "M2min_rv_fraction_gt3": 0.845,
+    "M2min_rv_fraction_gt2p5": 0.9745,
+    "M2_dark_ast_conditional_quantiles": [
+      1.3490730115083334,
+      1.6482280394971072,
+      1.7890887235757889,
+      1.926853579995981,
+      2.24285086715017
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.09221331724281578,
+      0.16396043346380054,
+      0.2260566894882895,
+      0.3217912600425306,
+      0.7022927957621206
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.11179649039124816,
+      0.3147357405416269,
+      0.39082914265190355,
+      0.452673655789127,
+      0.54821877884129
+    ],
+    "source_id": "1972098589748395776",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 428,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      1.1623719854334367,
+      1.3180912560824716,
+      1.4082285422459513,
+      1.4965490462209536,
+      1.6978769323901648
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.21913190350458464,
+      0.24962946127133123,
+      0.2681736602823609,
+      0.28747008406143676,
+      0.3400628873417283
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.680183168538982,
+      3.939585805357634,
+      4.086489513600671,
+      4.233246020876863,
+      4.567874397598624
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      1.6386226775439525,
+      1.746275372923145,
+      1.8054618719034063,
+      1.865802435171516,
+      2.0075471473029705
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.13166488088390627,
+      0.16432813326245266,
+      0.18520236873897605,
+      0.2103062458050732,
+      0.26671516252990085
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.35630161633199614,
+      0.405319008541799,
+      0.42999038948160945,
+      0.45226481389977174,
+      0.4912671828974344
+    ],
+    "source_id": "2034756257066993792",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 213,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"EclipsingBinary\",\"period\":1.7567675545,\"period_error\":null,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      1.1534480645692027,
+      1.4229299368833948,
+      1.5740745201424797,
+      1.7330265043803095,
+      2.019937390122645
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.11859822614369782,
+      0.1502713095385701,
+      0.16957712560361032,
+      0.18862392126912209,
+      0.23908075392751638
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.4523474026263994,
+      3.9376438268293352,
+      4.195925543431936,
+      4.4588541221702185,
+      5.027871891910262
+    ],
+    "M2min_rv_fraction_gt3": 1.0,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      1.1655091367597818,
+      1.3160239204073305,
+      1.4084381139075792,
+      1.4977677331532926,
+      1.685994030058507
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.04845250417465151,
+      0.07232239737453977,
+      0.0902244855378829,
+      0.11251757500739928,
+      0.18228597149176484
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.432998229545818,
+      0.5172301715230088,
+      0.5514872427436377,
+      0.5833632254702987,
+      0.6354396783904877
+    ],
+    "source_id": "510691269572063232",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 154,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1999,
+    "ast_valid_draws": 1999,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.6341014664843111,
+      1.0104715698042992,
+      1.2654852067569127,
+      1.5486445938605136,
+      2.273252614111389
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.08746955714028837,
+      0.1686169338239402,
+      0.21301208474845726,
+      0.2702843270607208,
+      0.408702583288421
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.246608882059771,
+      2.943879732523599,
+      3.328824591817846,
+      3.733360802491032,
+      4.6785652436203335
+    ],
+    "M2min_rv_fraction_gt3": 0.7983991995997999,
+    "M2min_rv_fraction_gt2p5": 0.9869934967483742,
+    "M2_dark_ast_conditional_quantiles": [
+      0.9039011085684994,
+      1.2193431788079603,
+      1.3604055997474307,
+      1.520981349788897,
+      1.8530543718541117
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.06624657012073606,
+      0.1263436457801126,
+      0.16683042044434734,
+      0.22360285593853485,
+      0.35720415852579523
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.2904682368810392,
+      0.3930413403547403,
+      0.4494986164932645,
+      0.4982148591496213,
+      0.5953794065108994
+    ],
+    "source_id": "241511371175703552",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 353,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.8500782791676025,
+      1.123962770988208,
+      1.3048435487330299,
+      1.4825851398355943,
+      1.9184892531102293
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.05465243615806009,
+      0.11557773605009991,
+      0.15101269789335114,
+      0.19438762200657206,
+      0.31343164313105454
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      3.0399996206964173,
+      3.4981957000713586,
+      3.789076578046635,
+      4.083548524706567,
+      4.69351137711998
+    ],
+    "M2min_rv_fraction_gt3": 0.999,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8969713765420708,
+      1.2049187048346166,
+      1.3463589884118548,
+      1.5025438177140162,
+      1.8694837838913272
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.03493832040362348,
+      0.07676968316594869,
+      0.10983303235289732,
+      0.15202170396359269,
+      0.2961319323080713
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.3334787133373126,
+      0.4662942701975792,
+      0.521100565786839,
+      0.5749925139040939,
+      0.6732748981195372
+    ],
+    "source_id": "510858567137901824",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 386,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[{\"solution_type\":\"EclipsingBinary\",\"period\":1.9629129928,\"period_error\":null,\"semi_major_axis\":null}]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.22726573945585424,
+      1.1861977492253548,
+      1.9199819629415567,
+      2.769738069284694,
+      4.70576932358977
+    ],
+    "f_rv_fraction_gt3": 0.105,
+    "f_rv_fraction_gt2p5": 0.2425,
+    "F_ast_dark_conditional_quantiles": [
+      0.055767204276470174,
+      0.12242826152444514,
+      0.17149553325128522,
+      0.23361990568348814,
+      0.3927701951148941
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.4615970674442065,
+      3.294938116615575,
+      4.357376487160128,
+      5.476529216759726,
+      7.798731358390476
+    ],
+    "M2min_rv_fraction_gt3": 0.9075,
+    "M2min_rv_fraction_gt2p5": 0.969,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8010533953446443,
+      1.1041959484816743,
+      1.2754718718237212,
+      1.4721338261663708,
+      1.8797606842939132
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.03698565644963476,
+      0.06436960803725798,
+      0.0895151344313965,
+      0.1295660977136152,
+      0.6314647727347288
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.14219073083007744,
+      0.4939845396529773,
+      0.5526657451030228,
+      0.5992314689251449,
+      0.6668222533255845
+    ],
+    "source_id": "178128996894978304",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 232,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.2348302616534031,
+      0.775922304154758,
+      1.2847167427918222,
+      1.9272919947998035,
+      3.9073298475472216
+    ],
+    "f_rv_fraction_gt3": 0.0095,
+    "f_rv_fraction_gt2p5": 0.0425,
+    "F_ast_dark_conditional_quantiles": [
+      0.114639345705659,
+      0.13342149642369477,
+      0.14379279541589823,
+      0.1536190128197241,
+      0.1731499335081356
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.392183671730742,
+      2.5333868824961407,
+      3.3430308172037084,
+      4.248079545731811,
+      6.706381969923649
+    ],
+    "M2min_rv_fraction_gt3": 0.653,
+    "M2min_rv_fraction_gt2p5": 0.8505,
+    "M2_dark_ast_conditional_quantiles": [
+      0.9738623762892696,
+      1.0844419613483187,
+      1.1357714056867048,
+      1.1847321526874734,
+      1.2717691910221847
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.03518571725407596,
+      0.06565579238925952,
+      0.09728091458582537,
+      0.16022403767836943,
+      0.5142084562240316
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.1988600463029608,
+      0.4568632956460322,
+      0.5400868074179419,
+      0.5965797614889738,
+      0.6723161873975045
+    ],
+    "source_id": "427152334596402816",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 368,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.6319975468114267,
+      1.0152963732709421,
+      1.2806550625228756,
+      1.5819106531576914,
+      2.2421931062534117
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.10096006804421304,
+      0.12777535609846308,
+      0.1446241883121844,
+      0.1637936757664888,
+      0.20678987600109414
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.053427760468708,
+      2.6806621485659634,
+      3.071707986742206,
+      3.5167795159630875,
+      4.389682747906762
+    ],
+    "M2min_rv_fraction_gt3": 0.571,
+    "M2min_rv_fraction_gt2p5": 0.9305,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8294909428634364,
+      0.9514116300250433,
+      1.0254131041908665,
+      1.096961701376311,
+      1.2422854543981192
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.04353531346601536,
+      0.07193072655262171,
+      0.09700922551493321,
+      0.13383376484422663,
+      0.24869930717918132
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.3711340870810425,
+      0.4884887271830486,
+      0.540515351294516,
+      0.5841166991380771,
+      0.6482233027635669
+    ],
+    "source_id": "2017289896342116992",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 437,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 2000,
+    "ast_valid_draws": 2000,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.35781252020703125,
+      0.9850945524445159,
+      1.5378853100186443,
+      2.225585372731055,
+      4.143859391751562
+    ],
+    "f_rv_fraction_gt3": 0.031,
+    "f_rv_fraction_gt2p5": 0.0905,
+    "F_ast_dark_conditional_quantiles": [
+      0.09312745933053963,
+      0.10788016304936925,
+      0.11599646749909676,
+      0.12401878967055786,
+      0.14459162510799964
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      1.6090906202814934,
+      2.7668436168412853,
+      3.569516500465678,
+      4.462751477488342,
+      6.754889057054778
+    ],
+    "M2min_rv_fraction_gt3": 0.7525,
+    "M2min_rv_fraction_gt2p5": 0.927,
+    "M2_dark_ast_conditional_quantiles": [
+      0.8687015899595331,
+      0.9408819577470693,
+      0.9796344978228742,
+      1.0171560247528144,
+      1.101290323599952
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.014323032024405933,
+      0.02905729767440061,
+      0.04384023349722404,
+      0.07158251840431457,
+      0.21845583661542162
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.3977348425340808,
+      0.5847888757081698,
+      0.6473929812713787,
+      0.6925661702135046,
+      0.7571534668917078
+    ],
+    "source_id": "488722885504639488",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 148,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  },
+  {
+    "draws": 2000,
+    "rv_valid_draws": 1998,
+    "ast_valid_draws": 1998,
+    "mass_error_model": "native orbit Gaussian; approximate independent split-normal M1; fixed catalogue parallax bias, no systematic error model",
+    "covariance_parameters": [
+      "period",
+      "eccentricity",
+      "semi_amplitude_primary",
+      "semi_major_axis",
+      "parallax",
+      "inclination"
+    ],
+    "f_rv_quantiles": [
+      0.7397845399925422,
+      1.0746633013159348,
+      1.2763477598742838,
+      1.4963697393114719,
+      2.012035753378313
+    ],
+    "f_rv_fraction_gt3": 0.0,
+    "f_rv_fraction_gt2p5": 0.0,
+    "F_ast_dark_conditional_quantiles": [
+      0.021126624130218815,
+      0.026893292420542707,
+      0.030493217593150428,
+      0.034451616864596635,
+      0.04474561348294068
+    ],
+    "F_ast_dark_conditional_fraction_gt3": 0.0,
+    "F_ast_dark_conditional_fraction_gt2p5": 0.0,
+    "M1_uncertainty_used": true,
+    "M2min_rv_quantiles": [
+      2.9315296611750292,
+      3.5360487015815254,
+      3.8747872470413127,
+      4.232554784281763,
+      4.987430237002122
+    ],
+    "M2min_rv_fraction_gt3": 0.995995995995996,
+    "M2min_rv_fraction_gt2p5": 1.0,
+    "M2_dark_ast_conditional_quantiles": [
+      0.6393983421212637,
+      0.7005979644129803,
+      0.7365535987592042,
+      0.7742958235679412,
+      0.8521911668032576
+    ],
+    "M2_dark_ast_conditional_fraction_gt3": 0.0,
+    "M2_dark_ast_conditional_fraction_gt2p5": 0.0,
+    "dark_consistency_ratio_quantiles": [
+      0.00918734014629391,
+      0.014145787054920953,
+      0.018538249544975353,
+      0.024291668001954855,
+      0.043540214005376866
+    ],
+    "near_primary_beta_over_B_quantiles": [
+      0.6481995530446918,
+      0.7103863319144602,
+      0.7353392282167024,
+      0.7581520719657328,
+      0.7905630157092027
+    ],
+    "source_id": "2016930630916793984",
+    "solution_type": "AstroSpectroSB1",
+    "native_index": 436,
+    "preliminary_NOT_CLEAN_reasons": "",
+    "other_orbits": "[]"
+  }
+]

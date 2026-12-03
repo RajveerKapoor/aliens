@@ -1,0 +1,8 @@
+{
+  "input_rows": 5938714,
+  "scheduled_rows": 1517870,
+  "RV_scheduled": 29024,
+  "ast_scheduled": 1504859,
+  "missing_primary_rows": 1410887,
+  "scheduled_unique_sources": 1507740
+}

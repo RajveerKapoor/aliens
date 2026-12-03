@@ -1,0 +1,10 @@
+{
+  "table": "nss_two_body_orbit_supp",
+  "rows": 37603,
+  "expected": 37603,
+  "partitions": [
+    37603
+  ],
+  "missing_partitions": [],
+  "count_matches": true
+}

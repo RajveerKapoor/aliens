@@ -1,0 +1,10 @@
+{
+  "catalogue_physical_rows_complete": true,
+  "rows": 5938714,
+  "full_false_positive_review_complete": false,
+  "novelty_complete": false,
+  "light_curve_review_complete": false,
+  "clean_null_claim": false,
+  "failures": [],
+  "next_required": "Review ranked provisional survivors, primary-mass model systematics, unresolved novelty and archival photometry before any BH or null verdict."
+}

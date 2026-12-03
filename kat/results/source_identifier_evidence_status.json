@@ -1,0 +1,8 @@
+{
+  "requested_source_count": 106445,
+  "raw_files_skipped_without_verified_response": [
+    "raw/source_chunk_44.csv",
+    "raw/source_chunk_49.csv"
+  ],
+  "interpretation": "Exact raw-ID evidence only; incomplete identifier evidence remains unavailable, never reconstructed from a float"
+}

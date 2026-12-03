@@ -1,0 +1,113 @@
+{
+  "request": {
+    "target_id": "510201815097658368",
+    "label": "asassn_tess_source_462174611816513867",
+    "retrieved_utc": "2026-12-02T12:09:05.878214+00:00",
+    "method": "GET",
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867",
+    "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/462174611816513867",
+    "params": null,
+    "note": null,
+    "http_status": 200,
+    "response_bytes": 1502,
+    "response_headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "1502",
+      "X-Sp3-Serve-Id": "b2da8620026d232a",
+      "X-Sp3-Rows": "1",
+      "Etag": "\"5ad41d84dbbcf0666de6c5e7f70b4c198434257a\""
+    },
+    "response_sha256": "be10fcde0f312375c7f46e776538fd4fef5e636fc41bd7b84ed07395a467da29",
+    "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120905878171Z_asassn_tess_source_462174611816513867.raw",
+    "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T120905878171Z_asassn_tess_source_462174611816513867.request.json"
+  },
+  "response": {
+    "release_id": "tess-t18-a67c532631a0",
+    "source": {
+      "source_id": "462174611816513867",
+      "ra": 21.52168236,
+      "dec": 60.20199151,
+      "epoch": 2015.5,
+      "pmra": 1.059999942779541,
+      "pmdec": -0.6899999976158142,
+      "groups": [
+        "star"
+      ],
+      "catalog_ids": {
+        "refcat": "462174611816513867"
+      },
+      "mags": {
+        "G": 12.918000221252441,
+        "g": 14.543000221252441,
+        "r": 13.168000221252441,
+        "i": 12.333999633789062,
+        "T_est": 11.920845985412598,
+        "T_est_method": "G_BP_RP_colour"
+      },
+      "aperture_radius_pix": 1.5,
+      "crowding": {
+        "kind": "representative",
+        "contam_ratio": 3.773810386657715,
+        "contam_fraction": 0.7905237078666687,
+        "note": "representative PRF/aperture model; per-footprint values in footprints[]"
+      },
+      "footprints": [
+        {
+          "key": "s0018-c2-d2",
+          "sector": 18,
+          "camera": 2,
+          "ccd": 2,
+          "state": "released",
+          "crowding": {
+            "kind": "footprint",
+            "contam_ratio": 0.9901171922683716,
+            "contam_fraction": 0.49751704931259155,
+            "note": null
+          }
+        },
+        {
+          "key": "s0058-c2-d2",
+          "sector": 58,
+          "camera": 2,
+          "ccd": 2,
+          "state": "released",
+          "crowding": {
+            "kind": "footprint",
+            "contam_ratio": 1.5202659368515015,
+            "contam_fraction": 0.6032164692878723,
+            "note": null
+          }
+        },
+        {
+          "key": "s0085-c2-d1",
+          "sector": 85,
+          "camera": 2,
+          "ccd": 1,
+          "state": "not_released",
+          "crowding": {
+            "kind": "footprint",
+            "contam_ratio": 1.2214081287384033,
+            "contam_fraction": 0.5498350858688354,
+            "note": null
+          }
+        }
+      ],
+      "footprints_note": "master_v1 footprint membership (reverse_parts) + released field lookups; released = a released contribution exists in this release",
+      "availability": "released",
+      "sector_load_hints": {
+        "18": {
+          "indexed": true,
+          "images": 1103
+        },
+        "58": {
+          "indexed": true,
+          "images": 11692
+        }
+      },
+      "indexed_sectors": [
+        18,
+        58
+      ]
+    }
+  }
+}

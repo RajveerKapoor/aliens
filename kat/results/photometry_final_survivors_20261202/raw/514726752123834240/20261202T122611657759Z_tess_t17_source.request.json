@@ -1,0 +1,31 @@
+{
+  "target_id": "514726752123834240",
+  "label": "tess_t17_source",
+  "retrieved_utc": "2026-12-02T12:26:11.657457+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270?release=tess-t17-9ed24031ff36",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/tess/sources/739176345760938270",
+  "params": {
+    "release": "tess-t17-9ed24031ff36"
+  },
+  "http_status": 409,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "186"
+  },
+  "truncated_at_cap": false,
+  "response_bytes": 295,
+  "response_sha256": "4302c953ac9f99c5f12cc6f538b538c79a787a2de12c17a7f2bc6a5fab7ad9d2",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611657759Z_tess_t17_source.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/514726752123834240/20261202T122611657759Z_tess_t17_source.request.json",
+  "response_text": "{\"error\":\"release_mismatch\",\"message\":\"requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page\",\"request_id\":\"424286e3f33f791a0c286c85f9566aa6\",\"details\":{\"requested_release\":\"tess-t17-9ed24031ff36\",\"served_release\":\"tess-t18-a67c532631a0\"}}",
+  "response_json": {
+    "error": "release_mismatch",
+    "message": "requested release tess-t17-9ed24031ff36 but this server serves release tess-t18-a67c532631a0; reload the page",
+    "request_id": "424286e3f33f791a0c286c85f9566aa6",
+    "details": {
+      "requested_release": "tess-t17-9ed24031ff36",
+      "served_release": "tess-t18-a67c532631a0"
+    }
+  }
+}

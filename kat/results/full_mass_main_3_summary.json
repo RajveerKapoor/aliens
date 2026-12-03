@@ -1,0 +1,12 @@
+{
+  "f_RV_gt2.5_M1_min": 393,
+  "F_raw_photocentre_gt2.5_M1_min": 491,
+  "f_RV_gt2.5_M1_max": 401,
+  "F_raw_photocentre_gt2.5_M1_max": 494,
+  "f_RV_gt3.0_M1_min": 230,
+  "F_raw_photocentre_gt3.0_M1_min": 255,
+  "f_RV_gt3.0_M1_max": 235,
+  "F_raw_photocentre_gt3.0_M1_max": 258,
+  "M1_missing": 81732,
+  "rows": 485919
+}

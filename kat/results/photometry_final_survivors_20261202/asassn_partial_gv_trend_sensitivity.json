@@ -1,0 +1,702 @@
+{
+  "default1559": {
+    "combined_gv": [
+      {
+        "n": 3919,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 6697.113567249027,
+        "sinusoid_chi2": 6656.340287942255,
+        "delta_chi2": 40.773279306772565,
+        "delta_BIC_sinusoid_minus_null": -7.678912113974036,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.02487621100140101,
+            "phase_rad": -1.2882844286901214
+          },
+          "g": {
+            "semi_amplitude": 0.028118946740459134,
+            "phase_rad": 1.2959049484891665
+          }
+        }
+      },
+      {
+        "n": 3919,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 6697.113567249027,
+        "sinusoid_chi2": 6588.511332809428,
+        "delta_chi2": 108.60223443959967,
+        "delta_BIC_sinusoid_minus_null": -75.50786724680114,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.010331782258801294,
+            "phase_rad": 0.5359749094294007
+          },
+          "g": {
+            "semi_amplitude": 0.03617643858914281,
+            "phase_rad": 2.9552037530195983
+          }
+        }
+      },
+      {
+        "n": 3919,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 6697.113567249027,
+        "sinusoid_chi2": 6687.571391166237,
+        "delta_chi2": 9.54217608279032,
+        "delta_BIC_sinusoid_minus_null": 23.55219111000821,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.006242296609548927,
+            "phase_rad": -0.4930967622462234
+          },
+          "g": {
+            "semi_amplitude": 0.009685709168354992,
+            "phase_rad": 0.6866803335018248
+          }
+        }
+      },
+      {
+        "n": 3919,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 6697.113567249027,
+        "sinusoid_chi2": 6482.334240471957,
+        "delta_chi2": 214.7793267770703,
+        "delta_BIC_sinusoid_minus_null": -181.68495958427178,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.0028518356129336084,
+            "phase_rad": 1.9009331693433316
+          },
+          "g": {
+            "semi_amplitude": 0.05069934077822401,
+            "phase_rad": 0.8438721331618726
+          }
+        }
+      }
+    ],
+    "g_F0110": [
+      {
+        "n": 2472,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 5027.214033645321,
+        "sinusoid_chi2": 4989.945495378366,
+        "delta_chi2": 37.26853826695515,
+        "delta_BIC_sinusoid_minus_null": -21.642972629799985,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.032359001878287344,
+            "phase_rad": -2.46993379384474
+          }
+        }
+      },
+      {
+        "n": 2472,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 5027.214033645321,
+        "sinusoid_chi2": 4952.517697184092,
+        "delta_chi2": 74.6963364612293,
+        "delta_BIC_sinusoid_minus_null": -59.07077082407413,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.034092959265334816,
+            "phase_rad": 1.477038441680762
+          }
+        }
+      },
+      {
+        "n": 2472,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 5027.214033645321,
+        "sinusoid_chi2": 5026.606271556397,
+        "delta_chi2": 0.6077620889245736,
+        "delta_BIC_sinusoid_minus_null": 15.017803548230589,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.003158774200177486,
+            "phase_rad": 0.9450719908823303
+          }
+        }
+      },
+      {
+        "n": 2472,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 5027.214033645321,
+        "sinusoid_chi2": 4766.498016710151,
+        "delta_chi2": 260.71601693517005,
+        "delta_BIC_sinusoid_minus_null": -245.0904512980149,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.06117370209910621,
+            "phase_rad": 1.4483661945132886
+          }
+        }
+      }
+    ],
+    "g_F0126": [
+      {
+        "n": 691,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 1166.1488388091245,
+        "sinusoid_chi2": 1165.1854642855371,
+        "delta_chi2": 0.9633745235873903,
+        "delta_BIC_sinusoid_minus_null": 12.11290512394795,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.011490339117710727,
+            "phase_rad": 0.4030202114710151
+          }
+        }
+      },
+      {
+        "n": 691,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 1166.1488388091245,
+        "sinusoid_chi2": 1136.0039771993952,
+        "delta_chi2": 30.144861609729332,
+        "delta_BIC_sinusoid_minus_null": -17.068581962193992,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.045925291821696454,
+            "phase_rad": 1.3958604564507728
+          }
+        }
+      },
+      {
+        "n": 691,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 1166.1488388091245,
+        "sinusoid_chi2": 1131.2314581212509,
+        "delta_chi2": 34.917380687873674,
+        "delta_BIC_sinusoid_minus_null": -21.841101040338334,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.04860673207925797,
+            "phase_rad": 0.03992004650049314
+          }
+        }
+      },
+      {
+        "n": 691,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 1166.1488388091245,
+        "sinusoid_chi2": 1165.629900157214,
+        "delta_chi2": 0.5189386519105028,
+        "delta_BIC_sinusoid_minus_null": 12.557340995624838,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.0062522057677585055,
+            "phase_rad": 2.1034836355514894
+          }
+        }
+      }
+    ],
+    "V_all": [
+      {
+        "n": 756,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 503.75069479458136,
+        "sinusoid_chi2": 497.32943509479367,
+        "delta_chi2": 6.421259699787697,
+        "delta_BIC_sinusoid_minus_null": 6.83482305257137,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.024876211001356462,
+            "phase_rad": -1.4006360471093242
+          }
+        }
+      },
+      {
+        "n": 756,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 503.75069479458136,
+        "sinusoid_chi2": 497.8417417465672,
+        "delta_chi2": 5.908953048014155,
+        "delta_BIC_sinusoid_minus_null": 7.347129704344912,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.01033178225880794,
+            "phase_rad": 3.0458224777617824
+          }
+        }
+      },
+      {
+        "n": 756,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 503.75069479458136,
+        "sinusoid_chi2": 501.8057704123856,
+        "delta_chi2": 1.9449243821957793,
+        "delta_BIC_sinusoid_minus_null": 11.311158370163287,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.006242296609554658,
+            "phase_rad": -0.20922085031551352
+          }
+        }
+      },
+      {
+        "n": 756,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 503.75069479458136,
+        "sinusoid_chi2": 503.4728677518028,
+        "delta_chi2": 0.2778270427785401,
+        "delta_BIC_sinusoid_minus_null": 12.978255709580527,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.0028518356129453113,
+            "phase_rad": -0.5921386074180623
+          }
+        }
+      }
+    ]
+  },
+  "strict8063": {
+    "combined_gv": [
+      {
+        "n": 3130,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 5352.3016502424525,
+        "sinusoid_chi2": 5319.046319656467,
+        "delta_chi2": 33.255330585985575,
+        "delta_BIC_sinusoid_minus_null": -1.06017745184878,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.015416583251274065,
+            "phase_rad": -1.3086568861731311
+          },
+          "g": {
+            "semi_amplitude": 0.027952948685941868,
+            "phase_rad": 0.9779232854955079
+          }
+        }
+      },
+      {
+        "n": 3130,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 5352.3016502424525,
+        "sinusoid_chi2": 5259.261428048641,
+        "delta_chi2": 93.04022219381113,
+        "delta_BIC_sinusoid_minus_null": -60.84506905967434,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.014045459105325179,
+            "phase_rad": 0.34279025784415
+          },
+          "g": {
+            "semi_amplitude": 0.035950076393823326,
+            "phase_rad": -3.11196893708847
+          }
+        }
+      },
+      {
+        "n": 3130,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 5352.3016502424525,
+        "sinusoid_chi2": 5345.985644113045,
+        "delta_chi2": 6.316006129407469,
+        "delta_BIC_sinusoid_minus_null": 25.879147004729326,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.009383240262823757,
+            "phase_rad": -0.9447721904584799
+          },
+          "g": {
+            "semi_amplitude": 0.006666240769649993,
+            "phase_rad": 1.0595945817239711
+          }
+        }
+      },
+      {
+        "n": 3130,
+        "groups": 8,
+        "bands": [
+          "V",
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 5352.3016502424525,
+        "sinusoid_chi2": 5158.01942353712,
+        "delta_chi2": 194.2822267053325,
+        "delta_BIC_sinusoid_minus_null": -162.0870735711957,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.009392531223332888,
+            "phase_rad": 2.7315500564543593
+          },
+          "g": {
+            "semi_amplitude": 0.051838579858484383,
+            "phase_rad": 0.908192651895121
+          }
+        }
+      }
+    ],
+    "g_F0110": [
+      {
+        "n": 2200,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 4424.984126071608,
+        "sinusoid_chi2": 4401.245428303513,
+        "delta_chi2": 23.738697768095335,
+        "delta_BIC_sinusoid_minus_null": -8.346272489402521,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.025903406228207658,
+            "phase_rad": 0.6897292692353847
+          }
+        }
+      },
+      {
+        "n": 2200,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 4424.984126071608,
+        "sinusoid_chi2": 4364.296412270061,
+        "delta_chi2": 60.687713801547034,
+        "delta_BIC_sinusoid_minus_null": -45.29528852285422,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.03234523277066482,
+            "phase_rad": -2.4021311615850607
+          }
+        }
+      },
+      {
+        "n": 2200,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 4424.984126071608,
+        "sinusoid_chi2": 4423.166715182042,
+        "delta_chi2": 1.8174108895664176,
+        "delta_BIC_sinusoid_minus_null": 13.575014389126396,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.005574870923755267,
+            "phase_rad": -0.8932352466779285
+          }
+        }
+      },
+      {
+        "n": 2200,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 4424.984126071608,
+        "sinusoid_chi2": 4206.508751939738,
+        "delta_chi2": 218.47537413187,
+        "delta_BIC_sinusoid_minus_null": -203.0829488531772,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.058635814862034334,
+            "phase_rad": 1.342935504675474
+          }
+        }
+      }
+    ],
+    "g_F0126": [
+      {
+        "n": 370,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 571.0572446377178,
+        "sinusoid_chi2": 562.056866414729,
+        "delta_chi2": 9.00037822298873,
+        "delta_BIC_sinusoid_minus_null": 2.8266277882878104,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.04322538893126001,
+            "phase_rad": -0.622980918544786
+          }
+        }
+      },
+      {
+        "n": 370,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 571.0572446377178,
+        "sinusoid_chi2": 539.4915088820333,
+        "delta_chi2": 31.5657357556845,
+        "delta_BIC_sinusoid_minus_null": -19.738729744407962,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.0628521977772269,
+            "phase_rad": -2.1214958384210125
+          }
+        }
+      },
+      {
+        "n": 370,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 571.0572446377178,
+        "sinusoid_chi2": 528.3848674819311,
+        "delta_chi2": 42.67237715578665,
+        "delta_BIC_sinusoid_minus_null": -30.84537114451011,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.07242911721978468,
+            "phase_rad": -2.4916230580767755
+          }
+        }
+      },
+      {
+        "n": 370,
+        "groups": 2,
+        "bands": [
+          "g"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 571.0572446377178,
+        "sinusoid_chi2": 570.2941580288382,
+        "delta_chi2": 0.7630866088795756,
+        "delta_BIC_sinusoid_minus_null": 11.063919402396964,
+        "amplitudes": {
+          "g": {
+            "semi_amplitude": 0.010413895636709554,
+            "phase_rad": 0.4841728174014629
+          }
+        }
+      }
+    ],
+    "V_all": [
+      {
+        "n": 560,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 0.4993177,
+        "null_chi2": 356.2602795331269,
+        "sinusoid_chi2": 354.44120018066394,
+        "delta_chi2": 1.8190793524629498,
+        "delta_BIC_sinusoid_minus_null": 10.83679421499544,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.015416583251316111,
+            "phase_rad": -1.7677030316961158
+          }
+        }
+      },
+      {
+        "n": 560,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 22.5983816,
+        "null_chi2": 356.2602795331269,
+        "sinusoid_chi2": 348.3094998770025,
+        "delta_chi2": 7.950779656124382,
+        "delta_BIC_sinusoid_minus_null": 4.705093911334007,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.014045459105316795,
+            "phase_rad": -1.3916665982123584
+          }
+        }
+      },
+      {
+        "n": 560,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 33.4973,
+        "null_chi2": 356.2602795331269,
+        "sinusoid_chi2": 352.84357419044596,
+        "delta_chi2": 3.4167053426809275,
+        "delta_BIC_sinusoid_minus_null": 9.239168224777462,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.009383240262829702,
+            "phase_rad": -1.3297416997628206
+          }
+        }
+      },
+      {
+        "n": 560,
+        "groups": 4,
+        "bands": [
+          "V"
+        ],
+        "trend_per_group": true,
+        "error_floor": 0.0,
+        "period_days": 656.237369,
+        "null_chi2": 356.2602795331269,
+        "sinusoid_chi2": 351.9016589762781,
+        "delta_chi2": 4.358620556848791,
+        "delta_BIC_sinusoid_minus_null": 8.297253010609598,
+        "amplitudes": {
+          "V": {
+            "semi_amplitude": 0.009392531223338045,
+            "phase_rad": 0.5250593802944595
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "target_id": "510201815097658368",
+    "star_id": "9235727",
+    "field": "F0110+62_1134",
+    "params": {
+      "band": "g",
+      "fields": "F0110+62_1134",
+      "rows": "all",
+      "exclude_quality": "0",
+      "format": "csv",
+      "coverage": "available"
+    },
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&fields=F0110%2B62_1134&rows=all&exclude_quality=0&format=csv&coverage=available",
+    "retrieved_utc": "2026-12-02T12:31:00.548808+00:00",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/csv; charset=utf-8",
+      "Content-Length": "127793",
+      "Etag": "\"f286ed9baba80d3a7db3113b29a8f97406da866f\""
+    },
+    "bytes": 381866,
+    "sha256": "da1024f164986645cb86991fb253fa461c2802daf318268694aa07fb36a58033",
+    "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123100548548Z_asassn_g_field_1.raw",
+    "text_preview": "# format: SP3-CSV 1\n# citation: Please cite the Sky Patrol V3 paper (Shappee et al., in prep.), Kochanek et al. (2017) and Shappee et al. (2014), and give release 235572278394d67d (serve_id 4d41e5339b1bf3f1). See https://asassn-v3.ifa.hawaii.edu/docs/citation.html\n# cite_1: Shappee, B. J., Kochanek, C. S., Stanek, K. Z., et al., in prep., \"ASAS-SN Sky Patrol V1.5 and V3: Recalibrated On-Demand Photometry and 100+ Million Static Light-Curves for Stars and Solar System Objects\"\n# cite_2: Kochanek, C. S., et al. 2017, PASP, 129, 104502 (doi:10.1088/1538-3873/aa80d9)\n# cite_3: Shappee, B. J., et al. 2014, ApJ, 788, 48 (doi:10.1088/0004-637X/788/1/48)\n# acknowledgement: ASAS-SN is supported by the Gordon and Betty Moore Foundation through grants GBMF5490 and GBMF10501, by the Alfred P. Sloan Foundation through grants G-2021-14192 and G-2026-79678, and by the U.S. National Science Foundation through grant AST-2407205.\n# bibtex: @UNPUBLISHED{Shappee2026SkyPatrolV3,\n# bibtex:   author  = {{Sha"
+  },
+  {
+    "target_id": "510201815097658368",
+    "star_id": "9235727",
+    "field": "F0126+58_1133",
+    "params": {
+      "band": "g",
+      "fields": "F0126+58_1133",
+      "rows": "all",
+      "exclude_quality": "0",
+      "format": "csv",
+      "coverage": "available"
+    },
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&fields=F0126%2B58_1133&rows=all&exclude_quality=0&format=csv&coverage=available",
+    "retrieved_utc": "2026-12-02T12:31:01.663041+00:00",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/csv; charset=utf-8",
+      "Content-Length": "41004",
+      "Etag": "\"c10f1449dba02e1b81f0435556d5438aedc52b0d\""
+    },
+    "bytes": 118993,
+    "sha256": "a6e2ae5e640c86858f55902deb71f58c2a781945b9f3898c922b246b463d0091",
+    "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123101662567Z_asassn_g_field_2.raw",
+    "text_preview": "# format: SP3-CSV 1\n# citation: Please cite the Sky Patrol V3 paper (Shappee et al., in prep.), Kochanek et al. (2017) and Shappee et al. (2014), and give release 235572278394d67d (serve_id 4d41e5339b1bf3f1). See https://asassn-v3.ifa.hawaii.edu/docs/citation.html\n# cite_1: Shappee, B. J., Kochanek, C. S., Stanek, K. Z., et al., in prep., \"ASAS-SN Sky Patrol V1.5 and V3: Recalibrated On-Demand Photometry and 100+ Million Static Light-Curves for Stars and Solar System Objects\"\n# cite_2: Kochanek, C. S., et al. 2017, PASP, 129, 104502 (doi:10.1088/1538-3873/aa80d9)\n# cite_3: Shappee, B. J., et al. 2014, ApJ, 788, 48 (doi:10.1088/0004-637X/788/1/48)\n# acknowledgement: ASAS-SN is supported by the Gordon and Betty Moore Foundation through grants GBMF5490 and GBMF10501, by the Alfred P. Sloan Foundation through grants G-2021-14192 and G-2026-79678, and by the U.S. National Science Foundation through grant AST-2407205.\n# bibtex: @UNPUBLISHED{Shappee2026SkyPatrolV3,\n# bibtex:   author  = {{Sha"
+  },
+  {
+    "target_id": "510201815097658368",
+    "star_id": "9235727",
+    "field": "F0144+62_1135",
+    "params": {
+      "band": "g",
+      "fields": "F0144+62_1135",
+      "rows": "all",
+      "exclude_quality": "0",
+      "format": "csv",
+      "coverage": "available"
+    },
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&fields=F0144%2B62_1135&rows=all&exclude_quality=0&format=csv&coverage=available",
+    "retrieved_utc": "2026-12-02T12:31:01.819975+00:00",
+    "status": 500,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "147"
+    },
+    "bytes": 147,
+    "sha256": "98bab5c235b4d7613e530fb2f984bb3035cc453e6b7d222b9c33e8c2146f70a4",
+    "raw_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T123101819696Z_asassn_g_field_3.raw",
+    "json": {
+      "error": "internal_error",
+      "message": "internal error (request_id 381df336a5d50af5ab1393fe4a155c46)",
+      "request_id": "381df336a5d50af5ab1393fe4a155c46"
+    }
+  }
+]

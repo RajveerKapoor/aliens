@@ -1,0 +1,26 @@
+{
+  "target_id": "510201815097658368",
+  "label": "asassn_9235727_g_allrows",
+  "retrieved_utc": "2026-12-02T12:26:12.449800+00:00",
+  "method": "GET",
+  "url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc?band=g&rows=all&exclude_quality=0&format=csv",
+  "requested_url": "https://asassn-v3.ifa.hawaii.edu/v3/r/4d41e5339b1bf3f1/stars/9235727/lc",
+  "params": {
+    "band": "g",
+    "rows": "all",
+    "exclude_quality": "0",
+    "format": "csv"
+  },
+  "http_status": 500,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "147"
+  },
+  "truncated_at_cap": false,
+  "response_bytes": 147,
+  "response_sha256": "df366ec72c95c03f5a59ca2dfa24e0f2aab0622fe2c35ffbb96b17f0af54eeba",
+  "raw_response_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612450160Z_asassn_9235727_g_allrows.raw",
+  "request_metadata_path": "/home/kit/gaia-bh/results/photometry_final_survivors_20261202/raw/510201815097658368/20261202T122612450160Z_asassn_9235727_g_allrows.request.json",
+  "response_text": "{\"error\":\"internal_error\",\"message\":\"internal error (request_id 7580961bca4896a4d53d13b681bd3cc6)\",\"request_id\":\"7580961bca4896a4d53d13b681bd3cc6\"}",
+  "response_json": null
+}
